@@ -1,3 +1,4 @@
+/* eslint-disable */ /* exported from Adobe Brand Concierge: keep as-is */
 window.styleConfiguration = {
   "id": "3efcc361-d840-4492-a4f9-5fde4bdfb51c",
   "name": "HDI SEGUROS_26-12-17_3efcc361-d840-4492-a4f9-5fde4bdfb51c",

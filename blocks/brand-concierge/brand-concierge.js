@@ -12,7 +12,7 @@ const ALLOY_CONFIG = {
   defaultConsent: 'in',
   edgeDomain: 'edge.adobedc.net',
   edgeBasePath: 'ee',
-  datastreamId: 'd912f678-13c3-4c8f-a8d8-a08b26be6e54',
+  datastreamId: '7bdceffd-e548-4440-8f79-cfa5f793e951',
   orgId: '0E061E2D61F93F260A495FD6@AdobeOrg',
   debugEnabled: true,
   idMigrationEnabled: false,
