@@ -1,0 +1,17 @@
+{
+  "variantName": "hero",
+  "baseBlock": "hero",
+  "canonicalModel": "collection",
+  "description": "Rotating banner carousel at the top of the home page with fade transitions, autoplay and dot navigation",
+  "visualCharacteristics": {
+    "purpose": "Rotating banner carousel at the top of the home page with fade transitions, autoplay and dot navigation",
+    "layout": "Full-width image slides, one visible at a time, fading every 20 s; dot buttons below"
+  },
+  "contentPattern": {
+    "structure": "desktop image | mobile image | link (its text is the slide title, kept visually hidden)"
+  },
+  "options": [],
+  "memberVariantIds": [],
+  "usage": "Home page hero banners; each slide links to a campaign or product page",
+  "reuseGuidance": "Reuse as-is for pages with the same content shape; the block has no option classes. Do not change its js/css when migrating more pages."
+}

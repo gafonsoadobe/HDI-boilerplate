@@ -1,0 +1,17 @@
+{
+  "variantName": "products",
+  "baseBlock": "carousel",
+  "canonicalModel": "collection",
+  "description": "Infinite product slider listing insurance products",
+  "visualCharacteristics": {
+    "purpose": "Infinite product slider listing insurance products",
+    "layout": "Cards with an icon, title, short text and link; 4 / 3 / 1 per view with prev/next arrows"
+  },
+  "contentPattern": {
+    "structure": "icon | h4 heading (linked) | description (linked) | \"Saiba mais\" link"
+  },
+  "options": [],
+  "memberVariantIds": [],
+  "usage": "Product listings (auto, home, life, business insurance) on landing pages",
+  "reuseGuidance": "Reuse as-is for pages with the same content shape; the block has no option classes. Do not change its js/css when migrating more pages."
+}

@@ -1,0 +1,11 @@
+/* Adobe Brand Concierge web agent */
+.brand-concierge {
+  max-width: var(--container);
+  margin: 0 auto;
+}
+
+/* stylelint-disable-next-line selector-class-pattern -- class set by the concierge client */
+.brand-concierge .bc-card__image {
+  background-size: contain !important;
+  background-repeat: no-repeat !important;
+}

@@ -1,0 +1,17 @@
+{
+  "variantName": "quick-access-modal",
+  "baseBlock": "modal",
+  "canonicalModel": "collection",
+  "description": "\"Como quer acionar o seu seguro?\" claim-channel dialog",
+  "visualCharacteristics": {
+    "purpose": "\"Como quer acionar o seu seguro?\" claim-channel dialog",
+    "layout": "Hidden overlay dialog listing contact channels with icons"
+  },
+  "contentPattern": {
+    "structure": "first row: h2 title; other rows: icon | h3, text, links (a link holding an image is the WhatsApp option)"
+  },
+  "options": [],
+  "memberVariantIds": [],
+  "usage": "Opened by the quick-access block (link to #acionar-seguro); place once per page that uses quick-access",
+  "reuseGuidance": "Reuse as-is for pages with the same content shape; the block has no option classes. Do not change its js/css when migrating more pages."
+}

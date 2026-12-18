@@ -1,0 +1,17 @@
+{
+  "variantName": "resources",
+  "baseBlock": "columns",
+  "canonicalModel": "collection",
+  "description": "WhatsApp and mobile-app promotional banners",
+  "visualCharacteristics": {
+    "purpose": "WhatsApp and mobile-app promotional banners",
+    "layout": "Side-by-side image banners with invisible hit-area links over their buttons"
+  },
+  "contentPattern": {
+    "structure": "image | links laid over the banner buttons (row 1: WhatsApp; row 2: Google Play, App Store)"
+  },
+  "options": [],
+  "memberVariantIds": [],
+  "usage": "App/WhatsApp promotion; link order in each row must match the buttons drawn in the image",
+  "reuseGuidance": "Reuse as-is for pages with the same content shape; the block has no option classes. Do not change its js/css when migrating more pages."
+}

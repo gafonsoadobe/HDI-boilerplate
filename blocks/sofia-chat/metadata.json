@@ -1,0 +1,17 @@
+{
+  "variantName": "sofia-chat",
+  "baseBlock": "modal",
+  "canonicalModel": "standalone",
+  "description": "Sofia virtual assistant chat dialog",
+  "visualCharacteristics": {
+    "purpose": "Sofia virtual assistant chat dialog",
+    "layout": "Hidden chat overlay with HDI logo, Sofia avatar, message area and input"
+  },
+  "contentPattern": {
+    "structure": "row 1: greeting message; row 2: status text shown on send (no chat backend connected)"
+  },
+  "options": [],
+  "memberVariantIds": [],
+  "usage": "Opened by the toolbox Iniciar Chat button; place once per page that uses toolbox",
+  "reuseGuidance": "Reuse as-is for pages with the same content shape; the block has no option classes. Do not change its js/css when migrating more pages."
+}

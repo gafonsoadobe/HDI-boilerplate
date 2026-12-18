@@ -1,0 +1,17 @@
+{
+  "variantName": "services",
+  "baseBlock": "cards",
+  "canonicalModel": "collection",
+  "description": "Service tiles in the highlights section",
+  "visualCharacteristics": {
+    "purpose": "Service tiles in the highlights section",
+    "layout": "Grid of image tiles with captions, each a link"
+  },
+  "contentPattern": {
+    "structure": "image | link (its text is the caption) | optional tag-manager class"
+  },
+  "options": [],
+  "memberVariantIds": [],
+  "usage": "Service shortcuts (assistance, network, partners) in highlight sections",
+  "reuseGuidance": "Reuse as-is for pages with the same content shape; the block has no option classes. Do not change its js/css when migrating more pages."
+}

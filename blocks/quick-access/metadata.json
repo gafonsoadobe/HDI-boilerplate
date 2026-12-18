@@ -1,0 +1,17 @@
+{
+  "variantName": "quick-access",
+  "baseBlock": "columns",
+  "canonicalModel": "collection",
+  "description": "\"Direto ao ponto\" quick-access shortcut row",
+  "visualCharacteristics": {
+    "purpose": "\"Direto ao ponto\" quick-access shortcut row",
+    "layout": "Horizontal row of icon tiles with short labels under a section heading"
+  },
+  "contentPattern": {
+    "structure": "first row: section heading (h1 + h3); other rows: icon | link or plain label (a #acionar-seguro link opens the claim dialog) | optional tag-manager class"
+  },
+  "options": [],
+  "memberVariantIds": [],
+  "usage": "Top task shortcuts (claims, 2nd copy, assistance); pairs with the quick-access-modal block",
+  "reuseGuidance": "Reuse as-is for pages with the same content shape; the block has no option classes. Do not change its js/css when migrating more pages."
+}

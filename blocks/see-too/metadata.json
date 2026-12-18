@@ -1,0 +1,17 @@
+{
+  "variantName": "see-too",
+  "baseBlock": "cards",
+  "canonicalModel": "collection",
+  "description": "\"Veja também\" related-content cards",
+  "visualCharacteristics": {
+    "purpose": "\"Veja também\" related-content cards",
+    "layout": "Cards with a thumbnail, heading, short text and a red corner arrow tile"
+  },
+  "contentPattern": {
+    "structure": "image | h5 heading (linked) | text | \"Saiba mais\" link (rendered as the red corner tile)"
+  },
+  "options": [],
+  "memberVariantIds": [],
+  "usage": "Related articles or campaigns at the bottom of landing pages",
+  "reuseGuidance": "Reuse as-is for pages with the same content shape; the block has no option classes. Do not change its js/css when migrating more pages."
+}

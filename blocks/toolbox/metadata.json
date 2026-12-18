@@ -1,0 +1,17 @@
+{
+  "variantName": "toolbox",
+  "baseBlock": "columns",
+  "canonicalModel": "standalone",
+  "description": "Three-column support band: Sofia assistant, Portal do Segurado, quick links",
+  "visualCharacteristics": {
+    "purpose": "Three-column support band: Sofia assistant, Portal do Segurado, quick links",
+    "layout": "Coloured band with a chatbot card, a portal CTA card and a link list"
+  },
+  "contentPattern": {
+    "structure": "one row, three cells: Sofia card (h3, text, Iniciar Chat link) | Portal do Segurado (h4, text, CTA) | Acesso rápido (h4, list of links)"
+  },
+  "options": [],
+  "memberVariantIds": [],
+  "usage": "Customer support area; the Iniciar Chat button opens the sofia-chat dialog",
+  "reuseGuidance": "Reuse as-is for pages with the same content shape; the block has no option classes. Do not change its js/css when migrating more pages."
+}
