@@ -1,20 +1,386 @@
+/* HDI Seguros footer — source footer.css, float-widgets.css, cookie-alert.css */
 footer {
-  background-color: var(--light-color);
-  font-size: var(--body-font-size-xs);
+  position: relative;
 }
 
-footer .footer > div {
-  margin: auto;
-  max-width: 1200px;
-  padding: 40px 24px 24px;
+/* stylelint-disable no-descending-specificity -- rule order mirrors the source stylesheets */
+footer .site-footer {
+  position: relative;
+  padding: 30px 0;
+  background: var(--hdi-grey-bar);
+  color: #fff;
+  font-family: var(--font-cond);
 }
 
-footer .footer p {
+footer .site-footer-grid {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 0;
+}
+
+footer .site-footer-grid > div {
+  padding: 0 15px;
+}
+
+footer .site-footer-brand {
+  display: flex;
+  flex-wrap: wrap;
+  width: 100%;
+}
+
+footer .site-footer-brand > * {
+  flex: 1 1 100%;
+  min-width: 0;
+}
+
+footer .site-footer-links {
+  width: 100%;
+}
+
+footer .site-footer a {
+  color: var(--hdi-footer-link);
+  text-decoration: underline;
+}
+
+footer .site-footer a:hover {
+  color: #fff;
+}
+
+footer .site-footer .logo {
+  display: block;
+  width: 100%;
+  min-width: 97px;
+  max-width: 97px;
+  min-height: 97px;
+  max-height: 97px;
+  margin-right: 0;
+  margin-bottom: 15px;
+  overflow: hidden;
+  background: url('/img/hdi/logos/logo.svg') center / 62% no-repeat #fff;
+  text-indent: -10000000px;
+}
+
+footer .site-footer p {
+  margin: 10px 0;
+  font-size: 16px !important;
+}
+
+footer .site-footer p:first-child {
+  margin-top: 0;
+}
+
+footer .site-footer p:last-child {
+  margin-bottom: 0;
+}
+
+footer .site-footer p a {
+  display: inline-block;
+  margin-right: 20px;
+}
+
+footer .site-footer .button {
+  padding-right: 15px;
+  padding-left: 15px;
+  color: #fff;
+  text-decoration: none;
+  white-space: normal;
+}
+
+footer .site-footer .button picture,
+footer .site-footer .button img {
+  display: inline;
+}
+
+@media (width >= 768px) {
+  footer .site-footer-brand {
+    flex-wrap: nowrap;
+    width: 58.3333%;
+  }
+
+  footer .site-footer-brand > * {
+    flex: 0 1 auto;
+    min-width: auto;
+  }
+
+  footer .site-footer-links {
+    width: 41.6667%;
+  }
+
+  footer .site-footer .logo {
+    margin-right: 30px;
+    margin-bottom: 0;
+  }
+
+  footer .site-footer p {
+    margin: 10px;
+  }
+
+  footer .site-footer .button {
+    padding: 8px 30px 5px;
+    white-space: nowrap;
+  }
+}
+
+@media (width >= 992px) {
+  footer .site-footer-brand {
+    width: 66.6667%;
+  }
+
+  footer .site-footer-links {
+    width: 33.3333%;
+  }
+}
+
+@media (width >= 1200px) {
+  footer .site-footer-brand {
+    width: 58.3333%;
+  }
+
+  footer .site-footer-links {
+    width: 41.6667%;
+  }
+}
+
+/* floating WhatsApp */
+.floating-widgets #qrcode-float,
+.floating-widgets #qrcode-expanded {
+  position: fixed;
+  right: 0;
+  bottom: 200px;
+  z-index: 9999;
+  border: 1px solid var(--hdi-green);
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 2px 8px rgb(0 0 0 / 15%);
+  cursor: pointer;
+}
+
+.floating-widgets #qrcode-float {
+  right: auto;
+  left: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px;
+}
+
+.floating-widgets #qrcode-float p {
   margin: 0;
 }
 
-@media (width >= 900px) {
-  footer .footer > div {
-    padding: 40px 32px 24px;
+.floating-widgets #qrcode-float img {
+  display: block;
+  width: 40px;
+  height: 40px;
+}
+
+.floating-widgets #qrcode-expanded {
+  left: 10px;
+  right: 10px;
+  max-width: none;
+  padding: 16px;
+}
+
+.floating-widgets #qrcode-expanded p {
+  margin: 0;
+}
+
+.floating-widgets #qrcode-close {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: var(--hdi-green);
+  cursor: pointer;
+}
+
+.floating-widgets #qrcode-close span {
+  color: #fff;
+  font-size: 20px;
+  line-height: 1;
+}
+
+.floating-widgets .qrcode-content {
+  display: flex;
+  flex-flow: column wrap;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.floating-widgets .qrcode-text {
+  flex: 1 1 auto;
+  width: 100%;
+  min-width: 0;
+  padding-right: 20px;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  font-size: 15px;
+}
+
+.floating-widgets .qrcode-text-title {
+  font-size: 18px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.floating-widgets .qrcode-text-phone p {
+  display: inline-block;
+  margin-top: 4px;
+  padding: 2px 8px;
+  border-radius: 4px;
+  background: #e6f9f1;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.floating-widgets .qrcode-cta a {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 8px 16px;
+  border-radius: 4px;
+  background: var(--hdi-green);
+  color: #fff;
+  font-weight: bold;
+}
+
+.floating-widgets .qrcode-cta a:hover {
+  color: #fff;
+}
+
+.floating-widgets .qrcode-image {
+  display: none;
+  flex: 0 0 auto;
+  margin: 0;
+}
+
+.floating-widgets .qrcode-image img {
+  width: 120px;
+  max-width: 100%;
+  height: 120px;
+}
+
+@media (height >= 641px) {
+  .floating-widgets .qrcode-image {
+    display: block;
+  }
+}
+
+@media (width >= 768px) {
+  .floating-widgets .qrcode-content {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .floating-widgets .qrcode-text {
+    flex: 1 1 200px;
+    width: auto;
+  }
+
+  .floating-widgets .qrcode-image {
+    margin: 0 auto;
+  }
+
+  .floating-widgets .qrcode-image img {
+    width: 150px;
+    height: 150px;
+  }
+}
+
+@media (width >= 992px) {
+  .floating-widgets #qrcode-float {
+    right: 0;
+    left: auto;
+  }
+
+  .floating-widgets #qrcode-expanded {
+    right: 0;
+    left: auto;
+    max-width: calc(100vw - 20px);
+  }
+}
+
+/* first-party cookie notice */
+.floating-widgets .cookie-alert {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 9000;
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  padding: 20px;
+  background: #f0f0f0;
+}
+
+.floating-widgets .cookie-alert.cookie-alert-show {
+  display: flex;
+}
+
+.floating-widgets .cookie-alert > p {
+  margin: 0 0 20px;
+  font-family: var(--font-sans);
+  font-size: 18px;
+}
+
+.floating-widgets .cookie-alert p a {
+  color: #000;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.floating-widgets .cookie-alert .cookie-alert-button {
+  position: relative;
+  width: 108px;
+  height: 40px;
+  padding: 0;
+  border: 0;
+  outline: 0;
+  background: var(--hdi-green);
+  color: #fff;
+  font-family: var(--font-cond-bold);
+  font-size: 1.25em;
+  line-height: 40px;
+  text-align: center;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.floating-widgets .cookie-alert .cookie-alert-button p {
+  margin: 0;
+}
+
+.floating-widgets .cookie-alert .cookie-alert-button::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 0;
+  background: #000;
+  opacity: 0.1;
+  transition: height 200ms ease;
+}
+
+.floating-widgets .cookie-alert .cookie-alert-button:hover::after {
+  height: 100%;
+}
+
+@media (width >= 992px) {
+  .floating-widgets .cookie-alert {
+    flex-direction: row;
+    justify-content: center;
+    padding: 20px 60px;
+  }
+
+  .floating-widgets .cookie-alert > p {
+    margin: 0 83px 0 0;
   }
 }

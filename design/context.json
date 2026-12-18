@@ -1,0 +1,6 @@
+{
+  "schemaVersion": 1,
+  "pageTypes": [
+    { "name": "landing", "title": "Home page", "description": "The hdiseguros.com.br home page (archetype index, https://www.hdiseguros.com.br/) — bounded-single replica spec synthesized from stardust/current/pages/index.json and stardust/prototypes/index-proposed.css." }
+  ]
+}

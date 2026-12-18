@@ -1,0 +1,338 @@
+* {
+    box-sizing: border-box;
+}
+
+a {
+    text-decoration: none;
+}
+
+body {
+
+    background: rgba(0, 0, 0, 0.5);
+}
+
+#mensagem {
+    float: initial;
+    margin-bottom: 15px;
+}
+
+.open-chat {
+    display: block;
+    width: 220px;
+    height: 69px;
+    padding: 15px 10px 15px 85px;
+    border: none;
+    color: #FFF;
+    font-weight: bold;
+    position: relative;
+    float: right;
+    background-color: #149446;
+    background-image: url('/assets/portal/img/sofia/open-sophia.png');
+    background-repeat: no-repeat;
+    background-position: 0 0;
+}
+
+.open-chat:after {
+    content: '';
+    display: block;
+    width: 0;
+    height: 0;
+    position: absolute;
+    bottom: -20px;
+    right: 0;
+    border: 20px solid;
+    border-color: transparent #149446 transparent transparent;
+}
+
+#watson {
+    position: absolute;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    left: 50%;
+    font-size: 13px;
+    width: 100%;
+    max-width: 451px;
+    margin: 15px auto 0;
+    background-color: #FFF;
+
+}
+
+.watson img {
+    max-width: 100%;
+
+}
+
+#chat {
+
+    margin: 10px 20px 40px 0px;
+}
+
+#watson .chat-container {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+}
+
+.watson .image-container {
+    display: block;
+    position: relative;
+    max-width: 451px;
+}
+
+.watson .image-container .logo-hdi {
+    position: absolute;;
+}
+
+#watson .btn-close {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 43px;
+    height: 43px;
+    border: none;
+    cursor: pointer;
+    background-color: #FFFFFF;
+    background-image: url('/assets/portal/img/sofia/close-chat.png');
+    background-repeat: no-repeat;
+    background-position: center center;
+}
+
+.watson .mensagens {
+    position: relative;
+    height: 200px;
+    margin-top: 10px;
+    overflow: hidden;
+    overflow-y: scroll;
+
+}
+
+.watson .mensagens.loading::before {
+    content: '';
+    display: block;
+    font-size: 16px;
+    background-color: #169b4c;
+    background-image: url('/assets/portal/img/sofia/loader-chat.gif');
+
+    font-weight: bold;
+    display: block;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translateX(-50%) translateY(-50%);
+}
+
+.watson .mensagens .conversation-container {
+    margin-top: 35px;
+}
+
+.watson .mensagens .texto {
+    display: inline-block;
+    font-family: 'HDI-Regular';
+    font-size: 14px;
+    border-radius: 2px;
+    box-sizing: border-box;
+    padding: .65em;
+
+    min-height: 60px;
+    position: relative;
+    word-break: keep-all;
+    word-wrap: break-word;
+    animation: popupmensagem linear .1s;
+    animation-iteration-count: 1;
+    -webkit-animation: popupmensagem linear .1s;
+    -webkit-animation-iteration-count: 1;
+    -moz-animation: popupmensagem linear .1s;
+    -moz-animation-iteration-count: 1;
+    -o-animation: popupmensagem linear .1s;
+    -o-animation-iteration-count: 1;
+    -ms-animation: popupmensagem linear .1s;
+    -ms-animation-iteration-count: 1;
+}
+
+.watson .mensagens .texto.chatbot {
+    color: #FFF;
+    background-color: #169b4c;
+    margin-left: 3%;
+    padding: 10px 20px;
+
+    transform-origin: 100% 100%;
+    -webkit-transform-origin: 100% 100%;
+    -moz-transform-origin: 100% 100%;
+    -o-transform-origin: 100% 100%;
+    -ms-transform-origin: 100% 100%;
+}
+
+.watson .mensagens .texto.chatbot::after {
+    content: '';
+    display: block;
+    width: 0;
+    height: 0;
+    position: absolute;
+    bottom: -20px;
+    right: 0;
+    border: 20px solid;
+    border-color: transparent #169b4c transparent transparent;
+}
+
+.watson .mensagens .texto.usuario::before {
+    content: '';
+    display: block;
+    width: 0;
+    height: 0;
+    position: absolute;
+    bottom: -22px;
+    left: -3px;
+    border: 20px solid;
+    border-color: transparent transparent transparent #cbcccb;
+}
+
+.watson .mensagens .texto.usuario::after {
+    content: '';
+    display: block;
+    width: 0;
+    height: 0;
+    position: absolute;
+    bottom: -15px;
+    left: 0px;
+    border: 17px solid;
+    border-color: transparent transparent transparent white;
+}
+
+.watson .mensagens .conversation-container:first-child {
+    margin-top: 0;
+}
+
+.watson .mensagens .texto.usuario {
+    color: #636463;
+    margin-left: 3%;
+    border: 3px solid #cbcccb;
+    padding: 20px;
+    transform-origin: 0% 100%;
+    -webkit-transform-origin: 0% 100%;
+    -moz-transform-origin: 0% 100%;
+    -o-transform-origin: 0% 100%;
+    -ms-transform-origin: 0% 100%;
+}
+
+.watson .mensagem-container {
+    position: relative;
+    padding: 20px 15px 5px 20px;
+    margin-top: 25px;
+    background-color: #cbcccb;
+    height: 123px;
+}
+
+.watson .mensagem-container form textarea {
+    font-family: 'HDI-Bold';
+    font-size: 18px;
+    color: #777776;
+    height: 70px;
+    width: 80%;
+    padding: 12px 20px 0 !important;
+    border: none;
+    float: left;
+    resize: none;
+    outline: none;
+}
+
+.watson .mensagem-container form button {
+    display: block;;
+    background-image: url('/assets/portal/img/sofia/send.png');
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-color: #2fac60;
+    border: none;
+    width: 46px;
+    height: 70px;
+    font-size: 16px;
+    color: white;
+    cursor: pointer;
+
+}
+
+#watson #btn-close-sofia{
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 43px;
+    height: 43px;
+    border: none;
+    cursor: pointer;
+    background-color: #cccccc;
+    background-image: url('/assets/portal/img/sofia/close-chat.png');
+    background-repeat: no-repeat;
+    background-position: center center;
+    z-index: 999;
+}
+
+#watson a{
+    color: #FFFFFF;
+    text-decoration: underline;
+}
+
+@media only screen and (min-width: 450px) {
+
+    .watson .mensagens .texto.chatbot {
+        background-image: url('/assets/portal/img/sofia/sofia-send.png');
+        background-position: 3px 3px;
+        background-repeat: no-repeat;
+        padding-left: 70px;
+    }
+
+    .watson .mensagem-container form textarea {
+        width: 88%
+    }
+}
+
+@media only screen and (min-width: 600px) {
+    .watson .mensagens {
+        height: 25vh;
+    }
+}
+
+/**Animação de Mensagem**/
+
+@keyframes popupmensagem {
+    0% {
+        transform: scaleX(0.30) scaleY(0.30);
+    }
+    100% {
+        transform: scaleX(1.00) scaleY(1.00);
+    }
+}
+
+@-moz-keyframes popupmensagem {
+    0% {
+        -moz-transform: scaleX(0.30) scaleY(0.30);
+    }
+    100% {
+        -moz-transform: scaleX(1.00) scaleY(1.00);
+    }
+}
+
+@-webkit-keyframes popupmensagem {
+    0% {
+        -webkit-transform: scaleX(0.30) scaleY(0.30);
+    }
+    100% {
+        -webkit-transform: scaleX(1.00) scaleY(1.00);
+    }
+}
+
+@-o-keyframes popupmensagem {
+    0% {
+        -o-transform: scaleX(0.30) scaleY(0.30);
+    }
+    100% {
+        -o-transform: scaleX(1.00) scaleY(1.00);
+    }
+}
+
+@-ms-keyframes popupmensagem {
+    0% {
+        -ms-transform: scaleX(0.30) scaleY(0.30);
+    }
+    100% {
+        -ms-transform: scaleX(1.00) scaleY(1.00);
+    }
+}

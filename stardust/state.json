@@ -1,0 +1,167 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:migrate",
+    "writtenAt": "2026-12-17T22:10:18Z",
+    "stardustVersion": "1.1.0"
+  },
+  "site": {
+    "originUrl": "https://www.hdiseguros.com.br",
+    "deployUrl": null,
+    "extractedAt": "2026-12-17T21:34:47.217Z",
+    "pageCap": 1,
+    "totalDiscovered": 1,
+    "crawled": 1
+  },
+  "direction": {
+    "resolvedAt": "2026-12-17T21:35:40.424Z",
+    "phrase": "keep the design, change the platform (replica, hands-off)",
+    "directionFile": "stardust/direction.md",
+    "iaFidelity": "verbatim"
+  },
+  "handsOff": true,
+  "flow": "replica",
+  "flowChosenAt": "2026-12-17T21:35:13.870Z",
+  "flowSource": "user-phrase",
+  "pages": [
+    {
+      "slug": "index",
+      "url": "https://www.hdiseguros.com.br/",
+      "title": "HDI SEGUROS",
+      "type": "landing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-17T21:34:47.217Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-17T22:06:50Z"
+        },
+        {
+          "status": "prototyped",
+          "at": "2026-12-17T22:06:50Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-17T22:08:23Z",
+          "approvedBy": "hands-off"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-17T22:10:18Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/index.json",
+      "prototypePath": "stardust/prototypes/index-proposed.html",
+      "migratedPath": "stardust/migrated/index.html"
+    }
+  ],
+  "migrate": {
+    "at": "2026-12-17T22:10:05Z",
+    "outputDir": "stardust/migrated/",
+    "selfContained": true,
+    "pageMap": [
+      {
+        "sourceUrl": "/",
+        "outputPath": "index.html",
+        "slug": "index",
+        "outputPathDefault": null
+      }
+    ],
+    "totalAssetsBundled": 71,
+    "bundledAssets": [
+      "fonts/fa-brands-400.woff2",
+      "fonts/hdisans-bold-web.woff",
+      "fonts/hdisans-italic-web.woff",
+      "fonts/hdisans-regular-web.woff",
+      "fonts/hdisanscond-bold-web.woff",
+      "fonts/hdisanscond-regular-web.woff",
+      "hdi/img/banners/QRCodeWhatsappHDI.png",
+      "hdi/img/banners/aplicativo.png",
+      "hdi/img/banners/iconeWhatsapp.png",
+      "hdi/img/banners/whatsapp.png",
+      "hdi/img/bgs/toolbox.gif",
+      "hdi/img/bullets/pixelr.gif",
+      "hdi/img/bullets/pixelw.gif",
+      "hdi/img/icons/redes-sociais/wp-icon.svg",
+      "hdi/img/icons/structure/ico-more.svg",
+      "hdi/img/icons/structure/ico-seta.svg",
+      "hdi/img/logos/logo-min.svg",
+      "hdi/img/logos/logo.svg",
+      "hdi/img/popup/exclamacao_branco.svg",
+      "hdi/img/popup/x.png",
+      "hdi/img/quickAccess/ico-assist-24h.svg",
+      "hdi/img/quickAccess/ico-auto.svg",
+      "hdi/img/quickAccess/ico-glass.svg",
+      "hdi/img/quickAccess/ico-house.svg",
+      "hdi/img/quickAccess/ico-whatsapp.svg",
+      "hdi/img/sofia/header.jpg",
+      "hdi/img/sofia/logo-hdi.png",
+      "hdi/img/sofia/sofia-modal.png",
+      "hdi/uploads/home/banner/00-banner-site-institucional-desktop-900x455-v2-27-02-2024-10-30.jpg",
+      "hdi/uploads/home/banner/00-banner-site-institucional-desktop-hdi-moto-900x455-27-02-2024-10-36.jpg",
+      "hdi/uploads/home/banner/00-banner-site-institucional-mobile-360x421-v2-27-02-2024-10-30.jpg",
+      "hdi/uploads/home/banner/00-banner-site-institucional-mobile-hdi-moto-360x421-27-02-2024-10-36.jpg",
+      "hdi/uploads/home/banner/00-hdi-auto-perfil-desktop-16-02-2024-17-36.jpg",
+      "hdi/uploads/home/banner/00-hdi-auto-perfil-mobile-16-02-2024-17-36.jpg",
+      "hdi/uploads/home/banner/17fev-banner-institucional-360x421-08-03-2023-10-31.webp",
+      "hdi/uploads/home/banner/17fev-banner-institucional-900x455-08-03-2023-10-31.webp",
+      "hdi/uploads/home/banner/24fev-banner-institucional-360x4211-09-05-2023-18-01.jpg",
+      "hdi/uploads/home/banner/24fev-banner-institucional-900x4551-09-05-2023-18-01.jpg",
+      "hdi/uploads/home/banner/banner-siteinstitucional-07-11-2025-12-47.png",
+      "hdi/uploads/home/banner/banner-siteinstitucionalmobile-07-11-2025-12-47.png",
+      "hdi/uploads/home/banner/hdi-frota-desk-25-08-2023-15-15.webp",
+      "hdi/uploads/home/banner/hdi-frota-mobile-25-08-2023-15-15.webp",
+      "hdi/uploads/home/banner/rd-banner-institucional-768x900-28-03-2023-16-42.jpg",
+      "hdi/uploads/home/banner/rd-banner-institucional-900x455-28-03-2023-16-42.jpg",
+      "hdi/uploads/home/destaques-servicos/assist-24h-25-10-2022-14-20.jpg",
+      "hdi/uploads/home/destaques-servicos/corretores-29-07-2020-15-53.jpg",
+      "hdi/uploads/home/destaques-servicos/filiais-29-07-2020-15-46.jpg",
+      "hdi/uploads/home/destaques-servicos/oficinas-29-07-2020-15-19.jpg",
+      "hdi/uploads/home/destaques/destaque-historia-09-08-2018-17-22.jpg",
+      "hdi/uploads/home/destaques/site-hdi-telefones-uteis-03-02-2020-16-36.png",
+      "hdi/uploads/home/destaques_acesso_rapido/grupo-22161-07-11-2025-22-03.png",
+      "hdi/uploads/home/destaques_acesso_rapido/ico-group-07-05-2025-22-30.svg",
+      "hdi/uploads/home/destaques_acesso_rapido/ico-hdi-digital-03-08-2020-15-57.svg",
+      "hdi/uploads/home/destaques_acesso_rapido/ico-segunda-via-29-07-2020-15-45.svg",
+      "hdi/uploads/home/destaques_acesso_rapido/ico-terceiro-29-07-2020-15-24.svg",
+      "hdi/uploads/produtos/categorias/auto-color-19-07-2018-15-56.svg",
+      "hdi/uploads/produtos/categorias/grupo-21558-26-02-2025-09-53.png",
+      "hdi/uploads/produtos/categorias/habitacional-26-02-2025-09-10.png",
+      "hdi/uploads/produtos/categorias/hdi-imobiliario-empresarial-23-04-2024-11-09-15-07-2024-18-05.svg",
+      "hdi/uploads/produtos/categorias/hdi-imobiliario-residencial-23-04-2024-11-19-15-07-2024-18-30.svg",
+      "hdi/uploads/produtos/categorias/icone-03-08-2018-13-00.svg",
+      "hdi/uploads/produtos/categorias/icone-03-08-2018-14-27.svg",
+      "hdi/uploads/produtos/categorias/icone-24-07-2018-18-38.svg",
+      "hdi/uploads/produtos/categorias/icone-condominio-19-10-2020-17-03.svg",
+      "hdi/uploads/produtos/categorias/marine-28-11-2022-11-37.svg",
+      "hdi/uploads/produtos/categorias/penhor-rural-09-11-2021-10-25.svg",
+      "hdi/uploads/produtos/categorias/rd-icone-modelo-1-24-03-2023-15-59.svg",
+      "hdi/uploads/produtos/categorias/seguro-frota-01-08-03-2021-11-32-12-03-2021-14-37.svg",
+      "hdi/uploads/produtos/categorias/seguro-vida-20-11-2020-13-57.svg",
+      "index-proposed.css",
+      "index-proposed.js"
+    ],
+    "pages": [
+      {
+        "slug": "index",
+        "file": "stardust/migrated/index.html",
+        "assetsBundled": 71
+      }
+    ],
+    "missingAssets": [],
+    "cleanedAssets": [],
+    "lastRun": {
+      "at": "2026-12-17T22:10:05Z",
+      "rendered": [
+        "index"
+      ],
+      "unchanged": [],
+      "refused": [],
+      "passthrough": []
+    }
+  }
+}

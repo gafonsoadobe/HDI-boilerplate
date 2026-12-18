@@ -1,0 +1,68 @@
+/* app / WhatsApp banners — source home.css #resources */
+main > .section > .resources-wrapper {
+  margin: 0 -15px 140px;
+  width: calc(100% + 30px);
+}
+
+.resources {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.resources .resources-item {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+}
+
+.resources .resources-item picture {
+  display: contents;
+}
+
+.resources .resources-item img {
+  max-width: 100%;
+  height: auto;
+}
+
+.resources .resources-hit {
+  position: absolute;
+  z-index: 2;
+  background: transparent;
+  transform: translate(-50%, -50%);
+}
+
+.resources .resources-label {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.resources .resources-hit-whatsapp {
+  top: 73%;
+  left: 56%;
+  padding: 20px 105px;
+  border-radius: 24px;
+}
+
+.resources .resources-hit-play {
+  top: 78%;
+  left: 41%;
+  padding: 20px 73px;
+}
+
+.resources .resources-hit-apple {
+  top: 78%;
+  left: 61%;
+  padding: 20px 63px;
+}
+
+@media (width >= 768px) {
+  .resources .resources-item {
+    width: 50%;
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/plan",
+    "writtenAt": "2026-12-17T22:10:30.551Z",
+    "readArtifacts": [
+      "stardust/rollout/coverage"
+    ],
+    "stardustVersion": "0.0.0"
+  },
+  "generatedAt": "2026-12-17T22:10:30.551Z",
+  "fragments": [],
+  "deliveryOrder": [
+    "index"
+  ],
+  "steps": [
+    {
+      "slug": "index",
+      "path": "/",
+      "templateId": "index",
+      "status": "pending",
+      "isRepresentative": true,
+      "convert": [
+        {
+          "id": "hero",
+          "edsBlockName": "hero"
+        },
+        {
+          "id": "quick-access",
+          "edsBlockName": "quick-access"
+        },
+        {
+          "id": "alerta-fraudes",
+          "edsBlockName": "alerta-fraudes"
+        },
+        {
+          "id": "products",
+          "edsBlockName": "products"
+        },
+        {
+          "id": "resources",
+          "edsBlockName": "resources"
+        },
+        {
+          "id": "toolbox",
+          "edsBlockName": "toolbox"
+        },
+        {
+          "id": "highlights",
+          "edsBlockName": "highlights"
+        }
+      ],
+      "reuse": []
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "total": 9,
+  "limit": 9,
+  "offset": 0,
+  "data": [
+    {
+      "name": "hero",
+      "path": "https://content.da.live/aemcoder/e2ce2855/library/blocks/hero"
+    },
+    {
+      "name": "products",
+      "path": "https://content.da.live/aemcoder/e2ce2855/library/blocks/products"
+    },
+    {
+      "name": "quick-access",
+      "path": "https://content.da.live/aemcoder/e2ce2855/library/blocks/quick-access"
+    },
+    {
+      "name": "quick-access-modal",
+      "path": "https://content.da.live/aemcoder/e2ce2855/library/blocks/quick-access-modal"
+    },
+    {
+      "name": "resources",
+      "path": "https://content.da.live/aemcoder/e2ce2855/library/blocks/resources"
+    },
+    {
+      "name": "see-too",
+      "path": "https://content.da.live/aemcoder/e2ce2855/library/blocks/see-too"
+    },
+    {
+      "name": "services",
+      "path": "https://content.da.live/aemcoder/e2ce2855/library/blocks/services"
+    },
+    {
+      "name": "sofia-chat",
+      "path": "https://content.da.live/aemcoder/e2ce2855/library/blocks/sofia-chat"
+    },
+    {
+      "name": "toolbox",
+      "path": "https://content.da.live/aemcoder/e2ce2855/library/blocks/toolbox"
+    }
+  ],
+  ":type": "sheet"
+}

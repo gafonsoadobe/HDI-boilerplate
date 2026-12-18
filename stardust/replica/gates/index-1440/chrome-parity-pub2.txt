@@ -1,0 +1,15 @@
+[live-session] waiting to pace live navigations to main--e2ce2855--aemcoder.aem.page (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 100 ms
+chrome-parity @ 1440px, tolerance 1px
+  live:  https://www.hdiseguros.com.br/ (live side from the live snapshot stardust/replica/gates/index-1440/live-snapshot.json, frozen 2026-12-17T22:26:31.652Z — no live navigation)
+  build: https://main--e2ce2855--aemcoder.aem.page/
+
+■ header: ✓ parity — 4 paired of 4/4 texts, 0/0 icons
+  region live:  div#accessibility — auto-detected (no usable <header> landmark), box 0,0 1440×32; selector #accessibility
+  region build: div#accessibility — auto-detected (no usable <header> landmark), box 0,0 1440×32; selector #accessibility
+
+■ footer: 1 delta(s) — 6 paired of 6/6 texts, 1/1 icons
+  region live:  footer — outermost <footer>, box 0,2855 1440×163; selector body > footer
+  region build: footer.footer-wrapper — outermost <footer>, box 0,2855 1440×163; selector body > footer
+  ICON         "FALE COM A GENTE!"  icon #0 near "FALE COM A GENTE!": signature "wp-icon.svg" → "media_1ed4197305e3035d18f5438b69c08e0311"
+
+✗ 1 delta(s) — fix these before any pixel iteration on chrome; re-run until quiet, then crop-compare confirms.

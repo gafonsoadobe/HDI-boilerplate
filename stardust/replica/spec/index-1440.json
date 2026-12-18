@@ -1,0 +1,481 @@
+{
+ "_provenance": {
+  "writtenBy": "skills/replica/scripts/source-spec.mjs",
+  "writtenAt": "2026-12-17T21:40:24.012Z",
+  "url": "https://www.hdiseguros.com.br/",
+  "width": 1440,
+  "main": "#main",
+  "locale": "pt-BR"
+ },
+ "page": {
+  "url": "https://www.hdiseguros.com.br/",
+  "width": 1440,
+  "viewport": 1440,
+  "docHeight": 3018,
+  "scrollWidth": 1440,
+  "root": "#main",
+  "rootFallback": false,
+  "records": [
+   "scroll",
+   "shape"
+  ],
+  "rootWrapsChrome": false,
+  "tier": "chrome"
+ },
+ "tokens": {
+  "fonts": [
+   {
+    "stack": "HDI-Regular",
+    "n": 17
+   },
+   {
+    "stack": "HDICond-Regular",
+    "n": 17
+   },
+   {
+    "stack": "HDICond-Bold",
+    "n": 12
+   },
+   {
+    "stack": "sans-serif",
+    "n": 10
+   },
+   {
+    "stack": "HDI-Bold",
+    "n": 8
+   },
+   {
+    "stack": "\"Helvetica Neue\", Helvetica, Arial, sans-serif",
+    "n": 2
+   }
+  ],
+  "loadedFaces": [
+   "Font Awesome 5 Brands 400 normal",
+   "HDICond-Bold normal normal",
+   "HDICond-Regular normal normal",
+   "HDI-Regular normal normal",
+   "HDI-Italic normal normal",
+   "HDI-Bold normal normal",
+   "Lato 700 normal"
+  ],
+  "textStyles": [
+   {
+    "key": "18/25.71 400 HDI-Regular",
+    "fontSize": 18,
+    "lineHeight": 25.71,
+    "fontWeight": "400",
+    "fontFamily": "HDI-Regular",
+    "textTransform": "none",
+    "n": 11,
+    "roles": {
+     "link": 11
+    },
+    "sample": "HDI Seguros"
+   },
+   {
+    "key": "0/0 400 sans-serif",
+    "fontSize": 0,
+    "lineHeight": 0,
+    "fontWeight": "400",
+    "fontFamily": "sans-serif",
+    "textTransform": "none",
+    "n": 10,
+    "roles": {
+     "button": 10
+    },
+    "sample": "1"
+   },
+   {
+    "key": "18/25.71 400 HDICond-Regular uppercase",
+    "fontSize": 18,
+    "lineHeight": 25.71,
+    "fontWeight": "400",
+    "fontFamily": "HDICond-Regular",
+    "textTransform": "uppercase",
+    "n": 7,
+    "roles": {
+     "link": 7
+    },
+    "sample": "Cadastro de corretores"
+   },
+   {
+    "key": "12.24/17.49 400 HDI-Regular",
+    "fontSize": 12.24,
+    "lineHeight": 17.49,
+    "fontWeight": "400",
+    "fontFamily": "HDI-Regular",
+    "textTransform": "none",
+    "n": 6,
+    "roles": {
+     "a": 1,
+     "link": 5
+    },
+    "sample": "Abrir Assistência 24h"
+   },
+   {
+    "key": "33.75/48.21 400 HDICond-Bold",
+    "fontSize": 33.75,
+    "lineHeight": 48.21,
+    "fontWeight": "400",
+    "fontFamily": "HDICond-Bold",
+    "textTransform": "none",
+    "n": 5,
+    "roles": {
+     "h4": 4,
+     "h3": 1
+    },
+    "sample": "Automóvel"
+   },
+   {
+    "key": "16/22.86 400 HDICond-Regular",
+    "fontSize": 16,
+    "lineHeight": 22.86,
+    "fontWeight": "400",
+    "fontFamily": "HDICond-Regular",
+    "textTransform": "none",
+    "n": 5,
+    "roles": {
+     "p": 2,
+     "link": 3
+    },
+    "sample": "HDI Seguros - Todos os direitos reservados"
+   },
+   {
+    "key": "31.5/45 400 HDICond-Bold",
+    "fontSize": 31.5,
+    "lineHeight": 45,
+    "fontWeight": "400",
+    "fontFamily": "HDICond-Bold",
+    "textTransform": "none",
+    "n": 4,
+    "roles": {
+     "link": 4
+    },
+    "sample": "Assistência 24h"
+   },
+   {
+    "key": "32.4/32.4 400 HDI-Bold",
+    "fontSize": 32.4,
+    "lineHeight": 32.4,
+    "fontWeight": "400",
+    "fontFamily": "HDI-Bold",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "h4": 2
+    },
+    "sample": "Portal do Segurado"
+   },
+   {
+    "key": "27/38.57 400 HDI-Bold",
+    "fontSize": 27,
+    "lineHeight": 38.57,
+    "fontWeight": "400",
+    "fontFamily": "HDI-Bold",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "h3": 1,
+     "h2": 1
+    },
+    "sample": "Prazer, eu sou a Sofia! :)"
+   },
+   {
+    "key": "20.25/20.25 400 HDI-Bold",
+    "fontSize": 20.25,
+    "lineHeight": 20.25,
+    "fontWeight": "400",
+    "fontFamily": "HDI-Bold",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "h5": 2
+    },
+    "sample": "Telefones Úteis"
+   },
+   {
+    "key": "18/25.71 400 HDICond-Regular",
+    "fontSize": 18,
+    "lineHeight": 25.71,
+    "fontWeight": "400",
+    "fontFamily": "HDICond-Regular",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "p": 2
+    },
+    "sample": "Estamos prontos para te auxiliar no que for preciso."
+   },
+   {
+    "key": "33.75/48.21 400 HDI-Bold",
+    "fontSize": 33.75,
+    "lineHeight": 48.21,
+    "fontWeight": "400",
+    "fontFamily": "HDI-Bold",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h1": 1
+    },
+    "sample": "HDI Seguros"
+   },
+   {
+    "key": "28.8/41.14 400 HDI-Bold",
+    "fontSize": 28.8,
+    "lineHeight": 41.14,
+    "fontWeight": "400",
+    "fontFamily": "HDI-Bold",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h3": 1
+    },
+    "sample": "Direto ao ponto"
+   },
+   {
+    "key": "22.5/28.13 400 HDICond-Bold uppercase",
+    "fontSize": 22.5,
+    "lineHeight": 28.13,
+    "fontWeight": "400",
+    "fontFamily": "HDICond-Bold",
+    "textTransform": "uppercase",
+    "n": 1,
+    "roles": {
+     "link": 1
+    },
+    "sample": "Iniciar Chat"
+   },
+   {
+    "key": "19.8/29.7 400 HDICond-Regular",
+    "fontSize": 19.8,
+    "lineHeight": 29.7,
+    "fontWeight": "400",
+    "fontFamily": "HDICond-Regular",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "p": 1
+    },
+    "sample": "Estou aqui para te ajudar no que você precisar. Para falar comigo, clique no bo…"
+   },
+   {
+    "key": "18/27 400 HDICond-Regular",
+    "fontSize": 18,
+    "lineHeight": 27,
+    "fontWeight": "400",
+    "fontFamily": "HDICond-Regular",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "p": 1
+    },
+    "sample": "No Portal do Segurado HDI você tem todas as suas informações e dados em um só l…"
+   },
+   {
+    "key": "18/25.71 400 HDICond-Bold uppercase",
+    "fontSize": 18,
+    "lineHeight": 25.71,
+    "fontWeight": "400",
+    "fontFamily": "HDICond-Bold",
+    "textTransform": "uppercase",
+    "n": 1,
+    "roles": {
+     "link": 1
+    },
+    "sample": "Clique e acesse"
+   },
+   {
+    "key": "16/22.86 400 Helvetica Neue",
+    "fontSize": 16,
+    "lineHeight": 22.86,
+    "fontWeight": "400",
+    "fontFamily": "Helvetica Neue",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "div": 1
+    },
+    "sample": "Fique atento a Golpes! Não solicitamos dados ou enviamos cobrança por Whatsapp.…"
+   },
+   {
+    "key": "16/22.86 700 Helvetica Neue",
+    "fontSize": 16,
+    "lineHeight": 22.86,
+    "fontWeight": "700",
+    "fontFamily": "Helvetica Neue",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "link": 1
+    },
+    "sample": "Saiba mais"
+   },
+   {
+    "key": "16/22.86 400 HDICond-Bold uppercase",
+    "fontSize": 16,
+    "lineHeight": 22.86,
+    "fontWeight": "400",
+    "fontFamily": "HDICond-Bold",
+    "textTransform": "uppercase",
+    "n": 1,
+    "roles": {
+     "link": 1
+    },
+    "sample": "FALE COM A GENTE!"
+   },
+   {
+    "key": "15.75/22.5 400 HDICond-Regular uppercase",
+    "fontSize": 15.75,
+    "lineHeight": 22.5,
+    "fontWeight": "400",
+    "fontFamily": "HDICond-Regular",
+    "textTransform": "uppercase",
+    "n": 1,
+    "roles": {
+     "span": 1
+    },
+    "sample": "Menu"
+   }
+  ],
+  "colours": [
+   {
+    "color": "rgb(255, 255, 255)",
+    "n": 30
+   },
+   {
+    "color": "rgb(77, 78, 76)",
+    "n": 16
+   },
+   {
+    "color": "rgb(0, 156, 73)",
+    "n": 10
+   },
+   {
+    "color": "rgb(119, 119, 119)",
+    "n": 5
+   },
+   {
+    "color": "rgb(153, 153, 153)",
+    "n": 3
+   },
+   {
+    "color": "rgba(0, 0, 0, 0)",
+    "n": 2
+   }
+  ],
+  "container": {
+   "left": 0,
+   "right": 0,
+   "content": 1440,
+   "leftCommon": {
+    "x": 150,
+    "n": 8
+   }
+  }
+ },
+ "truncated": {
+  "text": 0,
+  "image": 0
+ },
+ "sections": [
+  {"i":0,"region":"header","y":73,"h":97,"background":"rgb(0, 156, 73)","paddingTop":0,"paddingBottom":0,"selectorHint":"header","firstText":"HDI Seguros"},
+  {"i":1,"region":"main","y":30,"h":493,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.home-container","firstText":"1"},
+  {"i":2,"region":"main","y":522,"h":44,"background":"rgb(230, 1, 21)","paddingTop":0,"paddingBottom":0,"selectorHint":"section.alerta-fraudes","firstText":"Fique atento a Golpes! Não solicitamos dados ou enviamos co…"},
+  {"i":3,"region":"main","y":567,"h":430,"background":"none","paddingTop":80,"paddingBottom":0,"selectorHint":"section#products","firstText":"Previous"},
+  {"i":4,"region":"main","y":997,"h":237,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"section#resources","firstText":""},
+  {"i":5,"region":"main","y":1374,"h":524,"background":"image(toolbox.gif)","paddingTop":100,"paddingBottom":100,"selectorHint":"section#toolbox","firstText":"Prazer, eu sou a Sofia! :)"},
+  {"i":6,"region":"main","y":1898,"h":957,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"section#highlights","firstText":"Assistência 24h"},
+  {"i":7,"region":"footer","y":2855,"h":163,"background":"rgb(81, 81, 81)","paddingTop":30,"paddingBottom":30,"selectorHint":"footer","firstText":"HDI Seguros"}
+ ],
+ "nodes": [
+  {"section":0,"region":"header","kind":"image","tag":"p","role":null,"text":"HDI Seguros - Voltar para a home","x":43,"y":73,"w":97,"h":97,"bg":true,"fit":"auto","src":"https://www.hdiseguros.com.br/assets/portal/img/logos/logo.svg","scroll":"fixed 73"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"HDI Seguros","x":58,"y":88,"w":67,"h":67,"fontFamily":"HDI-Regular","fontSize":18,"lineHeight":25.71,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 156, 73)","lines":1,"href":"/","scroll":"fixed 73"},
+  {"section":0,"region":"header","kind":"text","tag":"span","role":null,"text":"Menu","x":140,"y":133,"w":97,"h":23,"fontFamily":"HDICond-Regular","fontSize":15.75,"lineHeight":22.5,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"scroll":"fixed 73"},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":"link","text":"Imagem: Certeza Que Te Deixa Seguro","x":0,"y":30,"w":973,"h":492,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[900,455],"src":"https://www.hdiseguros.com.br/uploads/home/banner/banner-siteinstitucional-07-11-2025-12-47.png","href":"https://www.hdiseguros.com.br/"},
+  {"section":1,"region":"main","kind":"control","tag":"button","role":"button","text":"1","x":756,"y":486,"w":15,"h":15,"fontFamily":"sans-serif","fontSize":0,"lineHeight":0,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(77, 78, 76)","lines":0},
+  {"section":1,"region":"main","kind":"control","tag":"button","role":"button","text":"2","x":783,"y":486,"w":15,"h":15,"fontFamily":"sans-serif","fontSize":0,"lineHeight":0,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(77, 78, 76)","lines":0},
+  {"section":1,"region":"main","kind":"control","tag":"button","role":"button","text":"3","x":809,"y":486,"w":15,"h":15,"fontFamily":"sans-serif","fontSize":0,"lineHeight":0,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(77, 78, 76)","lines":0},
+  {"section":1,"region":"main","kind":"control","tag":"button","role":"button","text":"4","x":835,"y":486,"w":15,"h":15,"fontFamily":"sans-serif","fontSize":0,"lineHeight":0,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(77, 78, 76)","lines":0},
+  {"section":1,"region":"main","kind":"control","tag":"button","role":"button","text":"5","x":861,"y":486,"w":15,"h":15,"fontFamily":"sans-serif","fontSize":0,"lineHeight":0,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(77, 78, 76)","lines":0},
+  {"section":1,"region":"main","kind":"control","tag":"button","role":"button","text":"6","x":888,"y":486,"w":15,"h":15,"fontFamily":"sans-serif","fontSize":0,"lineHeight":0,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(77, 78, 76)","lines":0},
+  {"section":1,"region":"main","kind":"control","tag":"button","role":"button","text":"7","x":914,"y":486,"w":15,"h":15,"fontFamily":"sans-serif","fontSize":0,"lineHeight":0,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(77, 78, 76)","lines":0},
+  {"section":1,"region":"main","kind":"control","tag":"button","role":"button","text":"8","x":940,"y":486,"w":15,"h":15,"fontFamily":"sans-serif","fontSize":0,"lineHeight":0,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(77, 78, 76)","lines":0},
+  {"section":1,"region":"main","kind":"text","tag":"h1","role":"h1","text":"HDI Seguros","x":995,"y":52,"w":423,"h":48,"fontFamily":"HDI-Bold","fontSize":33.75,"lineHeight":48.21,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Direto ao ponto","x":995,"y":101,"w":423,"h":41,"fontFamily":"HDI-Bold","fontSize":28.8,"lineHeight":41.14,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":null,"text":"Acionar Seguro","x":1042,"y":187,"w":36,"h":36,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[39,39],"src":"https://www.hdiseguros.com.br/assets/portal/img/quickAccess/ico-assist-24h.svg"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":null,"text":"Abrir Assistência 24h","x":995,"y":164,"w":130,"h":130,"fontFamily":"HDI-Regular","fontSize":12.24,"lineHeight":17.49,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":2},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"link","text":"Aviso de Sinistro","x":1187,"y":196,"w":36,"h":36,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[43,42],"src":"https://www.hdiseguros.com.br/uploads/home/destaques_acesso_rapido/grupo-22161-07-11-2025-22-03.png","href":"https://avisodesinistro.hdi.com.br/"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Avisar um Sinistro","x":1140,"y":164,"w":130,"h":130,"fontFamily":"HDI-Regular","fontSize":12.24,"lineHeight":17.49,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"https://avisodesinistro.hdi.com.br/"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"link","text":"2ª via de boleto","x":1332,"y":187,"w":36,"h":36,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[39,39],"src":"https://www.hdiseguros.com.br/uploads/home/destaques_acesso_rapido/ico-segunda-via-29-07-2020-15-45.svg","href":"https://www.hdi.com.br/segurado/v2/portalDoSegurado/login"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Emitir 2ª via de boleto","x":1285,"y":164,"w":130,"h":130,"fontFamily":"HDI-Regular","fontSize":12.24,"lineHeight":17.49,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":2,"href":"https://www.hdi.com.br/segurado/v2/portalDoSegurado/login"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"link","text":"Portal do Segurado","x":1042,"y":332,"w":36,"h":36,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[40,40],"src":"https://www.hdiseguros.com.br/uploads/home/destaques_acesso_rapido/ico-group-07-05-2025-22-30.svg","href":"https://www.hdi.com.br/segurado/v2/portalDoSegurado/login"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Portal do Segurado","x":995,"y":309,"w":130,"h":130,"fontFamily":"HDI-Regular","fontSize":12.24,"lineHeight":17.49,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":2,"href":"https://www.hdi.com.br/segurado/v2/portalDoSegurado/login"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"link","text":"HDI Digital","x":1187,"y":341,"w":36,"h":36,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[40,34],"src":"https://www.hdiseguros.com.br/uploads/home/destaques_acesso_rapido/ico-hdi-digital-03-08-2020-15-57.svg","href":"http://www.hdi.com.br/hdidigital"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Portal do Corretor","x":1140,"y":309,"w":130,"h":130,"fontFamily":"HDI-Regular","fontSize":12.24,"lineHeight":17.49,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"http://www.hdi.com.br/hdidigital"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"link","text":"Portal do Terceiro","x":1332,"y":341,"w":36,"h":36,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[38,38],"src":"https://www.hdiseguros.com.br/uploads/home/destaques_acesso_rapido/ico-terceiro-29-07-2020-15-24.svg","href":"https://www.hdi.com.br/terceiro/cadastrar"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Portal do Terceiro","x":1285,"y":309,"w":130,"h":130,"fontFamily":"HDI-Regular","fontSize":12.24,"lineHeight":17.49,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.hdi.com.br/terceiro/cadastrar"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":null,"text":"Fique atento a Golpes! Não solicitamos dados ou enviamos cobrança por Whatsapp.…","x":0,"y":522,"w":1440,"h":44,"fontFamily":"Helvetica Neue","fontSize":16,"lineHeight":22.86,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"Ícone de Alerta","x":315,"y":532,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[24,24],"src":"https://www.hdiseguros.com.br/assets/portal/img/popup/exclamacao_branco.svg"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"Saiba mais","x":1037,"y":534,"w":84,"h":17,"fontFamily":"Helvetica Neue","fontSize":16,"lineHeight":22.86,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"/grupo-hdi/fraudes"},
+  {"section":3,"region":"main","kind":"control","tag":"button","role":"button","text":"Previous","x":0,"y":784,"w":36,"h":76,"fontFamily":"sans-serif","fontSize":0,"lineHeight":0,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgba(0, 0, 0, 0)","lines":0},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":"link","text":"Automóvel","x":118,"y":647,"w":124,"h":124,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[257,150],"src":"https://www.hdiseguros.com.br/uploads/produtos/categorias/auto-color-19-07-2018-15-56.svg","href":"https://www.hdiseguros.com.br/produtos/automovel"},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"h4","text":"Automóvel","x":103,"y":804,"w":154,"h":41,"fontFamily":"HDICond-Bold","fontSize":33.75,"lineHeight":48.21,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(77, 78, 76)","lines":1,"href":"https://www.hdiseguros.com.br/produtos/automovel"},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"link","text":"Seguro ideal para seu carro.","x":63,"y":850,"w":234,"h":22,"fontFamily":"HDI-Regular","fontSize":18,"lineHeight":25.71,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(119, 119, 119)","lines":1,"href":"https://www.hdiseguros.com.br/produtos/automovel"},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"link","text":"Saiba mais","x":136,"y":898,"w":88,"h":22,"fontFamily":"HDI-Regular","fontSize":18,"lineHeight":25.71,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 156, 73)","lines":1,"href":"https://www.hdiseguros.com.br/produtos/automovel"},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":"link","text":"Ícone: Residência","x":478,"y":647,"w":124,"h":124,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[159,150],"src":"https://www.hdiseguros.com.br/uploads/produtos/categorias/icone-03-08-2018-13-00.svg","href":"https://www.hdiseguros.com.br/produtos/residencia"},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"h4","text":"Residência","x":465,"y":804,"w":151,"h":41,"fontFamily":"HDICond-Bold","fontSize":33.75,"lineHeight":48.21,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(77, 78, 76)","lines":1,"href":"https://www.hdiseguros.com.br/produtos/residencia"},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"link","text":"Segurança para o seu lar!","x":433,"y":850,"w":213,"h":22,"fontFamily":"HDI-Regular","fontSize":18,"lineHeight":25.71,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(119, 119, 119)","lines":1,"href":"https://www.hdiseguros.com.br/produtos/residencia"},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"link","text":"Saiba mais","x":496,"y":898,"w":88,"h":22,"fontFamily":"HDI-Regular","fontSize":18,"lineHeight":25.71,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 156, 73)","lines":1,"href":"https://www.hdiseguros.com.br/produtos/residencia"},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":"link","text":"Vida","x":838,"y":647,"w":124,"h":124,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[176,150],"src":"https://www.hdiseguros.com.br/uploads/produtos/categorias/seguro-vida-20-11-2020-13-57.svg","href":"https://www.hdiseguros.com.br/produtos/vida"},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"h4","text":"Vida","x":869,"y":804,"w":63,"h":41,"fontFamily":"HDICond-Bold","fontSize":33.75,"lineHeight":48.21,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(77, 78, 76)","lines":1,"href":"https://www.hdiseguros.com.br/produtos/vida"},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"link","text":"Proteção para o seu time!","x":792,"y":850,"w":216,"h":22,"fontFamily":"HDI-Regular","fontSize":18,"lineHeight":25.71,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(119, 119, 119)","lines":1,"href":"https://www.hdiseguros.com.br/produtos/vida"},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"link","text":"Saiba mais","x":856,"y":898,"w":88,"h":22,"fontFamily":"HDI-Regular","fontSize":18,"lineHeight":25.71,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 156, 73)","lines":1,"href":"https://www.hdiseguros.com.br/produtos/vida"},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":"link","text":"Ícone: Moto","x":1198,"y":647,"w":124,"h":124,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[215,150],"src":"https://www.hdiseguros.com.br/uploads/produtos/categorias/icone-03-08-2018-14-27.svg","href":"https://www.hdiseguros.com.br/produtos/moto"},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"h4","text":"Moto","x":1222,"y":804,"w":76,"h":41,"fontFamily":"HDICond-Bold","fontSize":33.75,"lineHeight":48.21,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(77, 78, 76)","lines":1,"href":"https://www.hdiseguros.com.br/produtos/moto"},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"link","text":"Proteção contra imprevistos.","x":1141,"y":850,"w":238,"h":22,"fontFamily":"HDI-Regular","fontSize":18,"lineHeight":25.71,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(119, 119, 119)","lines":1,"href":"https://www.hdiseguros.com.br/produtos/moto"},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"link","text":"Saiba mais","x":1216,"y":898,"w":88,"h":22,"fontFamily":"HDI-Regular","fontSize":18,"lineHeight":25.71,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 156, 73)","lines":1,"href":"https://www.hdiseguros.com.br/produtos/moto"},
+  {"section":3,"region":"main","kind":"control","tag":"button","role":"button","text":"Next","x":1404,"y":784,"w":36,"h":76,"fontFamily":"sans-serif","fontSize":0,"lineHeight":0,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgba(0, 0, 0, 0)","lines":0},
+  {"section":4,"region":"main","kind":"image","tag":"img","role":null,"text":"Whatsapp HDI Seguros","x":-15,"y":997,"w":735,"h":237,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[1520,490],"src":"https://www.hdiseguros.com.br/assets/portal/img/banners/whatsapp.png"},
+  {"section":4,"region":"main","kind":"image","tag":"img","role":null,"text":"Aplicativo HDI Seguros","x":720,"y":997,"w":735,"h":237,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[1520,490],"src":"https://www.hdiseguros.com.br/assets/portal/img/banners/aplicativo.png"},
+  {"section":5,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Prazer, eu sou a Sofia! :)","x":561,"y":1511,"w":317,"h":39,"fontFamily":"HDI-Bold","fontSize":27,"lineHeight":38.57,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(77, 78, 76)","lines":1},
+  {"section":5,"region":"main","kind":"text","tag":"p","role":null,"text":"Estou aqui para te ajudar no que você precisar. Para falar comigo, clique no bo…","x":561,"y":1570,"w":317,"h":89,"fontFamily":"HDICond-Regular","fontSize":19.8,"lineHeight":29.7,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(119, 119, 119)","lines":3},
+  {"section":5,"region":"main","kind":"control","tag":"a","role":"link","text":"Iniciar Chat","x":561,"y":1698,"w":317,"h":58,"fontFamily":"HDICond-Bold","fontSize":22.5,"lineHeight":28.13,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"#"},
+  {"section":5,"region":"main","kind":"text","tag":"h4","role":"h4","text":"Portal do Segurado","x":150,"y":1501,"w":263,"h":65,"fontFamily":"HDI-Bold","fontSize":32.4,"lineHeight":32.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":2},
+  {"section":5,"region":"main","kind":"text","tag":"p","role":null,"text":"No Portal do Segurado HDI você tem todas as suas informações e dados em um só l…","x":150,"y":1584,"w":263,"h":135,"fontFamily":"HDICond-Regular","fontSize":18,"lineHeight":27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":5},
+  {"section":5,"region":"main","kind":"control","tag":"a","role":"link","text":"Clique e acesse","x":150,"y":1737,"w":189,"h":39,"fontFamily":"HDICond-Bold","fontSize":18,"lineHeight":25.71,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(0, 156, 73)","lines":1,"href":"https://www.hdi.com.br/segurado/v2/portalDoSegurado/login"},
+  {"section":5,"region":"main","kind":"text","tag":"h4","role":"h4","text":"Acesso rápido","x":1028,"y":1501,"w":263,"h":32,"fontFamily":"HDI-Bold","fontSize":32.4,"lineHeight":32.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":5,"region":"main","kind":"control","tag":"a","role":"link","text":"Cadastro de corretores","x":1043,"y":1549,"w":196,"h":22,"fontFamily":"HDICond-Regular","fontSize":18,"lineHeight":25.71,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.yelumseguros.com.br/Pages/corretor/seja-nosso-parceiro.aspx?tpc=1"},
+  {"section":5,"region":"main","kind":"control","tag":"a","role":"link","text":"Sinistro - Segurado","x":1043,"y":1585,"w":157,"h":22,"fontFamily":"HDICond-Regular","fontSize":18,"lineHeight":25.71,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"https://avisodesinistro.hdi.com.br/"},
+  {"section":5,"region":"main","kind":"control","tag":"a","role":"link","text":"Sinistro - Terceiro","x":1043,"y":1621,"w":145,"h":22,"fontFamily":"HDICond-Regular","fontSize":18,"lineHeight":25.71,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/servicos/portal-do-terceiro"},
+  {"section":5,"region":"main","kind":"control","tag":"a","role":"link","text":"Portal do Corretor","x":1043,"y":1657,"w":158,"h":22,"fontFamily":"HDICond-Regular","fontSize":18,"lineHeight":25.71,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"http://www.hdi.com.br/hdidigital"},
+  {"section":5,"region":"main","kind":"control","tag":"a","role":"link","text":"Portal do Colaborador","x":1043,"y":1692,"w":192,"h":22,"fontFamily":"HDICond-Regular","fontSize":18,"lineHeight":25.71,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.hdi.com.br/hdi_intranet/login_form/"},
+  {"section":5,"region":"main","kind":"control","tag":"a","role":"link","text":"Portal de Serviços","x":1043,"y":1728,"w":148,"h":22,"fontFamily":"HDICond-Regular","fontSize":18,"lineHeight":25.71,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"http://www.hdi.com.br/hdiprestador"},
+  {"section":5,"region":"main","kind":"control","tag":"a","role":"link","text":"CitNet","x":1043,"y":1764,"w":49,"h":22,"fontFamily":"HDICond-Regular","fontSize":18,"lineHeight":25.71,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.hdi.com.br/citnet/Index.asp"},
+  {"section":6,"region":"main","kind":"image","tag":"img","role":"link","text":"Assistência 24h","x":150,"y":1859,"w":360,"h":203,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[336,189],"src":"https://www.hdiseguros.com.br/uploads/home/destaques-servicos/assist-24h-25-10-2022-14-20.jpg","href":"/servicos/assistencia-24h"},
+  {"section":6,"region":"main","kind":"control","tag":"a","role":"link","text":"Assistência 24h","x":150,"y":1859,"w":360,"h":203,"fontFamily":"HDICond-Bold","fontSize":31.5,"lineHeight":45,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"/servicos/assistencia-24h"},
+  {"section":6,"region":"main","kind":"image","tag":"img","role":"link","text":"Oficinas","x":540,"y":1859,"w":360,"h":203,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[336,189],"src":"https://www.hdiseguros.com.br/uploads/home/destaques-servicos/oficinas-29-07-2020-15-19.jpg","href":"/servicos/oficinas-referenciadas"},
+  {"section":6,"region":"main","kind":"control","tag":"a","role":"link","text":"Oficinas","x":540,"y":1859,"w":360,"h":203,"fontFamily":"HDICond-Bold","fontSize":31.5,"lineHeight":45,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"/servicos/oficinas-referenciadas"},
+  {"section":6,"region":"main","kind":"image","tag":"img","role":"link","text":"Corretores","x":930,"y":1859,"w":360,"h":203,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[336,189],"src":"https://www.hdiseguros.com.br/uploads/home/destaques-servicos/corretores-29-07-2020-15-53.jpg","href":"/servicos/corretores"},
+  {"section":6,"region":"main","kind":"control","tag":"a","role":"link","text":"Corretores","x":930,"y":1859,"w":360,"h":203,"fontFamily":"HDICond-Bold","fontSize":31.5,"lineHeight":45,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"/servicos/corretores"},
+  {"section":6,"region":"main","kind":"image","tag":"img","role":"link","text":"Filiais","x":150,"y":2081,"w":360,"h":203,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[336,189],"src":"https://www.hdiseguros.com.br/uploads/home/destaques-servicos/filiais-29-07-2020-15-46.jpg","href":"/servicos/filiais"},
+  {"section":6,"region":"main","kind":"control","tag":"a","role":"link","text":"Filiais","x":150,"y":2081,"w":360,"h":203,"fontFamily":"HDICond-Bold","fontSize":31.5,"lineHeight":45,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"/servicos/filiais"},
+  {"section":6,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Veja também:","x":150,"y":2303,"w":1140,"h":48,"fontFamily":"HDICond-Bold","fontSize":33.75,"lineHeight":48.21,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(77, 78, 76)","lines":1},
+  {"section":6,"region":"main","kind":"image","tag":"img","role":"link","text":"Telefones úteis","x":133,"y":2363,"w":374,"h":374,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[400,400],"src":"https://www.hdiseguros.com.br/uploads/home/destaques/site-hdi-telefones-uteis-03-02-2020-16-36.png","href":"/contato/telefones-uteis"},
+  {"section":6,"region":"main","kind":"control","tag":"a","role":"h5","text":"Telefones Úteis","x":150,"y":2662,"w":144,"h":24,"fontFamily":"HDI-Bold","fontSize":20.25,"lineHeight":20.25,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 156, 73)","lines":1,"href":"/contato/telefones-uteis"},
+  {"section":6,"region":"main","kind":"text","tag":"p","role":null,"text":"Estamos prontos para te auxiliar no que for preciso.","x":150,"y":2689,"w":257,"h":51,"fontFamily":"HDICond-Regular","fontSize":18,"lineHeight":25.71,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(77, 78, 76)","lines":2},
+  {"section":6,"region":"main","kind":"control","tag":"a","role":"link","text":"Saiba mais","x":470,"y":2700,"w":40,"h":40,"fontFamily":"HDI-Regular","fontSize":18,"lineHeight":25.71,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 156, 73)","lines":1,"href":"/contato/telefones-uteis"},
+  {"section":6,"region":"main","kind":"image","tag":"img","role":"link","text":"Foto: Fachada da sede da HDI na Alemanha","x":523,"y":2363,"w":374,"h":374,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[400,400],"src":"https://www.hdiseguros.com.br/uploads/home/destaques/destaque-historia-09-08-2018-17-22.jpg","href":"/grupo-hdi/nossa-historia"},
+  {"section":6,"region":"main","kind":"control","tag":"a","role":"h5","text":"Conheça o Grupo HDI","x":540,"y":2662,"w":205,"h":24,"fontFamily":"HDI-Bold","fontSize":20.25,"lineHeight":20.25,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 156, 73)","lines":1,"href":"/grupo-hdi/nossa-historia"},
+  {"section":6,"region":"main","kind":"text","tag":"p","role":null,"text":"Mais de 60 filiais e escritórios no Brasil.","x":540,"y":2689,"w":257,"h":51,"fontFamily":"HDICond-Regular","fontSize":18,"lineHeight":25.71,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(77, 78, 76)","lines":2},
+  {"section":6,"region":"main","kind":"control","tag":"a","role":"link","text":"Saiba mais","x":860,"y":2700,"w":40,"h":40,"fontFamily":"HDI-Regular","fontSize":18,"lineHeight":25.71,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 156, 73)","lines":1,"href":"/grupo-hdi/nossa-historia"},
+  {"section":7,"region":"footer","kind":"image","tag":"h2","role":"h2","text":"","x":150,"y":2885,"w":97,"h":97,"bg":true,"fit":"62% auto","src":"https://www.hdiseguros.com.br/assets/portal/img/logos/logo.svg"},
+  {"section":7,"region":"footer","kind":"text","tag":"h2","role":"h2","text":"HDI Seguros","x":150,"y":2885,"w":97,"h":97,"fontFamily":"HDI-Bold","fontSize":27,"lineHeight":38.57,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":7,"region":"footer","kind":"text","tag":"p","role":null,"text":"HDI Seguros - Todos os direitos reservados","x":287,"y":2885,"w":256,"h":23,"fontFamily":"HDICond-Regular","fontSize":16,"lineHeight":22.86,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":7,"region":"footer","kind":"text","tag":"p","role":null,"text":"Nosso WhatsApp (11) 99524-8188","x":287,"y":2918,"w":256,"h":23,"fontFamily":"HDICond-Regular","fontSize":16,"lineHeight":22.86,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"FALE COM A GENTE!","x":287,"y":2951,"w":223,"h":37,"fontFamily":"HDICond-Bold","fontSize":16,"lineHeight":22.86,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"https://api.whatsapp.com/send/?phone=%2B5511995248188&text&type=phone_number&app_absent=0"},
+  {"section":7,"region":"footer","kind":"image","tag":"img","role":"link","text":"","x":317,"y":2959,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[24,24],"src":"https://www.hdiseguros.com.br/assets/portal/img/icons/redes-sociais/wp-icon.svg","href":"https://api.whatsapp.com/send/?phone=%2B5511995248188&text&type=phone_number&app_absent=0"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Política de Privacidade","x":843,"y":2885,"w":136,"h":23,"fontFamily":"HDICond-Regular","fontSize":16,"lineHeight":22.86,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(153, 153, 153)","lines":1,"href":"/politica-de-privacidade"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Mapa do site","x":1002,"y":2885,"w":79,"h":23,"fontFamily":"HDICond-Regular","fontSize":16,"lineHeight":22.86,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(153, 153, 153)","lines":1,"href":"/mapa-do-site"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Trabalhe Conosco","x":1102,"y":2885,"w":107,"h":23,"fontFamily":"HDICond-Regular","fontSize":16,"lineHeight":22.86,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(153, 153, 153)","lines":1,"href":"/contato/trabalhe-conosco"}
+ ]
+}

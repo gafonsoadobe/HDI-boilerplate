@@ -1,0 +1,143 @@
+.list-news {
+    position: relative;
+    float: left;
+    width: 100%;
+    margin: 3.750em 0;
+}
+
+.list-news .item {
+    margin-bottom: 2em;
+    min-height: 510px;
+}
+
+.list-news .item .thumb {
+    position: relative;
+    float: left;
+    width: 100%;
+    margin-bottom: 1.5em;
+}
+
+.list-news .item .thumb img {
+    width: 100%;
+    height: auto;
+}
+
+.list-news .item .thumb .data {
+    display: block;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    font-size: 1em;
+    color: #a6a7a6;
+    background: #fff;
+    padding-top: .2em;
+    padding-right: .4em;
+    font-family: 'HDICond-Regular';
+}
+
+.list-news .item a {
+    color: #009c49;
+    position: relative;
+    margin-left: 15px;
+}
+
+.list-news .item a.a-content {
+    text-decoration: none !important;
+}
+
+.list-news .item a.arrow::before {
+    display: block;
+    content: '';
+    position: absolute;
+    width: 4px;
+    height: 6px;
+    background: url(/assets/portal/img/bullets/pixelr.gif) center no-repeat;
+    top: 7px;
+    left: -13px;
+}
+
+.list-news .item h5 {
+    font-size: 1.875em;
+    line-height: 100%;
+}
+
+.list-news .item p {
+    color: #a6a7a6;
+}
+
+article .news {
+    position: relative;
+    float: left;
+    width: 100%;
+    margin-top: 2em;
+}
+
+article .news .thumb {
+    position: relative;
+    float: left;
+    width: 100%;
+    margin-bottom: 1em;
+}
+
+article .news .thumb img {
+    width: 100%;
+    height: auto;
+}
+
+article .news p {
+    position: relative;
+    float: left;
+    width: 100%;
+    margin: 0;
+    color: #646464;
+    font-size: 1.125em;
+}
+
+.content-body aside .side-box .title-aside {
+    font-family: 'HDICond-Regular';
+    font-size: 1.875em;
+}
+
+aside .item-news {
+    margin-bottom: 1em;
+    padding-bottom: 1em;
+    border-bottom: 1px solid #00853e;
+    position: relative;
+    float: left;
+    width: 100%;
+}
+
+aside .item-news img {
+    width: 100%;
+    height: auto;
+}
+
+aside .item-news a {
+    color: #fff;
+    position: relative;
+    margin-left: 15px;
+    font-family: 'HDI-Italic';
+    font-size: 0.838em;
+}
+
+aside .item-news a::before {
+    display: block;
+    content: '';
+    position: absolute;
+    width: 4px;
+    height: 6px;
+    background: url(/assets/portal/img/bullets/pixelr.gif) center no-repeat;
+    top: 7px;
+    left: -13px;
+}
+
+aside .item-news .data {
+    font-size: 0.813em;
+    font-family: 'HDICond-Regular';
+}
+
+aside .item-news h5 {
+    font-size: 1.063em;
+    font-family: 'HDICond-Bold';
+    margin: .3em 0;
+}

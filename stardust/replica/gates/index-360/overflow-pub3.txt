@@ -1,0 +1,8 @@
+measure  https://main--e2ce2855--aemcoder.aem.page/
+  widths 360 · 1 selector(s) · 1 props · first match
+
+@ 360px
+  root  scrollWidth   360  viewport 360  scrollHeight   4269
+  html
+       x     0  y      0  w   360  h  4269  vis  "+ - HDI Seguros Certeza Que Te Deixa Se…"
+      display: block

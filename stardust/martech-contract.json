@@ -1,0 +1,616 @@
+{
+ "_provenance": {
+  "writtenBy": "stardust:dynamics plan",
+  "writtenAt": "2026-12-17T21:38:37.508Z",
+  "input": "stardust/current/_dynamics.json",
+  "martech": "stardust/martech"
+ },
+ "productionHosts": [
+  "www.hdiseguros.com.br"
+ ],
+ "consent": {
+  "cmp": {
+   "vendor": "AdOpt",
+   "enabled": false,
+   "src": "https://tag.goadopt.io/injector.js?website_code=de08dd61-aa9d-4540-896d-26168d91e905",
+   "attrs": {},
+   "groups": null,
+   "event": null,
+   "from": "stardust/current/pages/index.html: <script src=\"//tag.goadopt.io/injector.js?website_code=…\" class=\"adopt-injector\"> + <meta name=\"adopt-website-id\">; disclaimer-api.goadopt.io/api/tag/get-consent XHR",
+   "note": "AdOpt is not in vendors.json; added by the run from the captured page. The source also emits <meta name=\"adopt-website-id\" content=\"de08dd61-aa9d-4540-896d-26168d91e905\"> — copy it into head.html when the owner enables the CMP."
+  },
+  "model": "owner-decision",
+  "categories": [],
+  "ruleSets": 0,
+  "consentMode": {
+   "pages": 0,
+   "of": 1,
+   "libraries": [
+    "tags/www.googletagmanager.com-gtm-GTM-NKJZBW2.js"
+   ]
+  }
+ },
+ "routes": [
+  {
+   "id": "google-tag-manager",
+   "vendor": "Google Tag Manager",
+   "src": "https://www.googletagmanager.com/gtm.js?id=GTM-NKJZBW2",
+   "boot": "gtm",
+   "category": null,
+   "cmpGroups": [],
+   "enabled": false
+  }
+ ],
+ "otherTags": [
+  "analytics: Google Analytics / Ads",
+  "analytics: session replay",
+  "marketing: ad / retargeting pixel"
+ ],
+ "tagManagers": [
+  "Google Tag Manager"
+ ],
+ "dataLayers": [
+  "dataLayer"
+ ],
+ "tagNotes": {
+  "Google Tag Manager": {
+   "rules": [
+    {
+     "name": "click botao-direto-hdi-digital-pt",
+     "paths": [],
+     "selectors": [
+      ".botao-direto-hdi-digital-pt > .home-quick-access-item",
+      ".botao-direto-hdi-digital-pt > .home-quick-access-item > img",
+      ".botao-direto-hdi-digital-pt > .home-quick-access-item > .home-quick-access-title"
+     ],
+     "events": [
+      "gtm.click"
+     ],
+     "consentGroups": [],
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-NKJZBW2.js resource.predicates (container version 154)"
+    },
+    {
+     "name": "click botao-direto-2-via-en",
+     "paths": [],
+     "selectors": [
+      ".botao-direto-2-via-en > .home-quick-access-item",
+      ".botao-direto-2-via-en > .home-quick-access-item > img",
+      ".botao-direto-2-via-en > .home-quick-access-item > .home-quick-access-title"
+     ],
+     "events": [
+      "gtm.click"
+     ],
+     "consentGroups": [],
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-NKJZBW2.js resource.predicates (container version 154)"
+    },
+    {
+     "name": "click botao-direto-2-via-pt",
+     "paths": [],
+     "selectors": [
+      ".botao-direto-2-via-pt > .home-quick-access-item",
+      ".botao-direto-2-via-pt > .home-quick-access-item > img",
+      ".botao-direto-2-via-pt > .home-quick-access-item > .home-quick-access-title"
+     ],
+     "events": [
+      "gtm.click"
+     ],
+     "consentGroups": [],
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-NKJZBW2.js resource.predicates (container version 154)"
+    },
+    {
+     "name": "click botao-direto-portal-terceiro-pt",
+     "paths": [],
+     "selectors": [
+      ".botao-direto-portal-terceiro-pt > .home-quick-access-item",
+      ".botao-direto-portal-terceiro-pt > .home-quick-access-item > img",
+      ".botao-direto-portal-terceiro-pt > .home-quick-access-item > .home-quick-access-title"
+     ],
+     "events": [
+      "gtm.click"
+     ],
+     "consentGroups": [],
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-NKJZBW2.js resource.predicates (container version 154)"
+    },
+    {
+     "name": "click botao-direto-assistencia-24h-en",
+     "paths": [],
+     "selectors": [
+      ".botao-direto-assistencia-24h-en > .home-quick-access-item",
+      ".botao-direto-assistencia-24h-en > .home-quick-access-item > img",
+      ".botao-direto-assistencia-24h-en > .home-quick-access-item > .home-quick-access-title"
+     ],
+     "events": [
+      "gtm.click"
+     ],
+     "consentGroups": [],
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-NKJZBW2.js resource.predicates (container version 154)"
+    },
+    {
+     "name": "click botao-direto-aviso-sinistro-en",
+     "paths": [],
+     "selectors": [
+      ".botao-direto-aviso-sinistro-en > .home-quick-access-item",
+      ".botao-direto-aviso-sinistro-en > .home-quick-access-item > img",
+      ".botao-direto-aviso-sinistro-en > .home-quick-access-item > .home-quick-access-title"
+     ],
+     "events": [
+      "gtm.click"
+     ],
+     "consentGroups": [],
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-NKJZBW2.js resource.predicates (container version 154)"
+    },
+    {
+     "name": "click botao-direto-aviso-sinistro-pt",
+     "paths": [],
+     "selectors": [
+      ".botao-direto-aviso-sinistro-pt > .home-quick-access-item",
+      ".botao-direto-aviso-sinistro-pt > .home-quick-access-item > img",
+      ".botao-direto-aviso-sinistro-pt > .home-quick-access-item > .home-quick-access-title"
+     ],
+     "events": [
+      "gtm.click"
+     ],
+     "consentGroups": [],
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-NKJZBW2.js resource.predicates (container version 154)"
+    },
+    {
+     "name": "click botao-direto-assistencia-24h-pt",
+     "paths": [],
+     "selectors": [
+      ".botao-direto-assistencia-24h-pt > .home-quick-access-item",
+      ".botao-direto-assistencia-24h-pt > .home-quick-access-item > img",
+      ".botao-direto-assistencia-24h-pt > .home-quick-access-item > .home-quick-access-title"
+     ],
+     "events": [
+      "gtm.click"
+     ],
+     "consentGroups": [],
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-NKJZBW2.js resource.predicates (container version 154)"
+    },
+    {
+     "name": "click botao-direto-canais-digitais-pt",
+     "paths": [],
+     "selectors": [
+      ".botao-direto-canais-digitais-pt > .home-quick-access-item",
+      ".botao-direto-canais-digitais-pt > .home-quick-access-item > img",
+      ".botao-direto-canais-digitais-pt > .home-quick-access-item > .home-quick-access-title"
+     ],
+     "events": [
+      "gtm.click"
+     ],
+     "consentGroups": [],
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-NKJZBW2.js resource.predicates (container version 154)"
+    },
+    {
+     "name": "click botao-direto-corretores-pt",
+     "paths": [],
+     "selectors": [
+      ".botao-direto-corretores-pt > .home-quick-access-item",
+      ".botao-direto-corretores-pt > .home-quick-access-item > imgs-item",
+      ".botao-direto-corretores-pt > .home-quick-access-item > .home-quick-access-title"
+     ],
+     "events": [
+      "gtm.click"
+     ],
+     "consentGroups": [],
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-NKJZBW2.js resource.predicates (container version 154)"
+    },
+    {
+     "name": "click botao-direto-corretores-en",
+     "paths": [],
+     "selectors": [
+      ".botao-direto-corretores-en > .home-quick-access-item",
+      ".botao-direto-corretores-en > .home-quick-access-item > img",
+      ".botao-direto-corretores-en > .home-quick-access-item > .home-quick-access-title"
+     ],
+     "events": [
+      "gtm.click"
+     ],
+     "consentGroups": [],
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-NKJZBW2.js resource.predicates (container version 154)"
+    },
+    {
+     "name": "click botao-direto-aplicativos-en",
+     "paths": [],
+     "selectors": [
+      ".botao-direto-aplicativos-en > .home-quick-access-item",
+      ".botao-direto-aplicativos-en > .home-quick-access-item > img",
+      ".botao-direto-aplicativos-en > .home-quick-access-item > .home-quick-access-title"
+     ],
+     "events": [
+      "gtm.click"
+     ],
+     "consentGroups": [],
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-NKJZBW2.js resource.predicates (container version 154)"
+    },
+    {
+     "name": "click botao-direto-aplicativos-pt",
+     "paths": [],
+     "selectors": [
+      ".botao-direto-aplicativos-pt > .home-quick-access-item",
+      ".botao-direto-aplicativos-pt > .home-quick-access-item > img",
+      ".botao-direto-aplicativos-pt > .home-quick-access-item > .home-quick-access-title"
+     ],
+     "events": [
+      "gtm.click"
+     ],
+     "consentGroups": [],
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-NKJZBW2.js resource.predicates (container version 154)"
+    },
+    {
+     "name": "click botao-servicos-assistencia-24h-en",
+     "paths": [],
+     "selectors": [
+      ".botao-servicos-assistencia-24h-en > .home-highlight-service--img > img",
+      ".botao-servicos-assistencia-24h-en > .home-highlight-service-title"
+     ],
+     "events": [
+      "gtm.click"
+     ],
+     "consentGroups": [],
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-NKJZBW2.js resource.predicates (container version 154)"
+    },
+    {
+     "name": "click botao-direto-portal-segurado-pt",
+     "paths": [],
+     "selectors": [
+      ".botao-direto-portal-segurado-pt > .home-quick-access-item",
+      ".botao-direto-portal-segurado-pt > .home-quick-access-item > img",
+      ".botao-direto-portal-segurado-pt > .home-quick-access-item > .home-quick-access-title"
+     ],
+     "events": [
+      "gtm.click"
+     ],
+     "consentGroups": [],
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-NKJZBW2.js resource.predicates (container version 154)"
+    },
+    {
+     "name": "click botao-servicos-assistencia-24h-pt",
+     "paths": [],
+     "selectors": [
+      ".botao-servicos-assistencia-24h-pt > .home-highlight-service--img > img",
+      ".botao-servicos-assistencia-24h-pt > .home-highlight-service-title"
+     ],
+     "events": [
+      "gtm.click"
+     ],
+     "consentGroups": [],
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-NKJZBW2.js resource.predicates (container version 154)"
+    },
+    {
+     "name": "click botao-servicos-bate-pronto-en",
+     "paths": [],
+     "selectors": [
+      ".botao-servicos-bate-pronto-en > .home-highlight-service--img > img",
+      ".botao-servicos-bate-pronto-en > .home-highlight-service-title"
+     ],
+     "events": [
+      "gtm.click"
+     ],
+     "consentGroups": [],
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-NKJZBW2.js resource.predicates (container version 154)"
+    },
+    {
+     "name": "click botao-servicos-bate-pronto-pt",
+     "paths": [],
+     "selectors": [
+      ".botao-servicos-bate-pronto-pt > .home-highlight-service--img > img",
+      ".botao-servicos-bate-pronto-pt > .home-highlight-service-title"
+     ],
+     "events": [
+      "gtm.click"
+     ],
+     "consentGroups": [],
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-NKJZBW2.js resource.predicates (container version 154)"
+    },
+    {
+     "name": "click botao-servicos-oficinas-en",
+     "paths": [],
+     "selectors": [
+      ".botao-servicos-oficinas-en > .home-highlight-service--img > img",
+      ".botao-servicos-oficinas-en > .home-highlight-service-title"
+     ],
+     "events": [
+      "gtm.click"
+     ],
+     "consentGroups": [],
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-NKJZBW2.js resource.predicates (container version 154)"
+    },
+    {
+     "name": "click botao-servicos-oficinas-pt",
+     "paths": [],
+     "selectors": [
+      ".botao-servicos-oficinas-pt > .home-highlight-service--img > img",
+      ".botao-servicos-oficinas-pt > .home-highlight-service-title"
+     ],
+     "events": [
+      "gtm.click"
+     ],
+     "consentGroups": [],
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-NKJZBW2.js resource.predicates (container version 154)"
+    },
+    {
+     "name": "click botao-servicos-corretores-en",
+     "paths": [],
+     "selectors": [
+      ".botao-servicos-corretores-en > .home-highlight-service--img > img",
+      ".botao-servicos-corretores-en > .home-highlight-service-title"
+     ],
+     "events": [
+      "gtm.click"
+     ],
+     "consentGroups": [],
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-NKJZBW2.js resource.predicates (container version 154)"
+    },
+    {
+     "name": "click botao-servicos-corretores-pt",
+     "paths": [],
+     "selectors": [
+      ".botao-servicos-corretores-pt > .home-highlight-service--img > img",
+      ".botao-servicos-corretores-pt > .home-highlight-service-title"
+     ],
+     "events": [
+      "gtm.click"
+     ],
+     "consentGroups": [],
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-NKJZBW2.js resource.predicates (container version 154)"
+    },
+    {
+     "name": "click botao-servicos-aplicativos-en",
+     "paths": [],
+     "selectors": [
+      ".botao-servicos-aplicativos-en > .home-highlight-service--img > img",
+      ".botao-servicos-aplicativos-en > .home-highlight-service-title"
+     ],
+     "events": [
+      "gtm.click"
+     ],
+     "consentGroups": [],
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-NKJZBW2.js resource.predicates (container version 154)"
+    },
+    {
+     "name": "click botao-servicos-aplicativos-pt",
+     "paths": [],
+     "selectors": [
+      ".botao-servicos-aplicativos-pt > .home-highlight-service--img > img",
+      ".botao-servicos-aplicativos-pt > .home-highlight-service-title"
+     ],
+     "events": [
+      "gtm.click"
+     ],
+     "consentGroups": [],
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-NKJZBW2.js resource.predicates (container version 154)"
+    },
+    {
+     "name": "click botao-servicos-filiais-pt",
+     "paths": [],
+     "selectors": [
+      ".botao-servicos-filiais-pt > .home-highlight-service--img > img",
+      ".botao-servicos-filiais-pt > .home-highlight-service-title"
+     ],
+     "events": [
+      "gtm.click"
+     ],
+     "consentGroups": [],
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-NKJZBW2.js resource.predicates (container version 154)"
+    },
+    {
+     "name": "click botao-servicos-filiais-en",
+     "paths": [],
+     "selectors": [
+      ".botao-servicos-filiais-en > .home-highlight-service--img > img",
+      ".botao-servicos-filiais-en > .home-highlight-service-title"
+     ],
+     "events": [
+      "gtm.click"
+     ],
+     "consentGroups": [],
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-NKJZBW2.js resource.predicates (container version 154)"
+    },
+    {
+     "name": "click botao-direto-canais-digitais-en",
+     "paths": [],
+     "selectors": [
+      ".botao-direto-canais-digitais-en > .home-quick-access-item",
+      ".botao-direto-canais-digitais-en > .home-quick-access-item > .home-quick-access-title",
+      ".botao-direto-canais-digitais-en > .home-quick-access-item > img"
+     ],
+     "events": [
+      "gtm.click"
+     ],
+     "consentGroups": [],
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-NKJZBW2.js resource.predicates (container version 154)"
+    },
+    {
+     "name": "click other",
+     "paths": [],
+     "selectors": [
+      "#floatSofia",
+      ".img",
+      ".carousel__item > a > .home-banner-img > .img-responsive, #slick-slide00 > * > .carousel__item > a > .home-banner-img > .img-responsive *"
+     ],
+     "events": [
+      "gtm.click"
+     ],
+     "consentGroups": [],
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-NKJZBW2.js resource.predicates (container version 154)"
+    }
+   ],
+   "dataElements": [
+    {
+     "name": "__v",
+     "selectors": [
+      "gtm.elementUrl"
+     ],
+     "source": "dom",
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-NKJZBW2.js resource.macros (container version 154)"
+    },
+    {
+     "name": "__v",
+     "selectors": [
+      "gtm.elementClasses"
+     ],
+     "source": "dom",
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-NKJZBW2.js resource.macros (container version 154)"
+    },
+    {
+     "name": "__v",
+     "selectors": [
+      "gtm.element"
+     ],
+     "source": "dom",
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-NKJZBW2.js resource.macros (container version 154)"
+    },
+    {
+     "name": "__v",
+     "selectors": [
+      "gtm.triggers"
+     ],
+     "source": "dom",
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-NKJZBW2.js resource.macros (container version 154)"
+    },
+    {
+     "name": "__j",
+     "selectors": [
+      "perguntaUsuario"
+     ],
+     "source": "dom",
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-NKJZBW2.js resource.macros (container version 154)"
+    },
+    {
+     "name": "__v",
+     "selectors": [
+      "gtm.elementClasses"
+     ],
+     "source": "dom",
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-NKJZBW2.js resource.macros (container version 154)"
+    },
+    {
+     "name": "__d",
+     "selectors": [
+      "macro,13"
+     ],
+     "source": "dom",
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-NKJZBW2.js resource.macros (container version 154)"
+    },
+    {
+     "name": "__j",
+     "selectors": [
+      "ortiz"
+     ],
+     "source": "dom",
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-NKJZBW2.js resource.macros (container version 154)"
+    },
+    {
+     "name": "__j",
+     "selectors": [
+      "cep"
+     ],
+     "source": "dom",
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-NKJZBW2.js resource.macros (container version 154)"
+    },
+    {
+     "name": "__j",
+     "selectors": [
+      "place"
+     ],
+     "source": "dom",
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-NKJZBW2.js resource.macros (container version 154)"
+    },
+    {
+     "name": "__v",
+     "selectors": [
+      "google.maps.event.trigger"
+     ],
+     "source": "dom",
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-NKJZBW2.js resource.macros (container version 154)"
+    },
+    {
+     "name": "__j",
+     "selectors": [
+      "Email"
+     ],
+     "source": "dom",
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-NKJZBW2.js resource.macros (container version 154)"
+    },
+    {
+     "name": "__d",
+     "selectors": [
+      "class"
+     ],
+     "source": "dom",
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-NKJZBW2.js resource.macros (container version 154)"
+    },
+    {
+     "name": "__v",
+     "selectors": [
+      "attributes.response"
+     ],
+     "source": "dom",
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-NKJZBW2.js resource.macros (container version 154)"
+    },
+    {
+     "name": "__v",
+     "selectors": [
+      "attributes.response.message"
+     ],
+     "source": "dom",
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-NKJZBW2.js resource.macros (container version 154)"
+    },
+    {
+     "name": "__v",
+     "selectors": [
+      "attributes.response.type"
+     ],
+     "source": "dom",
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-NKJZBW2.js resource.macros (container version 154)"
+    },
+    {
+     "name": "__d",
+     "selectors": [
+      "GA-sinistro-segurado"
+     ],
+     "source": "dom",
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-NKJZBW2.js resource.macros (container version 154)"
+    },
+    {
+     "name": "__v",
+     "selectors": [
+      "gtm.elementId"
+     ],
+     "source": "dom",
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-NKJZBW2.js resource.macros (container version 154)"
+    },
+    {
+     "name": "__v",
+     "selectors": [
+      "gtm.elementTarget"
+     ],
+     "source": "dom",
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-NKJZBW2.js resource.macros (container version 154)"
+    },
+    {
+     "name": "__v",
+     "selectors": [
+      "gtm.element"
+     ],
+     "source": "dom",
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-NKJZBW2.js resource.macros (container version 154)"
+    }
+   ],
+   "notes": [
+    "Container GTM-NKJZBW2 v154: 194 tags — 44 Universal Analytics (__ua), 40 GA4 events (__gaawe), 2 Google tag (G-R2MF976CB3), 3 Ads conversion (AW-10975060209, AW-17577753218), Hotjar, Mouseflow, 8 custom HTML (Facebook, LinkedIn Insight, TikTok, AdSense); 78 click + 13 link-click triggers. Events listened: gtm.js, gtm.click, gtm.linkClick, gtm.init_consent, adopt-visitor-consent-ready, gtm.init. (from: stardust/martech/tags/www.googletagmanager.com-gtm-GTM-NKJZBW2.js (container version 154) resource.tags)",
+    "Click triggers key on source class names (.botao-direto-*, .botao-servicos-*, .home-quick-access-item, .home-highlight-service-title): the migrated markup keeps these classes on the quick-access and service links so the triggers keep firing; anything renamed is a rewrite item for the owner. (from: stardust/martech/tags/www.googletagmanager.com-gtm-GTM-NKJZBW2.js resource.predicates (container version 154))"
+   ]
+  }
+ },
+ "rewrite": {
+  "library": null,
+  "rules": [],
+  "dataElements": [],
+  "dataLayer": [],
+  "dataLayerPaths": []
+ },
+ "aemMartech": null,
+ "target": null
+}

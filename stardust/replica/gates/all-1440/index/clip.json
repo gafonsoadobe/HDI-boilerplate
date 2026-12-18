@@ -1,0 +1,36 @@
+{
+ "url": "https://main--e2ce2855--aemcoder.aem.live/",
+ "at": "2026-12-17T22:44:50.202Z",
+ "source": "content-presence",
+ "counts": {
+  "textClipped": 0,
+  "textHidden": 0,
+  "controlHidden": 0,
+  "controlClipped": 0,
+  "clamped": 0,
+  "collapsed": 0,
+  "scrollHidden": 0,
+  "horizontal": 0,
+  "offPage": 200,
+  "textNodes": 147,
+  "controls": 178,
+  "total": 0
+ },
+ "groups": [],
+ "origin": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 0,
+   "offPage": 200,
+   "textNodes": 149,
+   "controls": 178,
+   "total": 0
+  }
+ }
+}

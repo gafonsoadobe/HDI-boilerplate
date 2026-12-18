@@ -1,0 +1,1318 @@
+[live-session] waiting to pace live navigations to main--e2ce2855--aemcoder.aem.page (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 100 ms
+
+Visual diff @ 360px (profile "generic") — screenshots in stardust/replica/gates/index-360/vdiff-pub3/
+source side: the live snapshot stardust/replica/gates/index-360/live-snapshot.json (frozen 2026-12-17T22:30:10.411Z) — no live navigation; proto-full.png = stardust/replica/gates/index-360/baseline.png
+
+build red flags (advisory): 
+  • IMAGE DID NOT LOAD: media_1ea7b6088b5822c8adc5cf1aa3b4a9998b49784ac.svg?width=750&format=svg&optimize=medium rendered 124x124 but natural 0x0. Rendered a box but natural 0×0 — the image URL failed to load; fix the src.
+  • IMAGE DID NOT LOAD: media_194ef0919f9354d32d44c5c54fc5b5a2928a691b1.svg?width=750&format=svg&optimize=medium rendered 124x124 but natural 0x0. Rendered a box but natural 0×0 — the image URL failed to load; fix the src.
+  • IMAGE DID NOT LOAD: media_1d6e4147bdf609a60af8d12a16712cd336db0b30e.svg?width=750&format=svg&optimize=medium rendered 124x124 but natural 0x0. Rendered a box but natural 0×0 — the image URL failed to load; fix the src.
+  • IMAGE DID NOT LOAD: media_14ab0f19234605c0fc83805565e1ba2bb621a0e71.svg?width=750&format=svg&optimize=medium rendered 124x124 but natural 0x0. Rendered a box but natural 0×0 — the image URL failed to load; fix the src.
+  • IMAGE DID NOT LOAD: media_16ffa6aa3d67f88d1ad0df35b16f43baf0c51faa3.svg?width=750&format=svg&optimize=medium rendered 124x124 but natural 0x0. Rendered a box but natural 0×0 — the image URL failed to load; fix the src.
+  • IMAGE DID NOT LOAD: media_126fc6c4aebf2a722a290326c18d95e984e84e2a6.svg?width=750&format=svg&optimize=medium rendered 124x124 but natural 0x0. Rendered a box but natural 0×0 — the image URL failed to load; fix the src.
+  • IMAGE DID NOT LOAD: media_1b98e280933b6080df627cac5438dd35568b4e1cc.svg?width=750&format=svg&optimize=medium rendered 124x124 but natural 0x0. Rendered a box but natural 0×0 — the image URL failed to load; fix the src.
+  • IMAGE DID NOT LOAD: media_1f8bb3fc48acfc91048049e10a4b96ff34eb5cf4a.svg?width=750&format=svg&optimize=medium rendered 124x124 but natural 0x0. Rendered a box but natural 0×0 — the image URL failed to load; fix the src.
+  • IMAGE DID NOT LOAD: media_18bde2fa5e7f24280f24d8bc005fc70b7aa2bdf18.svg?width=750&format=svg&optimize=medium rendered 124x124 but natural 0x0. Rendered a box but natural 0×0 — the image URL failed to load; fix the src.
+  • IMAGE DID NOT LOAD: media_1242a234826b1f8e7cc8c8fe262dc50ee6d550f5d.png?width=750&format=png&optimize=medium rendered 124x124 but natural 0x0. Rendered a box but natural 0×0 — the image URL failed to load; fix the src.
+  • IMAGE DID NOT LOAD: media_1ea7b6088b5822c8adc5cf1aa3b4a9998b49784ac.svg?width=750&format=svg&optimize=medium rendered 124x124 but natural 0x0. Rendered a box but natural 0×0 — the image URL failed to load; fix the src.
+  • IMAGE DID NOT LOAD: media_194ef0919f9354d32d44c5c54fc5b5a2928a691b1.svg?width=750&format=svg&optimize=medium rendered 124x124 but natural 0x0. Rendered a box but natural 0×0 — the image URL failed to load; fix the src.
+  • IMAGE DID NOT LOAD: media_1d6e4147bdf609a60af8d12a16712cd336db0b30e.svg?width=750&format=svg&optimize=medium rendered 124x124 but natural 0x0. Rendered a box but natural 0×0 — the image URL failed to load; fix the src.
+  • IMAGE DID NOT LOAD: media_14ab0f19234605c0fc83805565e1ba2bb621a0e71.svg?width=750&format=svg&optimize=medium rendered 124x124 but natural 0x0. Rendered a box but natural 0×0 — the image URL failed to load; fix the src.
+  • IMAGE DID NOT LOAD: media_16ffa6aa3d67f88d1ad0df35b16f43baf0c51faa3.svg?width=750&format=svg&optimize=medium rendered 124x124 but natural 0x0. Rendered a box but natural 0×0 — the image URL failed to load; fix the src.
+  • IMAGE DID NOT LOAD: media_126fc6c4aebf2a722a290326c18d95e984e84e2a6.svg?width=750&format=svg&optimize=medium rendered 124x124 but natural 0x0. Rendered a box but natural 0×0 — the image URL failed to load; fix the src.
+  • IMAGE DID NOT LOAD: media_1b98e280933b6080df627cac5438dd35568b4e1cc.svg?width=750&format=svg&optimize=medium rendered 124x124 but natural 0x0. Rendered a box but natural 0×0 — the image URL failed to load; fix the src.
+  • IMAGE DID NOT LOAD: media_1f8bb3fc48acfc91048049e10a4b96ff34eb5cf4a.svg?width=750&format=svg&optimize=medium rendered 124x124 but natural 0x0. Rendered a box but natural 0×0 — the image URL failed to load; fix the src.
+  • IMAGE DID NOT LOAD: media_18bde2fa5e7f24280f24d8bc005fc70b7aa2bdf18.svg?width=750&format=svg&optimize=medium rendered 124x124 but natural 0x0. Rendered a box but natural 0×0 — the image URL failed to load; fix the src.
+  • IMAGE DID NOT LOAD: media_1242a234826b1f8e7cc8c8fe262dc50ee6d550f5d.png?width=750&format=png&optimize=medium rendered 124x124 but natural 0x0. Rendered a box but natural 0×0 — the image URL failed to load; fix the src.
+  • STRETCHED IMAGE: media_198f721b3538c1821b5d4a4c11434956e4244c4c7.png?width=750&format=webply&optimize=medium natural 400x400 → rendered 341x400. Image aspect ratio differs from its natural ratio — constrain one dimension (e.g. height:auto), or use the source's object-fit when it crops.
+  • STRETCHED IMAGE: media_1838020b950632c2fbe4b7a4cbc81486b0658148b.jpg?width=750&format=webply&optimize=medium natural 400x400 → rendered 341x400. Image aspect ratio differs from its natural ratio — constrain one dimension (e.g. height:auto), or use the source's object-fit when it crops.
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 360,
+  "blankRender": false,
+  "mainHeight": 3918,
+  "textLen": 2650,
+  "images": [
+   {
+    "src": "logo-hdi.png",
+    "natural": "43x43",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "sofia-modal.png",
+    "natural": "451x252",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "banner-siteinstitucionalmobile-07-11-2025-12-47.png",
+    "natural": "900x768",
+    "rendered": "360x307",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "17fev-banner-institucional-360x421-08-03-2023-10-31.webp",
+    "natural": "360x421",
+    "rendered": "360x421",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "00-banner-site-institucional-mobile-hdi-moto-360x421-27-02-2024-10-36.jpg",
+    "natural": "360x421",
+    "rendered": "360x421",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "00-hdi-auto-perfil-mobile-16-02-2024-17-36.jpg",
+    "natural": "360x421",
+    "rendered": "360x421",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "00-banner-site-institucional-mobile-360x421-v2-27-02-2024-10-30.jpg",
+    "natural": "360x421",
+    "rendered": "360x421",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "rd-banner-institucional-768x900-28-03-2023-16-42.jpg",
+    "natural": "768x900",
+    "rendered": "360x422",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "24fev-banner-institucional-360x4211-09-05-2023-18-01.jpg",
+    "natural": "360x421",
+    "rendered": "360x421",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "hdi-frota-mobile-25-08-2023-15-15.webp",
+    "natural": "360x421",
+    "rendered": "360x421",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ico-assist-24h.svg",
+    "natural": "39x39",
+    "rendered": "36x36",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "grupo-22161-07-11-2025-22-03.png",
+    "natural": "43x42",
+    "rendered": "36x36",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ico-segunda-via-29-07-2020-15-45.svg",
+    "natural": "39x39",
+    "rendered": "36x36",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ico-group-07-05-2025-22-30.svg",
+    "natural": "40x40",
+    "rendered": "36x36",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ico-hdi-digital-03-08-2020-15-57.svg",
+    "natural": "40x34",
+    "rendered": "36x36",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ico-terceiro-29-07-2020-15-24.svg",
+    "natural": "38x38",
+    "rendered": "36x36",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "exclamacao_branco.svg",
+    "natural": "24x24",
+    "rendered": "24x24",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "habitacional-26-02-2025-09-10.png",
+    "natural": "124x120",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "auto-color-19-07-2018-15-56.svg",
+    "natural": "257x150",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "icone-03-08-2018-13-00.svg",
+    "natural": "159x150",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "seguro-vida-20-11-2020-13-57.svg",
+    "natural": "176x150",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "icone-03-08-2018-14-27.svg",
+    "natural": "215x150",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "marine-28-11-2022-11-37.svg",
+    "natural": "140x150",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "icone-24-07-2018-18-38.svg",
+    "natural": "179x150",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "hdi-imobiliario-empresarial-23-04-2024-11-09-15-07-2024-18-05.svg",
+    "natural": "135x150",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "hdi-imobiliario-residencial-23-04-2024-11-19-15-07-2024-18-30.svg",
+    "natural": "165x150",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "seguro-frota-01-08-03-2021-11-32-12-03-2021-14-37.svg",
+    "natural": "150x150",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "icone-condominio-19-10-2020-17-03.svg",
+    "natural": "146x150",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "penhor-rural-09-11-2021-10-25.svg",
+    "natural": "163x150",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "rd-icone-modelo-1-24-03-2023-15-59.svg",
+    "natural": "140x150",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "grupo-21558-26-02-2025-09-53.png",
+    "natural": "124x125",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "habitacional-26-02-2025-09-10.png",
+    "natural": "124x120",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "auto-color-19-07-2018-15-56.svg",
+    "natural": "257x150",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "icone-03-08-2018-13-00.svg",
+    "natural": "159x150",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "seguro-vida-20-11-2020-13-57.svg",
+    "natural": "176x150",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "icone-03-08-2018-14-27.svg",
+    "natural": "215x150",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "marine-28-11-2022-11-37.svg",
+    "natural": "140x150",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "icone-24-07-2018-18-38.svg",
+    "natural": "179x150",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "hdi-imobiliario-empresarial-23-04-2024-11-09-15-07-2024-18-05.svg",
+    "natural": "135x150",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "hdi-imobiliario-residencial-23-04-2024-11-19-15-07-2024-18-30.svg",
+    "natural": "165x150",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "seguro-frota-01-08-03-2021-11-32-12-03-2021-14-37.svg",
+    "natural": "150x150",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "icone-condominio-19-10-2020-17-03.svg",
+    "natural": "146x150",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "penhor-rural-09-11-2021-10-25.svg",
+    "natural": "163x150",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "rd-icone-modelo-1-24-03-2023-15-59.svg",
+    "natural": "140x150",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "grupo-21558-26-02-2025-09-53.png",
+    "natural": "124x125",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "habitacional-26-02-2025-09-10.png",
+    "natural": "124x120",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "whatsapp.png",
+    "natural": "1520x490",
+    "rendered": "390x126",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "aplicativo.png",
+    "natural": "1520x490",
+    "rendered": "390x126",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "assist-24h-25-10-2022-14-20.jpg",
+    "natural": "336x189",
+    "rendered": "150x84",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "oficinas-29-07-2020-15-19.jpg",
+    "natural": "336x189",
+    "rendered": "150x84",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "corretores-29-07-2020-15-53.jpg",
+    "natural": "336x189",
+    "rendered": "150x84",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "filiais-29-07-2020-15-46.jpg",
+    "natural": "336x189",
+    "rendered": "150x84",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "site-hdi-telefones-uteis-03-02-2020-16-36.png",
+    "natural": "400x400",
+    "rendered": "341x341",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "destaque-historia-09-08-2018-17-22.jpg",
+    "natural": "400x400",
+    "rendered": "341x341",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "x.png",
+    "natural": "20x19",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "ico-auto.svg",
+    "natural": "257x150",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ico-whatsapp.svg",
+    "natural": "800x800",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ico-glass.svg",
+    "natural": "175x150",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ico-house.svg",
+    "natural": "159x150",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ico-whatsapp.svg",
+    "natural": "800x800",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "iconeWhatsapp.png",
+    "natural": "218x219",
+    "rendered": "40x40",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "QRCodeWhatsappHDI.png",
+    "natural": "969x969",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "wp-icon.svg",
+    "natural": "24x24",
+    "rendered": "24x24",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "x.png",
+    "natural": "20x19",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "icon-alerta.svg",
+    "natural": "100x89",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "HDI Seguros",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "25.2px",
+    "family": "HDI-Bold",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Direto ao ponto",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "21.6px",
+    "family": "HDI-Bold",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Prazer, eu sou a Sofia! :)",
+    "color": "rgb(77, 78, 76)",
+    "fontSize": "27px",
+    "family": "HDI-Bold",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Veja também:",
+    "color": "rgb(77, 78, 76)",
+    "fontSize": "22.5px",
+    "family": "HDICond-Bold",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [
+   {
+    "text": "Menu",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "Fechar",
+    "color": "rgb(255, 255, 255)"
+   }
+  ],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "home-quick-access-items",
+    "width": 328,
+    "left": 10
+   },
+   {
+    "sel": "item",
+    "width": 360,
+    "left": -360
+   },
+   {
+    "sel": "item",
+    "width": 360,
+    "left": 0
+   },
+   {
+    "sel": "item",
+    "width": 360,
+    "left": 360
+   },
+   {
+    "sel": "item",
+    "width": 360,
+    "left": 720
+   },
+   {
+    "sel": "item",
+    "width": 360,
+    "left": 1080
+   },
+   {
+    "sel": "item",
+    "width": 360,
+    "left": 1440
+   },
+   {
+    "sel": "item",
+    "width": 360,
+    "left": 1800
+   },
+   {
+    "sel": "item",
+    "width": 360,
+    "left": 2160
+   },
+   {
+    "sel": "item",
+    "width": 360,
+    "left": 2520
+   },
+   {
+    "sel": "item",
+    "width": 360,
+    "left": 2880
+   },
+   {
+    "sel": "item",
+    "width": 360,
+    "left": 3240
+   }
+  ]
+ },
+ "build": {
+  "viewport": 360,
+  "blankRender": false,
+  "mainHeight": 3918,
+  "textLen": 2742,
+  "images": [
+   {
+    "src": "media_1489218593a27c92948c7a1fe122cf1a5e7c20fb1.png?width=750&format=png&optimize=medium",
+    "natural": "750x640",
+    "rendered": "360x307",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_150781620a9f24cb163ee340e995913401671b765.webp?width=750&format=webp&optimize=medium",
+    "natural": "360x421",
+    "rendered": "360x421",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_1483e6a579a20b82a177dd547d5ac9e55daec14e1.jpg?width=750&format=jpg&optimize=medium",
+    "natural": "360x421",
+    "rendered": "360x421",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_1a7028d98f9eb64bc017e8fb438d8fba1dbd56a06.jpg?width=750&format=jpg&optimize=medium",
+    "natural": "360x421",
+    "rendered": "360x421",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_1711671314caffd61f7f4e232a7307b635e26eb4e.jpg?width=750&format=jpg&optimize=medium",
+    "natural": "360x421",
+    "rendered": "360x421",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_1f1f954575de8c8082c1fe63772819679f9e6de69.jpg?width=750&format=jpg&optimize=medium",
+    "natural": "750x879",
+    "rendered": "360x422",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_1041185b5ba9c2aa80db5e23ee204d8cdc899b8e9.jpg?width=750&format=jpg&optimize=medium",
+    "natural": "360x421",
+    "rendered": "360x421",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_1ece8d81634d6cb01580b6d537ae26b35f7c1f90d.webp?width=750&format=webp&optimize=medium",
+    "natural": "360x421",
+    "rendered": "360x421",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_1275b8275974e6831a8f3c8891dbf8e22f0b54e12.svg?width=750&format=webply&optimize=medium",
+    "natural": "39x39",
+    "rendered": "36x36",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_1a3bc77a5228b3e601b14ae453b6e7f7ccd12a757.png?width=750&format=webply&optimize=medium",
+    "natural": "43x42",
+    "rendered": "36x36",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_16a3243d95bb0d0465bb36629034abc63dc12516c.svg?width=750&format=webply&optimize=medium",
+    "natural": "39x39",
+    "rendered": "36x36",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_129872dc184e01e6ffad61fc418ad040955620f22.svg?width=750&format=webply&optimize=medium",
+    "natural": "40x40",
+    "rendered": "36x36",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_1a5b5e8cf5cd7e71e2353c972af580a003c849928.svg?width=750&format=webply&optimize=medium",
+    "natural": "40x34",
+    "rendered": "36x36",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_107584a6a373715f7bbbfcd4d5f70558fb9e6f8be.svg?width=750&format=webply&optimize=medium",
+    "natural": "38x38",
+    "rendered": "36x36",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_148ae8180f49aea2d160ff119525a1c45fe1b18a9.svg?width=750&format=webply&optimize=medium",
+    "natural": "24x24",
+    "rendered": "24x24",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_1162dcbb63f3669fcf66f9fc06a97884c7efea515.png?width=750&format=webply&optimize=medium",
+    "natural": "124x120",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_1e246e6a60dc23222bca65a8d60a9a730cd3c80dc.svg?width=750&format=webply&optimize=medium",
+    "natural": "257x150",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_17175fe5fca62f4d2385737837601873a12960dfa.svg?width=750&format=webply&optimize=medium",
+    "natural": "159x150",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_156e2e8ba32e055b964ded06270663a7c1f0982f0.svg?width=750&format=webply&optimize=medium",
+    "natural": "176x150",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_1ea7b6088b5822c8adc5cf1aa3b4a9998b49784ac.svg?width=750&format=svg&optimize=medium",
+    "natural": "0x0",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "media_194ef0919f9354d32d44c5c54fc5b5a2928a691b1.svg?width=750&format=svg&optimize=medium",
+    "natural": "0x0",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "media_1d6e4147bdf609a60af8d12a16712cd336db0b30e.svg?width=750&format=svg&optimize=medium",
+    "natural": "0x0",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "media_14ab0f19234605c0fc83805565e1ba2bb621a0e71.svg?width=750&format=svg&optimize=medium",
+    "natural": "0x0",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "media_16ffa6aa3d67f88d1ad0df35b16f43baf0c51faa3.svg?width=750&format=svg&optimize=medium",
+    "natural": "0x0",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "media_126fc6c4aebf2a722a290326c18d95e984e84e2a6.svg?width=750&format=svg&optimize=medium",
+    "natural": "0x0",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "media_1b98e280933b6080df627cac5438dd35568b4e1cc.svg?width=750&format=svg&optimize=medium",
+    "natural": "0x0",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "media_1f8bb3fc48acfc91048049e10a4b96ff34eb5cf4a.svg?width=750&format=svg&optimize=medium",
+    "natural": "0x0",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "media_18bde2fa5e7f24280f24d8bc005fc70b7aa2bdf18.svg?width=750&format=svg&optimize=medium",
+    "natural": "0x0",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "media_1242a234826b1f8e7cc8c8fe262dc50ee6d550f5d.png?width=750&format=png&optimize=medium",
+    "natural": "0x0",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": true
+   },
+   {
+    "src": "media_1162dcbb63f3669fcf66f9fc06a97884c7efea515.png?width=750&format=webply&optimize=medium",
+    "natural": "124x120",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_1e246e6a60dc23222bca65a8d60a9a730cd3c80dc.svg?width=750&format=webply&optimize=medium",
+    "natural": "257x150",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_17175fe5fca62f4d2385737837601873a12960dfa.svg?width=750&format=webply&optimize=medium",
+    "natural": "159x150",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_156e2e8ba32e055b964ded06270663a7c1f0982f0.svg?width=750&format=webply&optimize=medium",
+    "natural": "176x150",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_1ea7b6088b5822c8adc5cf1aa3b4a9998b49784ac.svg?width=750&format=svg&optimize=medium",
+    "natural": "0x0",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "media_194ef0919f9354d32d44c5c54fc5b5a2928a691b1.svg?width=750&format=svg&optimize=medium",
+    "natural": "0x0",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "media_1d6e4147bdf609a60af8d12a16712cd336db0b30e.svg?width=750&format=svg&optimize=medium",
+    "natural": "0x0",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "media_14ab0f19234605c0fc83805565e1ba2bb621a0e71.svg?width=750&format=svg&optimize=medium",
+    "natural": "0x0",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "media_16ffa6aa3d67f88d1ad0df35b16f43baf0c51faa3.svg?width=750&format=svg&optimize=medium",
+    "natural": "0x0",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "media_126fc6c4aebf2a722a290326c18d95e984e84e2a6.svg?width=750&format=svg&optimize=medium",
+    "natural": "0x0",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "media_1b98e280933b6080df627cac5438dd35568b4e1cc.svg?width=750&format=svg&optimize=medium",
+    "natural": "0x0",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "media_1f8bb3fc48acfc91048049e10a4b96ff34eb5cf4a.svg?width=750&format=svg&optimize=medium",
+    "natural": "0x0",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "media_18bde2fa5e7f24280f24d8bc005fc70b7aa2bdf18.svg?width=750&format=svg&optimize=medium",
+    "natural": "0x0",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "media_1242a234826b1f8e7cc8c8fe262dc50ee6d550f5d.png?width=750&format=png&optimize=medium",
+    "natural": "0x0",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": true
+   },
+   {
+    "src": "media_1162dcbb63f3669fcf66f9fc06a97884c7efea515.png?width=750&format=webply&optimize=medium",
+    "natural": "124x120",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_16cc4ec1c2a7d97b50cd3a4001905c7722733e19f.png?width=750&format=webply&optimize=medium",
+    "natural": "750x242",
+    "rendered": "390x126",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_1fa7bf7223fab028ebfb4124d0b85e9f46522e376.png?width=750&format=webply&optimize=medium",
+    "natural": "750x242",
+    "rendered": "390x126",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_1af637e77081f35f6d43ef8b2fc33d97f46a7bd4b.jpg?width=750&format=webply&optimize=medium",
+    "natural": "336x189",
+    "rendered": "150x84",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_1b74b73f8ecaabaef9fab25ba90b813e2c1e52b5e.jpg?width=750&format=webply&optimize=medium",
+    "natural": "336x189",
+    "rendered": "150x84",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_1bf876af22da60fa27da9ebb7a2571d87a812b17d.jpg?width=750&format=webply&optimize=medium",
+    "natural": "336x189",
+    "rendered": "150x84",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_160ca5f21db99d45d2d245b3f3658e4b524ed700c.jpg?width=750&format=webply&optimize=medium",
+    "natural": "336x189",
+    "rendered": "150x84",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_198f721b3538c1821b5d4a4c11434956e4244c4c7.png?width=750&format=webply&optimize=medium",
+    "natural": "400x400",
+    "rendered": "341x400",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_1838020b950632c2fbe4b7a4cbc81486b0658148b.jpg?width=750&format=webply&optimize=medium",
+    "natural": "400x400",
+    "rendered": "341x400",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "x.png",
+    "natural": "20x19",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_1e246e6a60dc23222bca65a8d60a9a730cd3c80dc.svg?width=750&format=webply&optimize=medium",
+    "natural": "257x150",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_1c0a0786239babf49f5fcfacdd3e0257df96421e9.svg?width=750&format=svg&optimize=medium",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_10ef83faae043928187eed8dbd91d99d565573040.svg?width=750&format=svg&optimize=medium",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_17175fe5fca62f4d2385737837601873a12960dfa.svg?width=750&format=webply&optimize=medium",
+    "natural": "159x150",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_1c0a0786239babf49f5fcfacdd3e0257df96421e9.svg?width=750&format=svg&optimize=medium",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "logo-hdi.png",
+    "natural": "43x43",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "sofia-modal.png",
+    "natural": "451x252",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_1ed4197305e3035d18f5438b69c08e03115671d04.svg?width=750&format=webply&optimize=medium",
+    "natural": "24x24",
+    "rendered": "24x24",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_183408857c4de583c262873d4cc4b89ce28d24d55.png?width=750&format=webply&optimize=medium",
+    "natural": "218x219",
+    "rendered": "40x40",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_11365447904677615c6d21be6b285f76d604d756f.png?width=750&format=png&optimize=medium",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "HDI Seguros",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "25.2px",
+    "family": "HDI-Bold",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Direto ao ponto",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "21.6px",
+    "family": "HDI-Bold",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Prazer, eu sou a Sofia! :)",
+    "color": "rgb(77, 78, 76)",
+    "fontSize": "27px",
+    "family": "HDI-Bold",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Veja também:",
+    "color": "rgb(77, 78, 76)",
+    "fontSize": "22.5px",
+    "family": "HDICond-Bold",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Como quer acionar o seu seguro?",
+    "color": "rgb(51, 51, 51)",
+    "fontSize": "24px",
+    "family": "HDI-Regular",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Assistência Auto",
+    "color": "rgb(51, 51, 51)",
+    "fontSize": "18px",
+    "family": "HDI-Regular",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Assistência Vidros",
+    "color": "rgb(51, 51, 51)",
+    "fontSize": "18px",
+    "family": "HDI-Regular",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Assistência Residência",
+    "color": "rgb(51, 51, 51)",
+    "fontSize": "18px",
+    "family": "HDI-Regular",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [
+   {
+    "text": "Menu",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "Fechar",
+    "color": "rgb(255, 255, 255)"
+   }
+  ],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "home-quick-access-items",
+    "width": 328,
+    "left": 10
+   },
+   {
+    "sel": "product-link",
+    "width": 260,
+    "left": -310
+   },
+   {
+    "sel": "product-link",
+    "width": 260,
+    "left": 50
+   },
+   {
+    "sel": "product-link",
+    "width": 260,
+    "left": 410
+   },
+   {
+    "sel": "product-link",
+    "width": 260,
+    "left": 770
+   },
+   {
+    "sel": "product-link",
+    "width": 260,
+    "left": 1130
+   },
+   {
+    "sel": "product-link",
+    "width": 260,
+    "left": 1490
+   },
+   {
+    "sel": "product-link",
+    "width": 260,
+    "left": 1850
+   },
+   {
+    "sel": "product-link",
+    "width": 260,
+    "left": 2210
+   },
+   {
+    "sel": "product-link",
+    "width": 260,
+    "left": 2570
+   },
+   {
+    "sel": "product-link",
+    "width": 260,
+    "left": 2930
+   },
+   {
+    "sel": "product-link",
+    "width": 260,
+    "left": 3290
+   }
+  ]
+ }
+}

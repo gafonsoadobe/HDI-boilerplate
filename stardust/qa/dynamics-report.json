@@ -1,0 +1,107 @@
+{
+ "_provenance": {
+  "writtenBy": "stardust:dynamics check",
+  "writtenAt": "2026-12-17T22:56:15.151Z",
+  "origin": "https://main--e2ce2855--aemcoder.aem.live",
+  "parity": "stardust/dynamics/parity.json",
+  "contract": "stardust/martech-contract.json"
+ },
+ "results": [
+  {
+   "feature": "'Como quer acionar o seu seguro?' chooser dialog",
+   "id": "m-quickaccess-modal",
+   "class": "M",
+   "status": "done",
+   "type": "click-dialog",
+   "pass": false,
+   "detail": "dialog 1440px · heading \"Como quer acionar o seu seguro?\" · 0 fields · Escape closes: false",
+   "thirdParty": "",
+   "ms": 4376,
+   "environmentLimit": null
+  },
+  {
+   "feature": "hero banner carousel (8 slides, 20 s autoplay, dots) + header menu overlay",
+   "id": "r-hero-carousel",
+   "class": "R",
+   "status": "done",
+   "type": "dom-count",
+   "pass": true,
+   "detail": "8 × .hero .hero-slide (min 8)",
+   "thirdParty": "",
+   "ms": 1932,
+   "environmentLimit": null
+  },
+  {
+   "feature": "hero banner carousel (8 slides, 20 s autoplay, dots) + header menu overlay",
+   "id": "r-hero-carousel",
+   "class": "R",
+   "status": "done",
+   "type": "dom-count",
+   "pass": true,
+   "detail": "8 × .hero .hero-dots button (min 8)",
+   "thirdParty": "",
+   "ms": 1935,
+   "environmentLimit": null
+  },
+  {
+   "feature": "hero banner carousel (8 slides, 20 s autoplay, dots) + header menu overlay",
+   "id": "r-hero-carousel",
+   "class": "R",
+   "status": "done",
+   "type": "dom-count",
+   "pass": true,
+   "detail": "5 × #site-nav #containerbox .menu-col (min 5)",
+   "thirdParty": "",
+   "ms": 1932,
+   "environmentLimit": null
+  },
+  {
+   "feature": "menu search box → source /busca",
+   "id": "s-site-search-form-busca",
+   "class": "S",
+   "status": "interim",
+   "type": "dom-count",
+   "pass": true,
+   "detail": "1 × #searchbox form[action*='/busca'] input[name='q'] (min 1)",
+   "thirdParty": "",
+   "ms": 1935,
+   "environmentLimit": null
+  },
+  {
+   "feature": "Sofia virtual-assistant chat",
+   "id": "f-form-mensagem",
+   "class": "F",
+   "status": "interim",
+   "type": "click-dialog",
+   "pass": false,
+   "detail": "dialog 0px · heading \"Como quer acionar o seu seguro?\" · 0 fields · Escape closes: false",
+   "thirdParty": "",
+   "ms": 3996,
+   "environmentLimit": null
+  },
+  {
+   "feature": "page boots without uncaught exceptions",
+   "id": "page-errors",
+   "class": "-",
+   "status": "done",
+   "type": "no-page-errors",
+   "pass": true,
+   "detail": "none on 1 page(s)",
+   "thirdParty": "",
+   "ms": 1950,
+   "environmentLimit": null
+  },
+  {
+   "feature": "martech: consent + tag routing",
+   "id": "martech",
+   "class": "T",
+   "status": "scaffolded-off",
+   "type": "martech",
+   "pass": true,
+   "detail": "no tag host requested (2 gated · 0 cross-site host(s) blocked)",
+   "thirdParty": "",
+   "ms": 6167,
+   "environmentLimit": null
+  }
+ ]
+}

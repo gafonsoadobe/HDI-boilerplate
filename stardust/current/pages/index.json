@@ -1,0 +1,1175 @@
+{
+  "_provenance": {
+    "renderedBy": "playwright",
+    "fetchedAt": "2026-12-17T21:34:47.217Z",
+    "waitMode": "medium",
+    "waitMs": 2500,
+    "httpStatus": 200
+  },
+  "slug": "index",
+  "url": "https://www.hdiseguros.com.br/",
+  "renderedBy": "playwright",
+  "fetchedAt": "2026-12-17T21:34:47.217Z",
+  "finalUrl": "https://www.hdiseguros.com.br/",
+  "title": "HDI SEGUROS",
+  "description": "A HDI oferece seguros de carro, moto, residencial, empresarial, vida e diversos outros para garantir a sua tranquilidade e da sua empresa.",
+  "og": {
+    "title": "HDI SEGUROS",
+    "description": "A HDI oferece seguros de carro, moto, residencial, empresarial, vida e diversos outros para garantir a sua tranquilidade e da sua empresa.",
+    "image": "https://www.hdiseguros.com.br/uploads/produtos/categorias/banner-03-08-2018-15-36.jpg",
+    "type": "website"
+  },
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "HDI Seguros"
+    },
+    {
+      "tag": "h3",
+      "text": "Direto ao ponto"
+    },
+    {
+      "tag": "h4",
+      "text": "Automóvel"
+    },
+    {
+      "tag": "h4",
+      "text": "Residência"
+    },
+    {
+      "tag": "h4",
+      "text": "Vida"
+    },
+    {
+      "tag": "h4",
+      "text": "Moto"
+    },
+    {
+      "tag": "h3",
+      "text": "Prazer, eu sou a Sofia! :)"
+    },
+    {
+      "tag": "h4",
+      "text": "Portal do Segurado"
+    },
+    {
+      "tag": "h4",
+      "text": "Acesso rápido"
+    },
+    {
+      "tag": "h3",
+      "text": "Veja também:"
+    },
+    {
+      "tag": "h5",
+      "text": "Telefones Úteis"
+    },
+    {
+      "tag": "h5",
+      "text": "Conheça o Grupo HDI"
+    },
+    {
+      "tag": "h2",
+      "text": "HDI Seguros"
+    },
+    {
+      "tag": "h3",
+      "text": "Control your privacy"
+    }
+  ],
+  "body": [
+    "Facebook",
+    "Twitter",
+    "Instagram",
+    "LinkedIn",
+    "YouTube",
+    "Spotify",
+    "HDI Seguros",
+    "Abrir Assistência 24h",
+    "Avisar um Sinistro",
+    "Emitir 2ª via de boleto",
+    "Portal do Segurado",
+    "Portal do Corretor",
+    "Portal do Terceiro",
+    "Seguro ideal para seu carro.",
+    "Segurança para o seu lar!",
+    "Proteção para o seu time!",
+    "Proteção contra imprevistos.",
+    "Estou aqui para te ajudar no que você precisar. Para falar comigo, clique no botão abaixo.",
+    "No Portal do Segurado HDI você tem todas as suas informações e dados em um só lugar. Apólice, serviços contratados, dados pessoais e muito mais!",
+    "Cadastro de corretores",
+    "Sinistro - Segurado",
+    "Sinistro - Terceiro",
+    "Portal do Corretor",
+    "Portal do Colaborador",
+    "Portal de Serviços",
+    "CitNet",
+    "Assistência 24h",
+    "Oficinas",
+    "Corretores",
+    "Filiais",
+    "Estamos prontos para te auxiliar no que for preciso.",
+    "Mais de 60 filiais e escritórios no Brasil.",
+    "HDI Seguros - Todos os direitos reservados",
+    "Nosso WhatsApp (11) 99524-8188",
+    "FALE COM A GENTE!",
+    "Política de Privacidade Mapa do siteTrabalhe Conosco"
+  ],
+  "codeBlocks": [],
+  "ctas": [
+    {
+      "label": "Facebook",
+      "href": "https://www.facebook.com/HDISegurosBrasil"
+    },
+    {
+      "label": "Twitter",
+      "href": "https://twitter.com/HDISegurosBr"
+    },
+    {
+      "label": "Instagram",
+      "href": "https://www.instagram.com/hdisegurosbr/"
+    },
+    {
+      "label": "LinkedIn",
+      "href": "https://www.linkedin.com/company/grupo-hdi-brasil/"
+    },
+    {
+      "label": "YouTube",
+      "href": "https://www.youtube.com/user/HDISegurosBrasil"
+    },
+    {
+      "label": "Spotify",
+      "href": "https://open.spotify.com/user/hdi-seguros"
+    },
+    {
+      "label": "HDI Seguros",
+      "href": "/"
+    },
+    {
+      "label": "1",
+      "href": null
+    },
+    {
+      "label": "2",
+      "href": null
+    },
+    {
+      "label": "3",
+      "href": null
+    },
+    {
+      "label": "4",
+      "href": null
+    },
+    {
+      "label": "5",
+      "href": null
+    },
+    {
+      "label": "6",
+      "href": null
+    },
+    {
+      "label": "7",
+      "href": null
+    },
+    {
+      "label": "8",
+      "href": null
+    },
+    {
+      "label": "Avisar um Sinistro",
+      "href": "https://avisodesinistro.hdi.com.br/"
+    },
+    {
+      "label": "Emitir 2ª via de boleto",
+      "href": "https://www.hdi.com.br/segurado/v2/portalDoSegurado/login"
+    },
+    {
+      "label": "Portal do Segurado",
+      "href": "https://www.hdi.com.br/segurado/v2/portalDoSegurado/login"
+    },
+    {
+      "label": "Portal do Corretor",
+      "href": "http://www.hdi.com.br/hdidigital"
+    },
+    {
+      "label": "Portal do Terceiro",
+      "href": "https://www.hdi.com.br/terceiro/cadastrar"
+    },
+    {
+      "label": "Saiba mais",
+      "href": "/grupo-hdi/fraudes"
+    },
+    {
+      "label": "Previous",
+      "href": null
+    },
+    {
+      "label": "Automóvel",
+      "href": "https://www.hdiseguros.com.br/produtos/automovel"
+    },
+    {
+      "label": "Seguro ideal para seu carro.",
+      "href": "https://www.hdiseguros.com.br/produtos/automovel"
+    },
+    {
+      "label": "Saiba mais",
+      "href": "https://www.hdiseguros.com.br/produtos/automovel"
+    },
+    {
+      "label": "Residência",
+      "href": "https://www.hdiseguros.com.br/produtos/residencia"
+    },
+    {
+      "label": "Segurança para o seu lar!",
+      "href": "https://www.hdiseguros.com.br/produtos/residencia"
+    },
+    {
+      "label": "Saiba mais",
+      "href": "https://www.hdiseguros.com.br/produtos/residencia"
+    },
+    {
+      "label": "Vida",
+      "href": "https://www.hdiseguros.com.br/produtos/vida"
+    },
+    {
+      "label": "Proteção para o seu time!",
+      "href": "https://www.hdiseguros.com.br/produtos/vida"
+    },
+    {
+      "label": "Saiba mais",
+      "href": "https://www.hdiseguros.com.br/produtos/vida"
+    },
+    {
+      "label": "Moto",
+      "href": "https://www.hdiseguros.com.br/produtos/moto"
+    },
+    {
+      "label": "Proteção contra imprevistos.",
+      "href": "https://www.hdiseguros.com.br/produtos/moto"
+    },
+    {
+      "label": "Saiba mais",
+      "href": "https://www.hdiseguros.com.br/produtos/moto"
+    },
+    {
+      "label": "Next",
+      "href": null
+    },
+    {
+      "label": "Iniciar Chat",
+      "href": "#"
+    },
+    {
+      "label": "Clique e acesse",
+      "href": "https://www.hdi.com.br/segurado/v2/portalDoSegurado/login"
+    },
+    {
+      "label": "Cadastro de corretores",
+      "href": "https://www.yelumseguros.com.br/Pages/corretor/seja-nosso-parceiro.aspx?tpc=1"
+    },
+    {
+      "label": "Sinistro - Segurado",
+      "href": "https://avisodesinistro.hdi.com.br/"
+    },
+    {
+      "label": "Sinistro - Terceiro",
+      "href": "/servicos/portal-do-terceiro"
+    },
+    {
+      "label": "Portal do Corretor",
+      "href": "http://www.hdi.com.br/hdidigital"
+    },
+    {
+      "label": "Portal do Colaborador",
+      "href": "https://www.hdi.com.br/hdi_intranet/login_form/"
+    },
+    {
+      "label": "Portal de Serviços",
+      "href": "http://www.hdi.com.br/hdiprestador"
+    },
+    {
+      "label": "CitNet",
+      "href": "https://www.hdi.com.br/citnet/Index.asp"
+    },
+    {
+      "label": "Assistência 24h",
+      "href": "/servicos/assistencia-24h"
+    },
+    {
+      "label": "Oficinas",
+      "href": "/servicos/oficinas-referenciadas"
+    },
+    {
+      "label": "Corretores",
+      "href": "/servicos/corretores"
+    },
+    {
+      "label": "Filiais",
+      "href": "/servicos/filiais"
+    },
+    {
+      "label": "Telefones Úteis",
+      "href": "/contato/telefones-uteis"
+    },
+    {
+      "label": "Saiba mais",
+      "href": "/contato/telefones-uteis"
+    },
+    {
+      "label": "Conheça o Grupo HDI",
+      "href": "/grupo-hdi/nossa-historia"
+    },
+    {
+      "label": "Saiba mais",
+      "href": "/grupo-hdi/nossa-historia"
+    },
+    {
+      "label": "FALE COM A GENTE!",
+      "href": "https://api.whatsapp.com/send/?phone=%2B5511995248188&text&type=phone_number&app_absent=0"
+    },
+    {
+      "label": "Política de Privacidade",
+      "href": "/politica-de-privacidade"
+    },
+    {
+      "label": "Mapa do site",
+      "href": "/mapa-do-site"
+    },
+    {
+      "label": "Trabalhe Conosco",
+      "href": "/contato/trabalhe-conosco"
+    },
+    {
+      "label": "Recursos Assistivos",
+      "href": null
+    },
+    {
+      "label": "Acessível em Libras",
+      "href": null
+    },
+    {
+      "label": "AdOpt",
+      "href": "https://goadopt.io/en/porque-aviso/?utm_content=main&utm_medium=cookie_banner_web&utm_source=cookie_banner_37155987-d436-4d6e-9e61-27d5b82dd3cd"
+    },
+    {
+      "label": "Privacy Policy",
+      "href": "https://hub.goadopt.io/document/bd0f69c2-49e0-411f-9ebd-ed197f390e4a?"
+    },
+    {
+      "label": "My options",
+      "href": null
+    },
+    {
+      "label": "Do not sell",
+      "href": null
+    },
+    {
+      "label": "Accept",
+      "href": null
+    }
+  ],
+  "links": [
+    "https://www.facebook.com/HDISegurosBrasil",
+    "https://twitter.com/HDISegurosBr",
+    "https://www.instagram.com/hdisegurosbr/",
+    "https://www.linkedin.com/company/grupo-hdi-brasil/",
+    "https://www.youtube.com/user/HDISegurosBrasil",
+    "https://open.spotify.com/user/hdi-seguros",
+    "https://www.hdiseguros.com.br/",
+    "https://www.hdiseguros.com.br/produtos",
+    "https://www.hdiseguros.com.br/produtos/automovel",
+    "https://www.hdiseguros.com.br/produtos/residencia",
+    "https://www.hdiseguros.com.br/produtos/vida",
+    "https://www.hdiseguros.com.br/produtos/moto",
+    "https://www.hdiseguros.com.br/produtos/marine",
+    "https://www.hdiseguros.com.br/produtos/empresarial",
+    "https://www.hdiseguros.com.br/produtos/imobiliario-empresarial",
+    "https://www.hdiseguros.com.br/produtos/imobiliario-residencial",
+    "https://www.hdiseguros.com.br/produtos/frota",
+    "https://www.hdiseguros.com.br/produtos/condominio",
+    "https://www.hdiseguros.com.br/produtos/rural",
+    "https://www.hdiseguros.com.br/produtos/rd-equipamentos",
+    "https://www.hdiseguros.com.br/produtos/canal-afinidades",
+    "https://www.hdiseguros.com.br/produtos/habitacional",
+    "https://www.hdiseguros.com.br/servicos",
+    "javascript:void(0)",
+    "https://www.hdi.com.br/segurado/",
+    "https://www.hdiseguros.com.br/servicos/canais-digitais",
+    "https://www.hdiseguros.com.br/servicos/aproveite",
+    "https://www.hdiseguros.com.br/servicos/assistencia-24h",
+    "https://www.hdiseguros.com.br/servicos/oficinas-referenciadas",
+    "https://www.hdiseguros.com.br/servicos/rastreadores",
+    "https://www.hdiseguros.com.br/servicos/aviso-de-sinistro",
+    "https://www.hdiseguros.com.br/servicos/corretores",
+    "https://www.hdiseguros.com.br/servicos/filiais",
+    "https://www.yelumseguros.com.br/Pages/corretor/seja-nosso-parceiro.aspx?tpc=1",
+    "https://www.hdiseguros.com.br/servicos/portal-do-terceiro",
+    "https://www.hdiseguros.com.br/grupo-hdi",
+    "https://www.hdiseguros.com.br/grupo-hdi/nossa-historia",
+    "https://www.hdiseguros.com.br/grupo-hdi/governanca",
+    "https://www.hdiseguros.com.br/grupo-hdi/hdi-social",
+    "https://www.hdiseguros.com.br/grupo-hdi/patrocinios",
+    "https://www.hdiseguros.com.br/grupo-hdi/codigo-de-etica",
+    "https://www.hdiseguros.com.br/grupo-hdi/redes-sociais",
+    "https://www.hdiseguros.com.br/grupo-hdi/sustentabilidade",
+    "https://www.hdiseguros.com.br/grupo-hdi/politica-de-pld",
+    "https://www.hdiseguros.com.br/grupo-hdi/fraudes",
+    "https://www.hdiseguros.com.br/acessos",
+    "http://www.hdi.com.br/hdidigital",
+    "https://www.hdi.com.br/hdi_intranet/login_form/",
+    "https://www.hdi.com.br/hdiprestador/",
+    "https://developers.hdi.com.br/page/home",
+    "https://www.hdi.com.br/citnet/Index.asp",
+    "https://www.hdiseguros.com.br/contato",
+    "https://www.hdiseguros.com.br/contato/telefones-uteis",
+    "https://www.hdiseguros.com.br/contato/fale-conosco",
+    "https://www.hdiseguros.com.br/contato/ouvidoria",
+    "https://www.hdiseguros.com.br/contato/imprensa",
+    "https://www.hdiseguros.com.br/contato/trabalhe-conosco",
+    "https://www.hdiseguros.com.br/contato/open-insurance",
+    "https://www.hdiseguros.com.br/contato/perguntas-frequentes",
+    "https://www.hdiseguros.com.br/produtos/vida/hdi-vida-pme",
+    "https://www.hdiseguros.com.br/produtos/moto/hdi-moto",
+    "https://www.hdiseguros.com.br/produtos/automovel/hdi-auto-perfil",
+    "https://www.hdiseguros.com.br/produtos/automovel/hdi-duo",
+    "http://hdimaiscorretor.com.br/login",
+    "https://avisodesinistro.hdi.com.br/",
+    "https://www.hdi.com.br/segurado/v2/portalDoSegurado/login",
+    "https://www.hdi.com.br/terceiro/cadastrar",
+    "https://api.whatsapp.com/send/?phone=%2B5511995248188&text&type=phone_number&app_absent=0",
+    "https://play.google.com/store/apps/details?id=com.hdi.segurado&hl=pt_BR",
+    "https://itunes.apple.com/us/app/hdi-segurado/id1170248571?mt=8",
+    "https://www.hdiseguros.com.br/#",
+    "http://www.hdi.com.br/hdiprestador",
+    "https://autoatendimento.facil24h.com.br/Acesso?ClienteInstitucional=377",
+    "https://api.whatsapp.com/send?phone=551155020700&text=&source=&data=&app_absent=",
+    "https://www.abraseuatendimento.com.br/#/hdi/menu-atendimento",
+    "https://autoatendimento.facil24h.com.br/AcessoResidencial?ClienteInstitucional=377",
+    "https://www.hdiseguros.com.br/politica-de-privacidade",
+    "https://www.hdiseguros.com.br/mapa-do-site",
+    "https://goadopt.io/en/porque-aviso/?utm_content=main&utm_medium=cookie_banner_web&utm_source=cookie_banner_37155987-d436-4d6e-9e61-27d5b82dd3cd",
+    "https://hub.goadopt.io/document/bd0f69c2-49e0-411f-9ebd-ed197f390e4a?"
+  ],
+  "media": {
+    "imgs": [
+      {
+        "src": "https://www.hdiseguros.com.br/assets/portal/img/sofia/logo-hdi.png",
+        "alt": "",
+        "w": 43,
+        "h": 43
+      },
+      {
+        "src": "https://www.hdiseguros.com.br/assets/portal/img/sofia/sofia-modal.png",
+        "alt": "",
+        "w": 451,
+        "h": 252
+      },
+      {
+        "src": "https://www.hdiseguros.com.br/uploads/home/banner/banner-siteinstitucional-07-11-2025-12-47.png",
+        "alt": "Imagem: Certeza Que Te Deixa Seguro",
+        "w": 900,
+        "h": 455
+      },
+      {
+        "src": "https://www.hdiseguros.com.br/uploads/home/banner/17fev-banner-institucional-900x455-08-03-2023-10-31.webp",
+        "alt": "HDI Vida PME",
+        "w": 900,
+        "h": 455
+      },
+      {
+        "src": "https://www.hdiseguros.com.br/uploads/home/banner/00-banner-site-institucional-desktop-hdi-moto-900x455-27-02-2024-10-36.jpg",
+        "alt": "Contrate as melhores coberturas e assistências para motos e scooters!",
+        "w": 900,
+        "h": 455
+      },
+      {
+        "src": "https://www.hdiseguros.com.br/uploads/home/banner/00-hdi-auto-perfil-desktop-16-02-2024-17-36.jpg",
+        "alt": "Mulher encostada no carro sorrindo",
+        "w": 900,
+        "h": 455
+      },
+      {
+        "src": "https://www.hdiseguros.com.br/uploads/home/banner/00-banner-site-institucional-desktop-900x455-v2-27-02-2024-10-30.jpg",
+        "alt": "Um único seguro que protege sua casa e veículo com diversas coberturas e assistências 24 horas.",
+        "w": 900,
+        "h": 455
+      },
+      {
+        "src": "https://www.hdiseguros.com.br/uploads/home/banner/rd-banner-institucional-900x455-28-03-2023-16-42.jpg",
+        "alt": "Imagem de painéis solares",
+        "w": 900,
+        "h": 455
+      },
+      {
+        "src": "https://www.hdiseguros.com.br/uploads/home/banner/24fev-banner-institucional-900x4551-09-05-2023-18-01.jpg",
+        "alt": "hdi-mais-corretor",
+        "w": 900,
+        "h": 455
+      },
+      {
+        "src": "https://www.hdiseguros.com.br/uploads/home/banner/hdi-frota-desk-25-08-2023-15-15.webp",
+        "alt": "Homem de braços cruzados e vestindo um terno olhando para um caminhão branco estacionado do lado e fora",
+        "w": 900,
+        "h": 455
+      },
+      {
+        "src": "https://www.hdiseguros.com.br/assets/portal/img/quickAccess/ico-assist-24h.svg",
+        "alt": "Acionar Seguro",
+        "w": 39,
+        "h": 39
+      },
+      {
+        "src": "https://www.hdiseguros.com.br/uploads/home/destaques_acesso_rapido/grupo-22161-07-11-2025-22-03.png",
+        "alt": "Aviso de Sinistro",
+        "w": 43,
+        "h": 42
+      },
+      {
+        "src": "https://www.hdiseguros.com.br/uploads/home/destaques_acesso_rapido/ico-segunda-via-29-07-2020-15-45.svg",
+        "alt": "2ª via de boleto",
+        "w": 39,
+        "h": 39
+      },
+      {
+        "src": "https://www.hdiseguros.com.br/uploads/home/destaques_acesso_rapido/ico-group-07-05-2025-22-30.svg",
+        "alt": "Portal do Segurado",
+        "w": 40,
+        "h": 40
+      },
+      {
+        "src": "https://www.hdiseguros.com.br/uploads/home/destaques_acesso_rapido/ico-hdi-digital-03-08-2020-15-57.svg",
+        "alt": "HDI Digital",
+        "w": 40,
+        "h": 34
+      },
+      {
+        "src": "https://www.hdiseguros.com.br/uploads/home/destaques_acesso_rapido/ico-terceiro-29-07-2020-15-24.svg",
+        "alt": "Portal do Terceiro",
+        "w": 38,
+        "h": 38
+      },
+      {
+        "src": "https://www.hdiseguros.com.br/assets/portal/img/popup/exclamacao_branco.svg",
+        "alt": "Ícone de Alerta",
+        "w": 24,
+        "h": 24
+      },
+      {
+        "src": "https://www.hdiseguros.com.br/uploads/produtos/categorias/penhor-rural-09-11-2021-10-25.svg",
+        "alt": "Rural",
+        "w": 163,
+        "h": 150
+      },
+      {
+        "src": "https://www.hdiseguros.com.br/uploads/produtos/categorias/rd-icone-modelo-1-24-03-2023-15-59.svg",
+        "alt": "ícone de casa com painel solar",
+        "w": 140,
+        "h": 150
+      },
+      {
+        "src": "https://www.hdiseguros.com.br/uploads/produtos/categorias/grupo-21558-26-02-2025-09-53.png",
+        "alt": "Canal Afinidades",
+        "w": 124,
+        "h": 125
+      },
+      {
+        "src": "https://www.hdiseguros.com.br/uploads/produtos/categorias/habitacional-26-02-2025-09-10.png",
+        "alt": "Habitacional",
+        "w": 124,
+        "h": 120
+      },
+      {
+        "src": "https://www.hdiseguros.com.br/uploads/produtos/categorias/auto-color-19-07-2018-15-56.svg",
+        "alt": "Automóvel",
+        "w": 257,
+        "h": 150
+      },
+      {
+        "src": "https://www.hdiseguros.com.br/uploads/produtos/categorias/icone-03-08-2018-13-00.svg",
+        "alt": "Ícone: Residência",
+        "w": 159,
+        "h": 150
+      },
+      {
+        "src": "https://www.hdiseguros.com.br/uploads/produtos/categorias/seguro-vida-20-11-2020-13-57.svg",
+        "alt": "Vida",
+        "w": 176,
+        "h": 150
+      },
+      {
+        "src": "https://www.hdiseguros.com.br/uploads/produtos/categorias/icone-03-08-2018-14-27.svg",
+        "alt": "Ícone: Moto",
+        "w": 215,
+        "h": 150
+      },
+      {
+        "src": "https://www.hdiseguros.com.br/uploads/produtos/categorias/marine-28-11-2022-11-37.svg",
+        "alt": "Marine",
+        "w": 140,
+        "h": 150
+      },
+      {
+        "src": "https://www.hdiseguros.com.br/uploads/produtos/categorias/icone-24-07-2018-18-38.svg",
+        "alt": "Ícone: Empresa",
+        "w": 179,
+        "h": 150
+      },
+      {
+        "src": "https://www.hdiseguros.com.br/uploads/produtos/categorias/hdi-imobiliario-empresarial-23-04-2024-11-09-15-07-2024-18-05.svg",
+        "alt": "Imobiliário Empresarial",
+        "w": 135,
+        "h": 150
+      },
+      {
+        "src": "https://www.hdiseguros.com.br/uploads/produtos/categorias/hdi-imobiliario-residencial-23-04-2024-11-19-15-07-2024-18-30.svg",
+        "alt": "Imobiliário Residencial",
+        "w": 165,
+        "h": 150
+      },
+      {
+        "src": "https://www.hdiseguros.com.br/uploads/produtos/categorias/seguro-frota-01-08-03-2021-11-32-12-03-2021-14-37.svg",
+        "alt": "Frota",
+        "w": 150,
+        "h": 150
+      },
+      {
+        "src": "https://www.hdiseguros.com.br/uploads/produtos/categorias/icone-condominio-19-10-2020-17-03.svg",
+        "alt": "Condomínio",
+        "w": 146,
+        "h": 150
+      },
+      {
+        "src": "https://www.hdiseguros.com.br/uploads/produtos/categorias/penhor-rural-09-11-2021-10-25.svg",
+        "alt": "Rural",
+        "w": 163,
+        "h": 150
+      },
+      {
+        "src": "https://www.hdiseguros.com.br/uploads/produtos/categorias/rd-icone-modelo-1-24-03-2023-15-59.svg",
+        "alt": "ícone de casa com painel solar",
+        "w": 140,
+        "h": 150
+      },
+      {
+        "src": "https://www.hdiseguros.com.br/uploads/produtos/categorias/grupo-21558-26-02-2025-09-53.png",
+        "alt": "Canal Afinidades",
+        "w": 124,
+        "h": 125
+      },
+      {
+        "src": "https://www.hdiseguros.com.br/uploads/produtos/categorias/habitacional-26-02-2025-09-10.png",
+        "alt": "Habitacional",
+        "w": 124,
+        "h": 120
+      },
+      {
+        "src": "https://www.hdiseguros.com.br/uploads/produtos/categorias/auto-color-19-07-2018-15-56.svg",
+        "alt": "Automóvel",
+        "w": 257,
+        "h": 150
+      },
+      {
+        "src": "https://www.hdiseguros.com.br/uploads/produtos/categorias/icone-03-08-2018-13-00.svg",
+        "alt": "Ícone: Residência",
+        "w": 159,
+        "h": 150
+      },
+      {
+        "src": "https://www.hdiseguros.com.br/uploads/produtos/categorias/seguro-vida-20-11-2020-13-57.svg",
+        "alt": "Vida",
+        "w": 176,
+        "h": 150
+      },
+      {
+        "src": "https://www.hdiseguros.com.br/uploads/produtos/categorias/icone-03-08-2018-14-27.svg",
+        "alt": "Ícone: Moto",
+        "w": 215,
+        "h": 150
+      },
+      {
+        "src": "https://www.hdiseguros.com.br/uploads/produtos/categorias/marine-28-11-2022-11-37.svg",
+        "alt": "Marine",
+        "w": 140,
+        "h": 150
+      },
+      {
+        "src": "https://www.hdiseguros.com.br/uploads/produtos/categorias/icone-24-07-2018-18-38.svg",
+        "alt": "Ícone: Empresa",
+        "w": 179,
+        "h": 150
+      },
+      {
+        "src": "https://www.hdiseguros.com.br/uploads/produtos/categorias/hdi-imobiliario-empresarial-23-04-2024-11-09-15-07-2024-18-05.svg",
+        "alt": "Imobiliário Empresarial",
+        "w": 135,
+        "h": 150
+      },
+      {
+        "src": "https://www.hdiseguros.com.br/uploads/produtos/categorias/hdi-imobiliario-residencial-23-04-2024-11-19-15-07-2024-18-30.svg",
+        "alt": "Imobiliário Residencial",
+        "w": 165,
+        "h": 150
+      },
+      {
+        "src": "https://www.hdiseguros.com.br/uploads/produtos/categorias/seguro-frota-01-08-03-2021-11-32-12-03-2021-14-37.svg",
+        "alt": "Frota",
+        "w": 150,
+        "h": 150
+      },
+      {
+        "src": "https://www.hdiseguros.com.br/uploads/produtos/categorias/icone-condominio-19-10-2020-17-03.svg",
+        "alt": "Condomínio",
+        "w": 146,
+        "h": 150
+      },
+      {
+        "src": "https://www.hdiseguros.com.br/uploads/produtos/categorias/penhor-rural-09-11-2021-10-25.svg",
+        "alt": "Rural",
+        "w": 163,
+        "h": 150
+      },
+      {
+        "src": "https://www.hdiseguros.com.br/uploads/produtos/categorias/rd-icone-modelo-1-24-03-2023-15-59.svg",
+        "alt": "ícone de casa com painel solar",
+        "w": 140,
+        "h": 150
+      },
+      {
+        "src": "https://www.hdiseguros.com.br/uploads/produtos/categorias/grupo-21558-26-02-2025-09-53.png",
+        "alt": "Canal Afinidades",
+        "w": 124,
+        "h": 125
+      },
+      {
+        "src": "https://www.hdiseguros.com.br/uploads/produtos/categorias/habitacional-26-02-2025-09-10.png",
+        "alt": "Habitacional",
+        "w": 124,
+        "h": 120
+      },
+      {
+        "src": "https://www.hdiseguros.com.br/assets/portal/img/banners/whatsapp.png",
+        "alt": "Whatsapp HDI Seguros",
+        "w": 1520,
+        "h": 490
+      },
+      {
+        "src": "https://www.hdiseguros.com.br/assets/portal/img/banners/aplicativo.png",
+        "alt": "Aplicativo HDI Seguros",
+        "w": 1520,
+        "h": 490
+      },
+      {
+        "src": "https://www.hdiseguros.com.br/uploads/home/destaques-servicos/assist-24h-25-10-2022-14-20.jpg",
+        "alt": "Assistência 24h",
+        "w": 336,
+        "h": 189
+      },
+      {
+        "src": "https://www.hdiseguros.com.br/uploads/home/destaques-servicos/oficinas-29-07-2020-15-19.jpg",
+        "alt": "Oficinas",
+        "w": 336,
+        "h": 189
+      },
+      {
+        "src": "https://www.hdiseguros.com.br/uploads/home/destaques-servicos/corretores-29-07-2020-15-53.jpg",
+        "alt": "Corretores",
+        "w": 336,
+        "h": 189
+      },
+      {
+        "src": "https://www.hdiseguros.com.br/uploads/home/destaques-servicos/filiais-29-07-2020-15-46.jpg",
+        "alt": "Filiais",
+        "w": 336,
+        "h": 189
+      },
+      {
+        "src": "https://www.hdiseguros.com.br/uploads/home/destaques/site-hdi-telefones-uteis-03-02-2020-16-36.png",
+        "alt": "Telefones úteis",
+        "w": 400,
+        "h": 400
+      },
+      {
+        "src": "https://www.hdiseguros.com.br/uploads/home/destaques/destaque-historia-09-08-2018-17-22.jpg",
+        "alt": "Foto: Fachada da sede da HDI na Alemanha",
+        "w": 400,
+        "h": 400
+      },
+      {
+        "src": "https://www.hdiseguros.com.br/assets/portal/img/popup/x.png",
+        "alt": "",
+        "w": 20,
+        "h": 19
+      },
+      {
+        "src": "https://www.hdiseguros.com.br/assets/portal/img/quickAccess/ico-auto.svg",
+        "alt": "",
+        "w": 257,
+        "h": 150
+      },
+      {
+        "src": "https://www.hdiseguros.com.br/assets/portal/img/quickAccess/ico-whatsapp.svg",
+        "alt": "WhatsApp",
+        "w": 800,
+        "h": 800
+      },
+      {
+        "src": "https://www.hdiseguros.com.br/assets/portal/img/quickAccess/ico-glass.svg",
+        "alt": "",
+        "w": 175,
+        "h": 150
+      },
+      {
+        "src": "https://www.hdiseguros.com.br/assets/portal/img/quickAccess/ico-house.svg",
+        "alt": "",
+        "w": 159,
+        "h": 150
+      },
+      {
+        "src": "https://www.hdiseguros.com.br/assets/portal/img/quickAccess/ico-whatsapp.svg",
+        "alt": "WhatsApp",
+        "w": 800,
+        "h": 800
+      },
+      {
+        "src": "https://www.hdiseguros.com.br/assets/portal/img/banners/iconeWhatsapp.png",
+        "alt": "WhatsApp HDI Seguros",
+        "w": 218,
+        "h": 219
+      },
+      {
+        "src": "https://www.hdiseguros.com.br/assets/portal/img/banners/QRCodeWhatsappHDI.png",
+        "alt": "QR Code WhatsApp",
+        "w": 969,
+        "h": 969
+      },
+      {
+        "src": "https://www.hdiseguros.com.br/assets/portal/img/icons/redes-sociais/wp-icon.svg",
+        "alt": "",
+        "w": 24,
+        "h": 24
+      },
+      {
+        "src": "https://www.hdiseguros.com.br/assets/portal/img/popup/x.png",
+        "alt": "Botão de saída, x cinza",
+        "w": 20,
+        "h": 19
+      },
+      {
+        "src": "https://www.hdiseguros.com.br/assets/portal/img/popup/icon-alerta.svg",
+        "alt": "",
+        "w": 100,
+        "h": 89
+      }
+    ],
+    "allImgCount": 68,
+    "cssBackgrounds": [
+      "https://www.hdiseguros.com.br/assets/portal/img/bgs/toolbox.gif"
+    ],
+    "modals": [
+      "Como quer acionar o seu seguro? Assistência Auto Solicite um serviço para o seu veículo como guincho, mecânico, reparo de vidros ou pneus, e muito mais. Solicitar Assistência Solicitar Assistência via WhatsApp Assistência Vidros Encontre assistência para vidros, faróis, lanternas, retrovisores e reparos abaixo da franquia para o seu veículo. Solicitar Assistência Assistência Residência Aqui te ajudamos com eletricista, encanador, chaveiro, eletrodoméstico e eletroeletrônicos. Solicitar Assistência Solicitar Assistência via WhatsApp",
+      "Como quer acionar o seu seguro? Assistência Auto Solicite um serviço para o seu veículo como guincho, mecânico, reparo de vidros ou pneus, e muito mais. Solicitar Assistência Solicitar Assistência via WhatsApp Assistência Vidros Encontre assistência para vidros, faróis, lanternas, retrovisores e reparos abaixo da franquia para o seu veículo. Solicitar Assistência Assistência Residência Aqui te ajudamos com eletricista, encanador, chaveiro, eletrodoméstico e eletroeletrônicos. Solicitar Assistência Solicitar Assistência via WhatsApp",
+      "Alerta de fraude. A HDI Seguros comunica que não efetua cobranças específicas para instalação de rastreadores em veículos. Existem diversas formas de fraudes, tenha cuidado ao se deparar com alguma dessas situações: Oferta de produtos ou serviços que não oferecemos (empréstimos, venda de veículos, criptomoedas, por exemplo); Links/sites/domínios de e-mails falsos ou suspeitos; Serviços Advocatícios; Leilões fraudulentos; Boletos fraudados (ao realizar o pagamento, atente-se ao nome do favorecido). Reforçamos também que a HDI não envia mensagens pelo WhatsApp fazendo cobrança de parcelas e disponibilizando dados de PIX para pagamento. Em caso de dúvida, entre em contato com o seu corretor ou pelos contatos existentes no nosso site. Saiba mais",
+      "Alerta de fraude. A HDI Seguros comunica que não efetua cobranças específicas para instalação de rastreadores em veículos. Existem diversas formas de fraudes, tenha cuidado ao se deparar com alguma dessas situações: Oferta de produtos ou serviços que não oferecemos (empréstimos, venda de veículos, criptomoedas, por exemplo); Links/sites/domínios de e-mails falsos ou suspeitos; Serviços Advocatícios; Leilões fraudulentos; Boletos fraudados (ao realizar o pagamento, atente-se ao nome do favorecido). Reforçamos também que a HDI não envia mensagens pelo WhatsApp fazendo cobrança de parcelas e disponibilizando dados de PIX para pagamento. Em caso de dúvida, entre em contato com o seu corretor ou pelos contatos existentes no nosso site. Saiba mais",
+      "Control your privacy AdOpt Our website uses cookies to improve navigation. We use cookies to share analytics, advertising data, user data, and ad personalization data with Google. Privacy Policy Developed by AdOpt My options Do not sell Accept"
+    ],
+    "videos": [],
+    "iframes": []
+  },
+  "customProps": {
+    "--adopt-fontSizes-bigTitle": "30px",
+    "--adopt-fontSizes-title": "13px",
+    "--adopt-fontSizes-text": "12px",
+    "--adopt-fontSizes-smallText": "11px",
+    "--adopt-lineHeights-title": "1.25em"
+  },
+  "_signals": {
+    "filteredInterstitials": 0,
+    "distinctHeadings": 13,
+    "mainTextLen": 10927,
+    "realImageCount": 68,
+    "trackingOnlyMedia": false,
+    "spaShellSuspect": false,
+    "screenshotMode": "fullPage",
+    "pageSize": {
+      "w": 1440,
+      "h": 3018
+    }
+  },
+  "dynamic": {
+    "endpoints": [
+      {
+        "method": "GET",
+        "host": "plugin.handtalk.me",
+        "path": "/remote-config/9e8f9b999beb51b4385ef55464d8dbff.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json charset=utf-8",
+        "status": 200,
+        "bytes": 79,
+        "hits": 1,
+        "example": "https://plugin.handtalk.me/remote-config/9e8f9b999beb51b4385ef55464d8dbff.json",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "maps.googleapis.com",
+        "path": "/maps/api/mapsjs/gen_204",
+        "query": [
+          "csp_test"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 23,
+        "hits": 1,
+        "example": "https://maps.googleapis.com/maps/api/mapsjs/gen_204",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "pagead2.googlesyndication.com",
+        "path": "/ccm/collect",
+        "query": [
+          "ae",
+          "apvc",
+          "dl",
+          "dma",
+          "dma_cps",
+          "en",
+          "ep.ads_data_redaction",
+          "fmt",
+          "frm",
+          "gcd",
+          "gcs",
+          "gtm",
+          "navt",
+          "npa",
+          "rcb",
+          "rnd",
+          "scrsrc",
+          "tag_exp",
+          "tfd",
+          "tft"
+        ],
+        "resourceType": "fetch",
+        "contentType": null,
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://pagead2.googlesyndication.com/ccm/collect",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "px.ads.linkedin.com",
+        "path": "/wa/",
+        "query": [
+          "fmt",
+          "medium"
+        ],
+        "resourceType": "fetch",
+        "contentType": null,
+        "status": 204,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://px.ads.linkedin.com/wa/",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "ep1.adtrafficquality.google",
+        "path": "/getconfig/sodar",
+        "query": [
+          "sjk",
+          "st",
+          "sv",
+          "tid",
+          "tv"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 14362,
+        "hits": 1,
+        "example": "https://ep1.adtrafficquality.google/getconfig/sodar",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "disclaimer-api.goadopt.io",
+        "path": "/api/tag/get-consent",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://disclaimer-api.goadopt.io/api/tag/get-consent",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "axeptio-api.goadopt.io",
+        "path": "/flow",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": null,
+        "status": 204,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://axeptio-api.goadopt.io/flow",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "www.google-analytics.com",
+        "path": "/g/collect",
+        "query": [
+          "_eu",
+          "_fv",
+          "_p",
+          "_s",
+          "_ss",
+          "ae",
+          "cid",
+          "dl",
+          "dma",
+          "dma_cps",
+          "dt",
+          "en",
+          "epn.percent_scrolled",
+          "frm",
+          "gaf",
+          "gcd",
+          "gcs",
+          "gdid",
+          "gtm",
+          "npa",
+          "pscdl",
+          "rcb",
+          "sct",
+          "seg",
+          "sid",
+          "sr",
+          "tag_exp",
+          "tfd",
+          "tid",
+          "uaa",
+          "uab",
+          "uafvl",
+          "uam",
+          "uamb",
+          "uap",
+          "uapv",
+          "uaw",
+          "ul",
+          "v"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/plain",
+        "status": 204,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://www.google-analytics.com/g/collect",
+        "sameSite": false
+      }
+    ],
+    "thirdPartyScriptHosts": [
+      {
+        "host": "plugin.handtalk.me",
+        "count": 8
+      },
+      {
+        "host": "www.googletagmanager.com",
+        "count": 4
+      },
+      {
+        "host": "analytics.tiktok.com",
+        "count": 3
+      },
+      {
+        "host": "tag.goadopt.io",
+        "count": 2
+      },
+      {
+        "host": "unpkg.com",
+        "count": 2
+      },
+      {
+        "host": "connect.facebook.net",
+        "count": 2
+      },
+      {
+        "host": "pagead2.googlesyndication.com",
+        "count": 2
+      },
+      {
+        "host": "cdnjs.cloudflare.com",
+        "count": 1
+      },
+      {
+        "host": "www.google.com",
+        "count": 1
+      },
+      {
+        "host": "cdn.mouseflow.com",
+        "count": 1
+      },
+      {
+        "host": "static.hotjar.com",
+        "count": 1
+      },
+      {
+        "host": "www.google-analytics.com",
+        "count": 1
+      },
+      {
+        "host": "maps.googleapis.com",
+        "count": 1
+      },
+      {
+        "host": "snap.licdn.com",
+        "count": 1
+      },
+      {
+        "host": "script.hotjar.com",
+        "count": 1
+      },
+      {
+        "host": "tracker.metricool.com",
+        "count": 1
+      },
+      {
+        "host": "www.gstatic.com",
+        "count": 1
+      },
+      {
+        "host": "ep2.adtrafficquality.google",
+        "count": 1
+      }
+    ],
+    "truncated": false,
+    "inlineData": [],
+    "globalState": [
+      "dataLayer"
+    ],
+    "frameworkHints": [],
+    "forms": [],
+    "ariaLiveRegions": 0,
+    "triggers": [],
+    "mediaIds": [],
+    "summary": {
+      "sameSiteEndpoints": 0,
+      "thirdPartyEndpoints": 8,
+      "thirdPartyScriptHosts": 18,
+      "inlineDataBlobs": 0,
+      "forms": 0,
+      "searchForms": 0,
+      "hydrated": false
+    }
+  },
+  "screenshot": "assets/screenshots/index.png",
+  "renderedHtml": "pages/index.html"
+}

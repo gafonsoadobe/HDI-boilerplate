@@ -1,0 +1,80 @@
+.collapse-item {
+    margin-bottom: 12px;
+    border: 1px solid #E1E1E1;
+}
+
+.collapse-item--border-top {
+    margin-bottom: 0px;
+    border: none;
+    border-top: 1px solid #E1E1E1;
+}
+
+.collapse-item--border-top .collapse-header {
+    min-height: 83px;
+}
+
+.collapse-item--border-top:last-of-type {
+    border-bottom: 1px solid #E1E1E1;
+}
+
+.collapse-header {
+    display: flex;
+    padding: 12px 39px 12px 18px;
+    align-items: center;
+    position: relative;
+    cursor: pointer;
+}
+
+.collapse-header:after {
+    content: '';
+    background-image: url("/assets/portal/img/arrows/green.svg");
+    background-repeat: no-repeat;
+    width: 0.5625em;
+    height: 0.375em;
+    display: block;
+    position: absolute;
+    right: 14px;
+}
+
+
+.collapse-item.open .collapse-header:after {
+    transform: rotate(180deg);
+    transform-origin: center;
+}
+
+/*.collapse-item.open .collapse-header:before {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    width: 90%;
+    height: 1px;
+    border-bottom: 1px dotted #E1E1E1;
+    left: 50%;
+    transform: translateX(-50%);
+}*/
+
+.collapse-header img {
+    width: 2.5em;
+    height: 2.5em;
+    margin-right: 15px;
+}
+
+.collapse-header h3 {
+    font-size: 1em;
+    font-family: 'HDICond-Bold';
+    color: #4D4E4C;
+}
+
+.collapse-content {
+    display: none;
+    /*margin-top: 10px;*/
+    padding: 0 18px 12px;
+}
+
+.collapse-item.open-collapse .collapse-content {
+    display: block;
+}
+
+.collapse-content p {
+    margin-bottom: 0 !important;
+}

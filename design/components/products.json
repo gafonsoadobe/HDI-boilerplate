@@ -1,0 +1,10 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "products",
+  "title": "Product slider (source home.css .slider + slick infinite, main.js #slider-products):",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ]
+}

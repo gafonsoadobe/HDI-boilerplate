@@ -1,0 +1,19 @@
+{
+  "_provenance": { "writtenBy": "stardust:replica", "mode": "bounded-single", "note": "cap-probe.mjs could not run: its plain headless browser is answered HTTP 403 by the origin's Akamai edge. Model measured with the shared chrome-mode browser at 1440, 360 and 1920 (body, #main, .container, sections) on live and prototype." },
+  "containerMaxWidth": "1700px",
+  "caps": [
+    { "kind": "shell", "px": 1700, "via": "body { max-width: 1700px; margin: 0 auto } (main.css)" },
+    { "kind": "content", "px": 1170, "via": ".container width 1170px at >=1200px, 970px >=992, 750px >=768 (bootstrap 3)" }
+  ],
+  "modules": [
+    { "section": ".home-container (hero + quick access)", "capped": "shell" },
+    { "section": ".alerta-fraudes", "capped": "shell" },
+    { "section": "#products", "capped": "shell" },
+    { "section": "#resources", "capped": "shell (row -15px gutters)" },
+    { "section": "#toolbox", "capped": "content" },
+    { "section": "#highlights", "capped": "content" },
+    { "section": "footer", "capped": "content" }
+  ],
+  "probeWidth": 1920,
+  "probe": { "1920": "live and prototype: body 1700 @x110, .container 1170 @x375, section heights equal" }
+}

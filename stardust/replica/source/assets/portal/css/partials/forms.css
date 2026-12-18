@@ -1,0 +1,285 @@
+form,
+form legend,
+form label,
+form .group,
+form input,
+form textarea,
+form select,
+form blockquote,
+form .optional-form,
+form .input-container.select {
+    position: relative;
+    float: left;
+    width: 100%;
+    outline: 0;
+}
+
+form legend {
+    font-size: 1.875em;
+    font-family: 'HDICond-Bold';
+    margin-bottom: .5em;
+}
+
+form label {
+    font-size: 1.125em;
+    font-family: 'HDICond-Bold';
+    margin-bottom: .5em;
+}
+
+form label.required::after {
+    content: '*';
+    color: #dc241f;
+    display: inline-block;
+    margin-left: .5em;
+}
+
+form .group {
+    margin-bottom: 1em;
+}
+
+form .group input,
+form .group select,
+form .group textarea {
+    margin-bottom: 0;
+}
+
+form label.optional {
+    font-family: 'HDICond-Regular';
+}
+
+form input,
+form textarea,
+form select {
+    margin-bottom: 1em;
+}
+
+form input,
+form textarea,
+form .input-container.select {
+    border: 1px solid #ccc;
+    font-family: 'HDI-Regular';
+    font-size: 1.125em;
+    line-height: 2.5em;
+    padding: 0 1em;
+    min-height: 47px;
+}
+
+form .input-container.select.error {
+    border-color: red;
+}
+
+form .input-container.select {
+    margin-bottom: 1em;
+    cursor: pointer;
+}
+
+form .input-container.select select {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    opacity: 0;
+    cursor: pointer;
+}
+
+form .input-container.select::after {
+    content: '';
+    display: block;
+    position: absolute;
+    top: 50%;
+    -moz-transform: translateY(-50%);
+    -webkit-transform: translateY(-50%);
+    -o-transform: translateY(-50%);
+    -ms-transform: translateY(-50%);
+    transform: translateY(-50%);
+    right: 1em;
+    width: 15px;
+    height: 9px;
+    background: url(/assets/portal/img/icons/structure/ico-seta-down.svg) center no-repeat;
+}
+
+form textarea {
+    height: 10em;
+}
+
+form .alert {
+    display: none;
+}
+
+form blockquote div {
+    display: none;
+}
+
+blockquote#confirm {
+    background-color: #f4f4f4;
+    box-sizing: border-box;
+    padding: 2em;
+    font-family: 'HDICond-Regular';
+    font-size: 1em;
+    margin: 0 0 1em 0;
+}
+
+form blockquote {
+    background-color: #f4f4f4;
+    box-sizing: border-box;
+    padding: 2em;
+    font-family: 'HDICond-Regular';
+    font-size: 1em;
+    margin: 0 0 1em 0;
+}
+
+form blockquote p:last-child {
+    margin-bottom: 0;
+}
+
+form blockquote a {
+    color: #009c49;
+}
+
+form .group .uf {
+    width: 28%;
+    min-width: 60px;
+    position: relative;
+    float: left;
+    margin-right: 10%
+}
+
+form .group.camposPessoaFisica,
+form .m_identificacao_outro,
+form .reclamante_cpf {
+    display: none;
+}
+
+form .group .city {
+    width: 62%;
+    position: relative;
+    float: left;
+}
+
+@media (max-width: 615px) {
+    form .group .city,
+    form .group .uf {
+        width: 100%;
+    }
+}
+
+form .group .license {
+    width: 30%;
+    min-width: 120px;
+    position: relative;
+    float: left;
+    margin-right: 10%
+}
+
+form .group .apolice {
+    width: 60%;
+    position: relative;
+    float: left;
+}
+
+form .group .apolice input {
+    margin-right: 1em;
+    width: 4em;
+}
+
+form .optional-form {
+    display: none;
+}
+
+::-webkit-input-placeholder {
+    color: #cccccc;
+    font-size: 0.813em;
+}
+
+::-moz-placeholder {
+    color: #cccccc;
+    font-size: 0.813em;
+}
+
+:-ms-input-placeholder {
+    color: #cccccc;
+    font-size: 0.813em;
+}
+
+:-moz-placeholder {
+    color: #cccccc;
+    font-size: 0.813em;
+}
+
+
+.area {
+    display: none;
+}
+
+form .sinistro {
+    margin-top: 2em;
+    position: relative;
+    float: left;
+    width: 100%;
+}
+
+.sinistro-drop,
+.apolice-drop {
+    width: 60%;
+    position: relative;
+    float: left
+}
+
+.license, .apolice, .sinistro, .sinistro-drop, .apolice-drop {
+    display: none;
+}
+
+.error {
+    border: 1px solid red;
+}
+
+#ct_captcha {
+    margin-top: 1em;
+}
+
+#confirm, #confirmProt {
+    margin-top: 2em;
+    position: relative;
+    float: left;
+    width: 100%;
+    display: none;
+}
+
+#confirm h4 {
+    margin-bottom: .5em;
+}
+
+#formularioOuvidoria {
+    display: none;
+}
+
+.parsley-errors-list {
+    margin: 0;
+}
+
+.parsley-errors-list.filled {
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+    font-size: .9em;
+    line-height: 1.2;
+    opacity: 0;
+    /*transition: all .3s ease-in;
+    -o-transition: all .3s ease-in;
+    -moz-transition: all .3s ease-in;
+    -webkit-transition: all .3s ease-in;*/
+}
+
+.parsley-errors-list.filled {
+    text-align: left;
+    opacity: 1;
+    color: #f9afae;
+    clear: both;
+}
+
+input.parsley-error, select.parsley-error, textarea.parsley-error, .parsley-error {
+    color: #f9afae;
+    border: 1px solid #f9afae;
+    outline: none;
+    margin-bottom: 5px !important;
+}

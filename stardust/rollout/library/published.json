@@ -1,0 +1,33 @@
+{
+  "org": "aemcoder",
+  "site": "e2ce2855",
+  "blocks": [
+    "hero",
+    "products",
+    "quick-access",
+    "quick-access-modal",
+    "resources",
+    "see-too",
+    "services",
+    "sofia-chat",
+    "toolbox"
+  ],
+  "variants": 9,
+  "templates": [
+    "Index"
+  ],
+  "pages": [
+    "/"
+  ],
+  "rows": [
+    {
+      "title": "Blocks",
+      "path": "https://content.da.live/aemcoder/e2ce2855/library/blocks.json"
+    },
+    {
+      "title": "Templates",
+      "path": "https://content.da.live/aemcoder/e2ce2855/library/templates.json"
+    }
+  ],
+  "at": "2026-12-17T22:46:01.726Z"
+}

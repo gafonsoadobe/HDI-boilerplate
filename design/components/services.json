@@ -1,0 +1,10 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "services",
+  "title": "Service tiles (source home.css #highlights .services): one row per service —",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+header p {
+	background: url(/assets/portal/img/logos/logo-min.jpg) center no-repeat #fff;
+	background: url(/assets/portal/img/logos/logo-min.svg) center no-repeat #fff;
+	background-size: 50%;
+	border: 0 solid #fff;
+}
+
+header .menu.open .label,
+header .menu.close .label {
+	display: none !important;
+}
+
+header .line {
+	width: 45%;
+	top: 50%;
+}
+
+header .line::before {
+	top: -9px;
+}
+
+header .line::after {
+	bottom: -9px;
+}

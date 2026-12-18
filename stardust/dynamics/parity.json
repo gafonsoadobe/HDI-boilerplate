@@ -1,0 +1,136 @@
+{
+ "_provenance": {
+  "writtenBy": "stardust:dynamics",
+  "writtenAt": "2026-12-17T22:46:25.084472Z"
+ },
+ "method": "rebuilt natively in blocks (carousel, header overlay, dialogs, chat UI); search and portal links pass through to the source; martech scaffolded off from the contract",
+ "features": [
+  {
+   "id": "m-quickaccess-modal",
+   "feature": "'Como quer acionar o seu seguro?' chooser dialog",
+   "class": "M",
+   "pages": 1,
+   "disposition": "rebuild-native",
+   "reproducibility": "self",
+   "status": "done",
+   "verifiedBy": "click on the 'Abrir Assistência 24h' tile opens #acionar-seguro (3 columns, 5 links); Escape closes",
+   "checks": [
+    {
+     "type": "click-dialog",
+     "path": "/",
+     "trigger": ".quick-access [aria-controls='acionar-seguro']",
+     "headingIncludes": "Como quer acionar",
+     "minWidth": 700
+    }
+   ]
+  },
+  {
+   "id": "r-hero-carousel",
+   "feature": "hero banner carousel (8 slides, 20 s autoplay, dots) + header menu overlay",
+   "class": "R",
+   "pages": 1,
+   "disposition": "rebuild-native",
+   "reproducibility": "self",
+   "status": "done",
+   "verifiedBy": "8 slides, 8 dots; menu overlay with 5 columns",
+   "checks": [
+    {
+     "type": "dom-count",
+     "path": "/",
+     "selector": ".hero .hero-slide",
+     "min": 8
+    },
+    {
+     "type": "dom-count",
+     "path": "/",
+     "selector": ".hero .hero-dots button",
+     "min": 8
+    },
+    {
+     "type": "dom-count",
+     "path": "/",
+     "selector": "#site-nav #containerbox .menu-col",
+     "min": 5
+    }
+   ]
+  },
+  {
+   "id": "s-site-search-form-busca",
+   "feature": "menu search box → source /busca",
+   "class": "S",
+   "pages": 1,
+   "disposition": "embed-passthrough",
+   "reproducibility": "self",
+   "status": "interim",
+   "owner": "index-backed search on the new host when the rest of the site migrates (the corpus stays on the source until then)",
+   "verifiedBy": "form action https://www.hdiseguros.com.br/busca, input q",
+   "checks": [
+    {
+     "type": "dom-count",
+     "path": "/",
+     "selector": "#searchbox form[action*='/busca'] input[name='q']",
+     "min": 1
+    }
+   ]
+  },
+  {
+   "id": "f-form-mensagem",
+   "feature": "Sofia virtual-assistant chat",
+   "class": "F",
+   "pages": 1,
+   "disposition": "rebuild-native",
+   "reproducibility": "needs-backend",
+   "status": "interim",
+   "owner": "chat backend endpoint + reCAPTCHA site key",
+   "verifiedBy": "'Iniciar Chat' opens #modalSofia; send shows the interim no-backend status",
+   "checks": [
+    {
+     "type": "click-dialog",
+     "path": "/",
+     "trigger": ".toolbox a[data-sofia]"
+    }
+   ]
+  },
+  {
+   "id": "m-fraud-alert-popup",
+   "feature": "'Alerta de fraude' popup",
+   "class": "M",
+   "pages": 1,
+   "disposition": "static-snapshot",
+   "reproducibility": "self",
+   "status": "skipped-source-broken",
+   "verifiedBy": "source opener script commented out; div.popup renders 0x0 on the source — the visible red fraud bar is delivered",
+   "checks": []
+  },
+  {
+   "id": "t-martech",
+   "feature": "AdOpt CMP + GTM-NKJZBW2 (and the tags it fires), Hand Talk",
+   "class": "T",
+   "pages": 1,
+   "disposition": "embed-passthrough",
+   "reproducibility": "needs-business-decision",
+   "status": "scaffolded-awaiting-owner",
+   "owner": "enable consent.cmp and the GTM route in stardust/martech-contract.json (martech-handoff.md)",
+   "verifiedBy": "martech checks from the contract",
+   "checks": []
+  },
+  {
+   "id": "page-errors",
+   "feature": "page boots without uncaught exceptions",
+   "class": "-",
+   "pages": 1,
+   "disposition": "rebuild-native",
+   "reproducibility": "self",
+   "status": "done",
+   "verifiedBy": "no pageerror on /",
+   "checks": [
+    {
+     "type": "no-page-errors",
+     "paths": [
+      "/"
+     ]
+    }
+   ]
+  }
+ ]
+}

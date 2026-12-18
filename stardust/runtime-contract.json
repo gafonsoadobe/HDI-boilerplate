@@ -1,0 +1,10 @@
+{
+  "runtime": "vanilla-eds",
+  "blockWrapperClass": "block",
+  "buttonClasses": ".button / .button.primary / .button.secondary / .button.accent, in p.button-wrapper",
+  "buttonization": "formatted-only",
+  "fragmentScriptPolicy": "inert-innerHTML",
+  "emptySectionCollapse": true,
+  "delayed": "loadDelayed imports scripts/consent-check.js (consented.js consent phase present)",
+  "lang": "loadEager sets documentElement.lang = 'en' (stock)"
+}

@@ -1,0 +1,59 @@
+/*
+
+	xs: 480px;
+	sm: 768px;
+	md: 992px;
+	lg: 1200px;
+
+*/
+
+@import url('partials/fonts.css');
+@import url('partials/main.css');
+@import url('partials/main-sm.css') (max-width: 768px);
+@import url('partials/header.css');
+@import url('partials/header-md.css') (max-width: 992px);
+@import url('partials/nav.css');
+@import url('partials/nav-md.css') (max-width: 992px);
+@import url('partials/footer.css');
+@import url('partials/403.css');
+@import url('partials/404.css');
+
+@import url('partials/icons.css');
+@import url('partials/forms.css');
+
+/* home */
+@import url('partials/home.css');
+@import url('partials/home-md.css') (max-width: 992px);
+
+/* list */
+@import url('partials/list.css');
+@import url('partials/list-md.css') (max-width: 992px);
+
+/* accordion */
+@import url('partials/accordion.css');
+
+/* single */
+@import url('partials/single.css');
+@import url('partials/single-md.css') (max-width: 992px);
+@import url('partials/single-sm.css') (max-width: 768px);
+@import url('partials/single-xs.css') (max-width: 560px);
+
+/* maps */
+@import url('partials/maps.css');
+@import url('partials/maps-lg.css') (max-width: 1200px);
+
+/* news */
+@import url('partials/news.css');
+
+/* search */
+@import url('partials/search.css');
+
+/* contrast */
+@import url('partials/contrast1.css');
+@import url('partials/contrast2.css');
+
+/* carousel*/
+@import url('partials/carousel.css');
+@import url('partials/collapse.css');
+@import url('partials/loading.css');
+

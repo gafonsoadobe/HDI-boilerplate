@@ -1,0 +1,21 @@
+{
+  "instrument": "stitch-live",
+  "url": "https://www.hdiseguros.com.br/",
+  "reference": {
+    "dir": "stardust/replica/gates/index-360",
+    "capturedAt": "2026-12-17T21:56:57.606Z",
+    "primed": true,
+    "stable": true,
+    "noiseFloor": 0,
+    "variableRows": 0,
+    "maskArg": ""
+  },
+  "note": "reused stardust/replica/gates/index-360/baseline.png (the page's frozen reference — primed, not re-captured)",
+  "fontsFailed": [
+    "slick"
+  ],
+  "deadFaces": [
+    "slick|400|normal"
+  ],
+  "at": "2026-12-17T22:06:51.464Z"
+}

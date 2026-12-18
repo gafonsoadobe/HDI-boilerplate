@@ -1,0 +1,41 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/inventory",
+    "writtenAt": "2026-12-17T22:55:03.353Z",
+    "stardustVersion": "0.0.0"
+  },
+  "target": "aem-eds",
+  "site": {
+    "sourceUrl": "https://www.hdiseguros.com.br/",
+    "da": {
+      "org": "aemcoder",
+      "site": "e2ce2855",
+      "ref": "main"
+    },
+    "liveHost": "main--e2ce2855--aemcoder.aem.live"
+  },
+  "scope": {
+    "pages": 1,
+    "discovered": 1,
+    "capped": false,
+    "pageCap": 1
+  },
+  "lastRun": {
+    "at": "2026-12-17T22:55:03.353Z",
+    "pages": {
+      "total": 1,
+      "verified": 1,
+      "deployed": 0,
+      "pending": 0,
+      "contentPending": 0,
+      "stale": 0,
+      "failed": 0
+    },
+    "blocks": {
+      "total": 0,
+      "converted": 0,
+      "pending": 0
+    },
+    "verifyFailures": 0
+  }
+}

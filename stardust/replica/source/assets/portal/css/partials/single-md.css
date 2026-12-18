@@ -1,0 +1,18 @@
+.content-header {
+	background-position: top center;
+	min-height: 50px;
+    max-height: 120px;
+}
+
+.content-body .title {
+    max-height: 280px;
+    min-height: 60px;
+}
+.content-body .title .float h2,
+.content-body .title .float h1 {
+	font-size: 5em
+}
+
+.content-body .title .float h3 {
+    font-size: 1.163em;
+} 

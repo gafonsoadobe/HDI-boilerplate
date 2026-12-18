@@ -1,0 +1,155 @@
+/* product slider — source home.css .slider */
+/* stylelint-disable no-descending-specificity -- rule order mirrors the source stylesheets */
+.products {
+  position: relative;
+  padding-top: 80px;
+}
+
+.products .products-viewport {
+  overflow: hidden;
+}
+
+.products .products-track {
+  display: flex;
+  transition: transform 500ms ease;
+}
+
+.products .product {
+  position: relative;
+  flex: 0 0 100%;
+  padding: 0 50px;
+  outline: 0;
+  text-align: center;
+}
+
+.products .product::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  right: 0;
+  width: 2px;
+  height: 120px;
+  background: var(--hdi-rule);
+  transform: translateY(-50%);
+}
+
+.products .product-icon {
+  display: inline-block;
+  width: 6.875em;
+  height: 6.875em;
+  margin-bottom: 1.25em;
+}
+
+.products .product-icon picture {
+  display: contents;
+}
+
+.products .product-icon img {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.products .product h4 {
+  margin-bottom: 0;
+  color: var(--hdi-text);
+  font-family: var(--font-cond-bold);
+  font-size: 1.875em;
+}
+
+.products .product h4 a {
+  color: var(--hdi-text);
+}
+
+.products .product h4 a:hover,
+.products .product p a:hover {
+  text-decoration: none;
+}
+
+.products .product p {
+  margin: 0 0 23px;
+  color: var(--hdi-muted);
+}
+
+.products .product p a {
+  color: var(--hdi-muted);
+}
+
+.products .product .product-link p {
+  margin: 0;
+}
+
+.products .product .product-link a {
+  position: relative;
+  color: var(--hdi-green);
+}
+
+.products .product .product-link a::before {
+  content: '';
+  position: absolute;
+  top: 7px;
+  left: -13px;
+  display: block;
+  width: 4px;
+  height: 6px;
+  background: url('/img/hdi/bullets/pixelr.gif') center no-repeat;
+}
+
+.products .products-arrow {
+  position: absolute;
+  z-index: 10;
+  top: calc(50% + 40px);
+  display: block;
+  width: 36px;
+  height: 76px;
+  padding: 0;
+  border: 0;
+  background: #afafaf;
+  opacity: 0.4;
+  color: transparent;
+  font-family: sans-serif;
+  font-size: 0;
+  line-height: 0;
+  transform: translateY(-50%);
+  cursor: pointer;
+  transition: all 200ms ease;
+}
+
+.products .products-arrow:hover {
+  opacity: 1;
+}
+
+.products .products-arrow-prev {
+  left: 0;
+}
+
+.products .products-arrow-next {
+  right: 0;
+}
+
+.products .products-arrow::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 14px;
+  height: 34px;
+  background: url('/img/hdi/icons/structure/ico-seta.svg') center no-repeat;
+  transform: translate(-50%, -50%);
+}
+
+.products .products-arrow-prev::before {
+  transform: translate(-50%, -50%) rotate(180deg);
+}
+
+@media (width >= 768px) {
+  .products .product {
+    flex-basis: 33.3333%;
+  }
+}
+
+@media (width >= 992px) {
+  .products .product {
+    flex-basis: 25%;
+  }
+}

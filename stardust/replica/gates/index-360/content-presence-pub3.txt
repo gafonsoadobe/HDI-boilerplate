@@ -1,0 +1,21 @@
+[live-session] waiting to pace live navigations to main--e2ce2855--aemcoder.aem.page (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 100 ms
+content-presence @ 360px (chrome) — origin https://www.hdiseguros.com.br/ (docH 4268, 86 items, HTTP 200) vs served https://main--e2ce2855--aemcoder.aem.page/ (docH 4269, 90 items, HTTP 200)
+origin side: the live snapshot stardust/replica/gates/index-360/live-snapshot.json (frozen 2026-12-17T22:30:10.411Z) — no live navigation
+scope: whole page (one side has no <main> / --main root) (header/footer left to the chrome crop gate; --chrome to include)
+| band | heading | links O/E (+hidden) | buttons O/E (+hidden) | text O/E | images O/E | findings |
+|---|---|---|---|---|---|---|
+| 0 | (top) | 1/1 | 10/8 | 0/0 | 1/1 | MISSING BUTTON |
+| 1 | hdi seguros | 0/0 | 0/0 | 0/0 | 0/0 | - |
+| 2 | direto ao ponto | 13/13 | 2/4 | 2/2 | 11/11 | EXTRA LINK |
+| 3 | prazer, eu sou a sofia! :) | 13/13 | 0/0 | 3/3 | 4/4 | - |
+| 4 | veja também: | 4/4 | 0/0 | 2/2 | 2/2 | - |
+  🟠 MISSING BUTTON: "recursos assistivos" in band "(top)" (origin y 200) not on the served page
+  🟠 MISSING BUTTON: "acessível em libras" in band "(top)" (origin y 244) not on the served page
+  🟡 EXTRA LINK: "abrir assistência 24h" served in band "direto ao ponto", no origin link or button
+  🟡 EXTRA LINK: ×2 "whatsapp" served in band "direto ao ponto", no origin link or button
+  🟡 EXTRA LINK: "google play" served in band "direto ao ponto", no origin link or button
+  🟡 EXTRA LINK: "app store" served in band "direto ao ponto", no origin link or button
+Content: MISSING 0 (headings 0, links 0) / HIDDEN 0 (headings 0, links 0) / control-state 0 / buttons missing 2 hidden 0 / moved 0 extra 5 / count deltas 0
+Findings: 6 (0 structural 🔴)
+Clipped (served side): 0 — origin side 0
+json → stardust/replica/gates/index-360/content-presence-pub3.json

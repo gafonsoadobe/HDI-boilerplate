@@ -1,0 +1,10 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "toolbox",
+  "title": "Toolbox band (source home.css #toolbox): one row, three cells —",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ]
+}

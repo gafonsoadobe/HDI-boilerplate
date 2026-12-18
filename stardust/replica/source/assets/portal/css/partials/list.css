@@ -1,0 +1,345 @@
+.content-body article ul.list-items {
+    margin: 40px -20px;
+    padding: 0;
+    list-style: none;
+}
+
+.content-body article ul.list-items li {
+    margin: 0;
+    list-style: none;
+    display: block;
+    width: 100%;
+    border-bottom: 2px solid #e4e4e3;
+    padding: 25px 60px 25px 8em;
+    position: relative;
+}
+
+.content-body article ul.list-items li:first-child {
+    border-top: 2px solid #e4e4e3;
+}
+
+/*.content-body article ul.list-items li::after {*/
+/*content: '';*/
+/*display: block;*/
+/*position: absolute;*/
+/*right: 10px;*/
+/*top: 50%;*/
+/*width: 14px;*/
+/*height: 34px;*/
+/*background: url(/assets/portal/img/icons/structure/ico-seta.svg) center no-repeat;*/
+/*-moz-transform: translateY(-50%);*/
+/*-webkit-transform: translateY(-50%);*/
+/*-o-transform: translateY(-50%);*/
+/*-ms-transform: translateY(-50%);*/
+/*transform: translateY(-50%);*/
+/*-webkit-transition: all 300ms ease;*/
+/*-moz-transition: all 300ms ease;*/
+/*-ms-transition: all 300ms ease;*/
+/*-o-transition: all 300ms ease;*/
+/*transition: all 300ms ease;*/
+/*}*/
+
+.content-body article ul.list-items li .icon-arrow {
+    content: "";
+    display: block;
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    width: 14px;
+    height: 34px;
+    background: url(/assets/portal/img/icons/structure/ico-seta.svg) center
+        no-repeat;
+    -moz-transform: translateY(-50%);
+    -webkit-transform: translateY(-50%);
+    -o-transform: translateY(-50%);
+    -ms-transform: translateY(-50%);
+    transform: translateY(-50%);
+    -webkit-transition: all 300ms ease;
+    -moz-transition: all 300ms ease;
+    -ms-transition: all 300ms ease;
+    -o-transition: all 300ms ease;
+    transition: all 300ms ease;
+}
+
+.content-body article ul.list-items li:hover .icon-arrow {
+    right: 0;
+}
+
+.content-body article ul.list-items li:hover::after {
+    right: 0;
+}
+
+.content-body article ul.list-items .icon {
+    display: block;
+    width: 5em;
+    height: 4em;
+    position: absolute;
+    left: 1.5em;
+    top: 50%;
+    -moz-transform: translateY(-50%);
+    -webkit-transform: translateY(-50%);
+    -o-transform: translateY(-50%);
+    -ms-transform: translateY(-50%);
+    transform: translateY(-50%);
+}
+
+.content-body article ul.list-items h2 {
+    color: #4d4e4c;
+    font-family: "HDICond-Regular";
+    font-size: 1.875em;
+    line-height: 90%;
+}
+
+.content-body article ul.list-items h2 a {
+    color: #4d4e4c;
+}
+
+.content-body article ul.list-items h2 a:hover {
+    color: #4d4e4c;
+}
+
+.content-body article ul.list-items h2 .calculo-online {
+    color: #fff;
+    background: #dc241f;
+    display: inline-block;
+    padding: 5px 10px 3px 10px;
+    line-height: 100%;
+    margin-left: 10px;
+    font-size: 0.433em;
+    position: relative;
+    top: -5px;
+    font-family: "HDI-Regular";
+}
+
+.content-body article ul.list-items h2 .calculo-online:hover {
+    text-decoration: none;
+    color: #fff;
+}
+
+.content-body article ul.list-items h2 .calculo-online::after {
+    content: "";
+    display: block;
+    background: black;
+    width: 100%;
+    height: 0;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    -webkit-transition: height 200ms ease;
+    -moz-transition: height 200ms ease;
+    -ms-transition: height 200ms ease;
+    -o-transition: height 200ms ease;
+    transition: height 200ms ease;
+    opacity: 0.1;
+}
+
+.content-body article ul.list-items h2 .calculo-online:hover::after {
+    height: 100%;
+}
+
+.content-body article ul.list-items h6 {
+    color: #777776;
+    font-family: "HDICond-Regular";
+    font-size: 1em;
+    line-height: 90%;
+}
+
+.content-body article ul.list-items h3 {
+    margin-top: 10px;
+    font-size: 1em;
+    margin-bottom: 0;
+}
+
+.content-body article ul.list-items h3 a, .content-body article ul.list-items p a {
+    color: #009c49;
+    position: relative;
+    margin-left: 20px;
+}
+
+.content-body article ul.list-items h3 a::before, .content-body article ul.list-items p a::before {
+    display: block;
+    content: "";
+    position: absolute;
+    width: 4px;
+    height: 6px;
+    background: url(/assets/portal/img/bullets/pixelr.gif) center no-repeat;
+    top: 7px;
+    left: -10px;
+}
+
+.content-body article ul.list-items.showcase li {
+    padding-top: 4em;
+    padding-bottom: 4em;
+    padding-left: 10em;
+}
+
+.content-body article ul.list-items.showcase li::after {
+    display: none;
+}
+
+.content-body article ul.list-items.showcase img {
+    display: block;
+    width: 6em;
+    height: auto;
+    position: absolute;
+    left: 2em;
+    top: 50%;
+    -moz-transform: translateY(-50%);
+    -webkit-transform: translateY(-50%);
+    -o-transform: translateY(-50%);
+    -ms-transform: translateY(-50%);
+    transform: translateY(-50%);
+}
+
+.content-body article ul.list-items.showcase .button-app {
+    display: inline-block;
+    margin-right: 0.5em;
+    margin-top: 0.5em;
+    border: 1px solid #e4e4e3;
+    width: 140px;
+    height: 36px;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.content-body article ul.list-items.showcase .button-app:hover {
+    border-color: #009c49;
+}
+
+.content-body article ul.list-items.showcase .button-app.ios {
+    background-image: url(/assets/portal/img/logos/appstore.gif);
+}
+
+.content-body article ul.list-items.showcase .button-app.gplay {
+    background-image: url(/assets/portal/img/logos/gplay.gif);
+}
+
+.content-body article ul.list-items.showcase .button-app span {
+    display: none;
+}
+
+.content-body article ul.list-items.showcase.min li {
+    padding-top: 0;
+    padding-bottom: 0;
+    margin: 0;
+    margin-bottom: 3em;
+    border: 0;
+    min-height: 100px;
+}
+
+.content-body article ul.list-items.showcase.min img {
+    max-width: 80px;
+    top: 0;
+    -moz-transform: translateY(0);
+    -webkit-transform: translateY(0);
+    -o-transform: translateY(0);
+    -ms-transform: translateY(0);
+    transform: translateY(0);
+}
+
+.content-body article ul.list-items.showcase.min h2, .content-body article ul.list-items.showcase.min h5 {
+    color: #009c49;
+    font-size: 1.25em;
+}
+
+.content-body article ul.list-items.files,
+.content-body article ul.list-items.phones {
+    margin-left: 0;
+    margin-right: 0;
+}
+
+.content-body article ul.list-items.showcase.min.files img,
+.content-body article ul.list-items.showcase.min.phones img {
+    width: 2.5em;
+    left: 0;
+    -moz-transform: translateY(0);
+    -webkit-transform: translateY(0);
+    -o-transform: translateY(0);
+    -ms-transform: translateY(0);
+    transform: translateY(0);
+}
+
+.content-body article ul.list-items.showcase.min.phones img {
+    width: 1.5em;
+}
+
+.content-body article ul.list-items.showcase.files li {
+    padding-left: 3.5em;
+    margin-bottom: 1.5em;
+}
+
+.content-body article ul.list-items.showcase.phones li {
+    padding-left: 2.5em;
+    margin-bottom: 1.5em;
+}
+
+.content-body article ul.list-items.showcase.files a,
+.content-body article ul.list-items.showcase.phones a {
+    text-decoration: none;
+}
+
+.content-body article ul.list-items.showcase.files a:hover h2,
+.content-body article ul.list-items.showcase.phones a:hover h2 {
+    text-decoration: underline;
+}
+
+.content-body article ul.list-items.showcase.phones h2 {
+    position: relative;
+    top: 7px;
+    color: #646464;
+}
+
+.content-body article ul.numbered {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.content-body article ul.numbered li {
+    padding-left: 42px;
+    position: relative;
+}
+
+.content-body article ul.numbered span {
+    display: block;
+    position: absolute;
+    top: 0;
+    left: 0;
+    line-height: 26px;
+    width: 26px;
+    color: #fff;
+    background: #009c49;
+    text-align: center;
+}
+
+.content-body article ul.numbered .button {
+    margin-top: 10px;
+}
+
+.content-body article hr {
+    margin: 2em 0;
+    background-color: #c0c6c2;
+    border: 0;
+}
+
+.content-body article ul.list-items.showcase.links li {
+    padding-left: 1.3em;
+    margin-bottom: 1.5em;
+    line-height: 180%;
+}
+
+.content-body article ul.list-items.showcase.links li h2 {
+    color: #646464;
+    font-family: "HDICond-Bold";
+    margin-bottom: 0;
+}
+
+.content-body article ul.list-items.showcase.links li a {
+    color: #009c49;
+    font-family: "HDICond-Regular";
+}
+
+.content-body article ul.list-items.showcase.links li .phone {
+    display: block;
+    font-family: "HDICond-Regular";
+}

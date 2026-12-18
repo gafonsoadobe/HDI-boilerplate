@@ -1,0 +1,118 @@
+/* "Veja também" — source home.css #highlights .see-too / .item */
+.see-too .see-too-list {
+  display: flex;
+  flex-wrap: wrap;
+  row-gap: 40px;
+  margin: 0 -15px;
+}
+
+.see-too .see-too-list > li {
+  width: 100%;
+  padding: 0 15px;
+}
+
+.see-too .item {
+  position: relative;
+  margin: 0 20px 0 0;
+  padding-bottom: 100%;
+}
+
+.see-too .item .thumb {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding-bottom: 100%;
+  overflow: hidden;
+}
+
+.see-too .item .thumb img {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 110%;
+  max-width: none;
+  transform: translate(-50%, -50%);
+}
+
+.see-too .item .box {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 80%;
+  padding: 15px 15px 0 0;
+  background: #fff;
+}
+
+.see-too .item .box h5 {
+  margin-bottom: 5px;
+  color: var(--hdi-green);
+  font-size: 1.125em;
+  line-height: 1em;
+}
+
+.see-too .item .box p {
+  margin: 0;
+  font-family: var(--font-cond);
+}
+
+.see-too .item .mais {
+  position: absolute;
+  right: -20px;
+  bottom: 0;
+  width: 40px;
+  height: 40px;
+}
+
+.see-too .item .mais p {
+  margin: 0;
+}
+
+.see-too .item .mais a {
+  position: absolute;
+  inset: 0;
+  display: block;
+  background: var(--hdi-red-more);
+  text-indent: -100000px;
+}
+
+.see-too .item .mais a::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  display: block;
+  width: 100%;
+  height: 0;
+  background: #000;
+  opacity: 0.1;
+  transition: height 200ms ease;
+}
+
+.see-too .item .mais a:hover::after {
+  height: 100%;
+}
+
+.see-too .item .mais a::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  display: block;
+  width: 1em;
+  height: 1em;
+  background: url('/img/hdi/icons/structure/ico-more.svg') center no-repeat;
+  transform: translate(-50%, -50%);
+}
+
+@media (width >= 768px) {
+  .see-too .see-too-list > li {
+    width: 50%;
+  }
+}
+
+@media (width >= 992px) {
+  .see-too .see-too-list > li {
+    width: 33.3333%;
+  }
+}

@@ -1,0 +1,322 @@
+.quickAccess {
+    display: none;
+}
+
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+    z-index: 99999;
+}
+
+.modal {
+    max-width: 1000px;
+    width: 80%;
+    height: auto;
+    max-height: 80vh;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: #f4f5f5;
+    padding: 40px;
+    z-index: 999991;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    overflow-y: auto;
+}
+
+.modal-close {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    cursor: pointer;
+}
+
+.modal-header-title {
+    font-size: 28px;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.modal-columns {
+    display: flex;
+    justify-content: space-between;
+    gap: 14px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+
+.modal-column {
+    text-align: left;
+    /* Base de 260px: com 3 colunas, telas estreitas (tablet) quebram a última
+       para a linha de baixo em vez de comprimir todas. O .modal-columns já é
+       flex-wrap: wrap. */
+    flex: 1 1 260px;
+    background-color: #ffffff;
+    padding: 24px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
+
+.modal-icon {
+    width: 60px;
+    height: 60px;
+    margin-bottom: 25px;
+    display: block;
+}
+
+.column-title {
+    font-size: 20px;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.column-description {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.column-button {
+    /* Protótipo STRY0154028: botão claro, fundo branco com borda cinza. */
+    background-color: #ffffff;
+    color: #333333;
+    border: 1px solid #e6e6e6;
+    padding: 12px 25px;
+    text-decoration: none;
+    font-size: 12px;
+    display: block;
+    text-align: center;
+    margin-top: 20px;
+    width: 100%;
+    box-sizing: border-box;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.column-button:hover {
+    background-color: #009c49;
+    border-color: #009c49;
+    color: white;
+    text-decoration: none;
+    transition: background-color 0.2s ease;
+}
+
+/* Com o botão claro, manter o texto escuro: branco sobre branco desapareceria. */
+.column-button:focus,
+.column-button:active {
+    color: #333333;
+}
+
+/* As colunas têm a mesma altura, mas descrições de tamanhos diferentes — e a
+   de Vidros não tem o botão de WhatsApp. Empurrar o primeiro botão para baixo
+   alinha os botões de todas as colunas pela base. Só no desktop: empilhado no
+   mobile não há sobra de altura para distribuir, e o afastamento do texto
+   ficaria menor que os 20px do padrão. */
+@media (min-width: 769px) {
+    .modal-column .column-button:not(.whatsapp-button) {
+        margin-top: auto;
+    }
+}
+
+.whatsapp-button {
+    /* Verde da marca HDI, conforme protótipo (antes: #009144). A borda
+       acompanha o fundo para não herdar a borda cinza do .column-button. */
+    background-color: #009c49;
+    border-color: #009c49;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 12px;
+    font-size: 12px;
+    text-decoration: none;
+    color: white;
+    margin-top: 10px;
+    width: 100%;
+    box-sizing: border-box;
+    margin-left: auto;
+    margin-right: auto;
+    gap: 8px;
+}
+
+.whatsapp-button:hover {
+    background-color: #25d366;
+    transition: background-color 0.2s ease;
+}
+
+.whatsapp-button:focus,
+.whatsapp-button:active {
+    color: white;
+}
+
+.whatsapp-icon {
+    width: 20px;
+    height: 20px;
+}
+
+.sinistro {
+    margin-top: 45px;
+}
+
+.instabilidade-overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+    z-index: 99999;
+    align-items: center;
+    justify-content: center;
+}
+
+.instabilidade-overlay.is-visible {
+    display: flex;
+}
+
+.instabilidade-box {
+    position: relative;
+    width: 90%;
+    max-width: 590px;
+    max-height: 85vh;
+    background-color: #fff;
+    border-radius: 0px;
+    padding: 40px 35px;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+}
+
+.instabilidade-fechar {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background: none;
+    border: none;
+    padding: 6px;
+    line-height: 0;
+    cursor: pointer;
+}
+
+.instabilidade-fechar img {
+    width: 16px;
+    height: 16px;
+    display: block;
+}
+
+.instabilidade-icone {
+    width: 50px;
+    height: 50px;
+    margin: 0 auto 15px;
+}
+
+.instabilidade-titulo {
+    font-size: 22px;
+    font-weight: bold;
+    color: #009c4b;
+    margin-bottom: 15px;
+}
+
+.instabilidade-texto {
+    overflow-y: auto;
+    min-height: 0;
+}
+
+.instabilidade-texto p {
+    font-size: 17px;
+    line-height: 1.5;
+    color: #414042;
+    text-align: left;
+    margin-bottom: 14px;
+}
+
+.instabilidade-texto p:last-child {
+    margin-bottom: 0;
+}
+
+.instabilidade-destaque {
+    font-size: 18px !important;
+}
+
+.instabilidade-texto a {
+    color: #009c4b;
+    word-break: break-word;
+}
+
+.instabilidade-telefone {
+    color: #009c4b;
+}
+
+@media (max-width: 600px) {
+    .instabilidade-box {
+        padding: 25px 20px;
+    }
+
+    .instabilidade-titulo {
+        font-size: 20px;
+    }
+
+    .instabilidade-texto p {
+        font-size: 14px;
+    }
+
+    .instabilidade-destaque {
+        font-size: 19px;
+    }
+}
+
+@media (max-width: 768px) {
+    .modal {
+        width: 90%;
+        padding: 20px;
+    }
+
+    .modal-header-title {
+        font-size: 24px;
+        margin-bottom: 20px;
+    }
+
+    .modal-columns {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .modal-column {
+        flex: none;
+        width: 100%;
+        padding: 15px;
+    }
+
+    .modal-icon {
+        width: 50px;
+        height: 50px;
+        margin-bottom: 20px;
+    }
+
+    .column-title {
+        font-size: 18px;
+    }
+
+    .column-button {
+        padding: 10px 20px;
+        font-size: 14px;
+        width: 100%;
+    }
+
+    .sinistro {
+        margin-top: 0px;
+    }
+}

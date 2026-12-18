@@ -1,0 +1,222 @@
+{
+  "live": "stardust/replica/motion/index.json",
+  "build": "stardust/replica/motion/index-build.json",
+  "toleranceMs": 150,
+  "tolerancePx": 8,
+  "advisory": true,
+  "findings": 0,
+  "counts": {
+    "behaviors": 29,
+    "parity": 13,
+    "missing": 0,
+    "extra": 0,
+    "tolerance": 0,
+    "dead": 13,
+    "advisory": 3
+  },
+  "verdicts": [
+    {
+      "cls": "header",
+      "name": "scroll-morph",
+      "state": "parity",
+      "note": "Δheight 47px, restore at y≤200, 200ms",
+      "line": "motion header scroll-morph: parity (Δheight 47px, restore at y≤200, 200ms)"
+    },
+    {
+      "cls": "widget",
+      "name": ".carousel__dots li:nth-child(2) button → .hero__dots li:nth-child(2) button",
+      "state": "dead",
+      "note": "no sampled change across the frames (track/scroll/box/indicator)",
+      "line": "motion widget .carousel__dots li:nth-child(2) button → .hero__dots li:nth-child(2) button: dead on live — not required (no sampled change across the frames (track/scroll/box/indicator))"
+    },
+    {
+      "cls": "widget",
+      "name": "#slider-products .slick-next → .products__arrow--next",
+      "state": "dead",
+      "note": "no sampled change across the frames (track/scroll/box/indicator)",
+      "line": "motion widget #slider-products .slick-next → .products__arrow--next: dead on live — not required (no sampled change across the frames (track/scroll/box/indicator))"
+    },
+    {
+      "cls": "widget",
+      "name": "#qrcode-float",
+      "state": "dead",
+      "note": "no sampled change across the frames (track/scroll/box/indicator)",
+      "line": "motion widget #qrcode-float: dead on live — not required (no sampled change across the frames (track/scroll/box/indicator))"
+    },
+    {
+      "cls": "widget",
+      "name": "#quickAccessModal",
+      "state": "dead",
+      "note": "no sampled change across the frames (track/scroll/box/indicator)",
+      "line": "motion widget #quickAccessModal: dead on live — not required (no sampled change across the frames (track/scroll/box/indicator))"
+    },
+    {
+      "cls": "widget",
+      "name": "header .menu → .site-header__menu",
+      "state": "dead",
+      "note": "no sampled change across the frames (track/scroll/box/indicator)",
+      "line": "motion widget header .menu → .site-header__menu: dead on live — not required (no sampled change across the frames (track/scroll/box/indicator))"
+    },
+    {
+      "cls": "hover",
+      "name": ".home-quick-access-items > a",
+      "state": "dead",
+      "note": "no measured hover diff",
+      "line": "motion hover .home-quick-access-items > a: dead on live — not required (no measured hover diff)"
+    },
+    {
+      "cls": "hover",
+      "name": ".home-highlight-service",
+      "state": "dead",
+      "note": "no measured hover diff",
+      "line": "motion hover .home-highlight-service: dead on live — not required (no measured hover diff)"
+    },
+    {
+      "cls": "hover",
+      "name": "#highlights .item .mais → .highlights .item .mais",
+      "state": "dead",
+      "note": "no measured hover diff",
+      "line": "motion hover #highlights .item .mais → .highlights .item .mais: dead on live — not required (no measured hover diff)"
+    },
+    {
+      "cls": "hover",
+      "name": "#toolbox .button → .toolbox .button",
+      "state": "dead",
+      "note": "no measured hover diff",
+      "line": "motion hover #toolbox .button → .toolbox .button: dead on live — not required (no measured hover diff)"
+    },
+    {
+      "cls": "hover",
+      "name": "#slider-products .slick-next → .products__arrow--next",
+      "state": "dead",
+      "note": "no measured hover diff",
+      "line": "motion hover #slider-products .slick-next → .products__arrow--next: dead on live — not required (no measured hover diff)"
+    },
+    {
+      "cls": "hover",
+      "name": "header .menu → .site-header__menu",
+      "state": "dead",
+      "note": "no measured hover diff",
+      "line": "motion hover header .menu → .site-header__menu: dead on live — not required (no measured hover diff)"
+    },
+    {
+      "cls": "hover",
+      "name": "footer a → .site-footer a",
+      "state": "dead",
+      "note": "no measured hover diff",
+      "line": "motion hover footer a → .site-footer a: dead on live — not required (no measured hover diff)"
+    },
+    {
+      "cls": "hover",
+      "name": ".slider .item.product h4 a → .product h4 a",
+      "state": "dead",
+      "note": "no measured hover diff",
+      "line": "motion hover .slider .item.product h4 a → .product h4 a: dead on live — not required (no measured hover diff)"
+    },
+    {
+      "cls": "transition",
+      "name": "background-color",
+      "state": "parity",
+      "note": "2 event(s) on live, 2 on build, 200ms",
+      "line": "motion transition background-color: parity (2 event(s) on live, 2 on build, 200ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "bottom",
+      "state": "parity",
+      "note": "5 event(s) on live, 6 on build, 200ms",
+      "line": "motion transition bottom: parity (5 event(s) on live, 6 on build, 200ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "height",
+      "state": "parity",
+      "note": "5 event(s) on live, 5 on build, 200ms",
+      "line": "motion transition height: parity (5 event(s) on live, 5 on build, 200ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "opacity",
+      "state": "parity",
+      "note": "4 event(s) on live, 4 on build, 500ms",
+      "line": "motion transition opacity: parity (4 event(s) on live, 4 on build, 500ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "top",
+      "state": "parity",
+      "note": "10 event(s) on live, 11 on build, 200ms",
+      "line": "motion transition top: parity (10 event(s) on live, 11 on build, 200ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "transform",
+      "state": "parity",
+      "note": "3 event(s) on live, 3 on build, 500ms",
+      "line": "motion transition transform: parity (3 event(s) on live, 3 on build, 500ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "width",
+      "state": "parity",
+      "note": "10 event(s) on live, 10 on build, 200ms",
+      "line": "motion transition width: parity (10 event(s) on live, 10 on build, 200ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "min-width",
+      "state": "advisory",
+      "note": "5 event(s) on build, none on live — a build-only transitioned property; incidental unless a live line names the motion",
+      "line": "motion transition min-width: extra on build — advisory (5 event(s) on build, none on live — a build-only transitioned property; incidental unless a live line names the motion)"
+    },
+    {
+      "cls": "transition",
+      "name": "visibility",
+      "state": "advisory",
+      "note": "1 event(s) on build, none on live — a build-only transitioned property; incidental unless a live line names the motion",
+      "line": "motion transition visibility: extra on build — advisory (1 event(s) on build, none on live — a build-only transitioned property; incidental unless a live line names the motion)"
+    },
+    {
+      "cls": "class",
+      "name": "close",
+      "state": "parity",
+      "note": "added 2× on live, 2× on build",
+      "line": "motion class close: parity (added 2× on live, 2× on build)"
+    },
+    {
+      "cls": "class",
+      "name": "lock",
+      "state": "parity",
+      "note": "added 1× on live, 1× on build",
+      "line": "motion class lock: parity (added 1× on live, 1× on build)"
+    },
+    {
+      "cls": "class",
+      "name": "min",
+      "state": "parity",
+      "note": "added 3× on live, 3× on build",
+      "line": "motion class min: parity (added 3× on live, 3× on build)"
+    },
+    {
+      "cls": "class",
+      "name": "slick-active",
+      "state": "parity",
+      "note": "added 8× on live, 4× on build",
+      "line": "motion class slick-active: parity (added 8× on live, 4× on build)"
+    },
+    {
+      "cls": "class",
+      "name": "slick-current",
+      "state": "parity",
+      "note": "added 3× on live, 2× on build",
+      "line": "motion class slick-current: parity (added 3× on live, 2× on build)"
+    },
+    {
+      "cls": "class",
+      "name": "is-open",
+      "state": "advisory",
+      "note": "added 1× on build, never on live — check it drives no invented behavior",
+      "line": "motion class is-open: extra on build — advisory (added 1× on build, never on live — check it drives no invented behavior)"
+    }
+  ]
+}

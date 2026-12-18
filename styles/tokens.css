@@ -1,0 +1,46 @@
+/* Generated from design/tokens by design-tokens.mjs — edit design/tokens/tokens.json, never this file. */
+
+:root {
+  --hdi-green: #009c49;
+  --hdi-green-dark: #009144;
+  --hdi-green-active: #017a3a;
+  --hdi-red: #e60115;
+  --hdi-red-more: #d2232a;
+  --hdi-text: #4d4e4c;
+  --hdi-muted: #777777;
+  --hdi-grey-bar: #515151;
+  --hdi-footer-link: #999999;
+  --hdi-rule: #e4e4e3;
+  --font-sans: HDI-Regular, Arial, sans-serif;
+  --font-sans-bold: HDI-Bold, Arial, sans-serif;
+  --font-cond: HDICond-Regular, Arial, sans-serif;
+  --font-cond-bold: HDICond-Bold, Arial, sans-serif;
+  --font-alert: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --container: 1170px;
+  --color-text: var(--hdi-text);
+  --color-background: #ffffff;
+  --color-primary: var(--hdi-green);
+  --color-on-primary: var(--color-background);
+  --color-link: var(--hdi-green);
+  --font-size-label: 1em;
+  --radius-s: 2px;
+  --radius-m: 4px;
+  --radius-l: 8px;
+  --radius-xl: 24px;
+  --radius-full: 50%;
+  --radius-primary: var(--radius-m);
+  --spacing-2xs: 5px;
+  --spacing-xs: 8px;
+  --spacing-s: 10px;
+  --spacing-m: 12px;
+  --spacing-l: 15px;
+  --spacing-xl: 20px;
+  --spacing-2xl: 30px;
+  --spacing-3xl: 40px;
+  --shadow-s: 0px 2px 5px rgb(0 0 0 / 0.1);
+  --shadow-m: 0px 4px 6px rgb(0 0 0 / 0.1);
+  --shadow-l: 0px 2px 8px rgb(0 0 0 / 0.15);
+  --components-button-primary-backgroundColor: var(--color-primary);
+  --components-button-primary-textColor: var(--color-on-primary);
+  --components-button-primary-padding: 8px 30px 5px;
+}

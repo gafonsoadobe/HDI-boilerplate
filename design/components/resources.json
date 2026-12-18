@@ -1,0 +1,10 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "resources",
+  "title": "WhatsApp / app banners (source home.css #resources): one row per banner —",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ]
+}

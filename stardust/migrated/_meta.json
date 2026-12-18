@@ -1,0 +1,571 @@
+{
+  "slug": "index",
+  "type": "landing",
+  "renderBranch": "A",
+  "template": null,
+  "modules": [
+    "hero",
+    "quick-access",
+    "alerta-fraudes",
+    "products",
+    "resources",
+    "toolbox",
+    "highlights"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "home-container",
+    "alerta-fraudes",
+    "products",
+    "resources",
+    "toolbox",
+    "highlights"
+  ],
+  "canonShas": {
+    "header": "f03d4bc14a55",
+    "footer": "f32a7e56a517",
+    "css": "c4bacfa80c02"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "HDI SEGUROS",
+    "description": "A HDI oferece seguros de carro, moto, residencial, empresarial, vida e diversos outros para garantir a sua tranquilidade e da sua empresa.",
+    "canonical": null,
+    "lang": "pt-BR"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "HDI SEGUROS",
+    "description": "A HDI oferece seguros de carro, moto, residencial, empresarial, vida e diversos outros para garantir a sua tranquilidade e da sua empresa.",
+    "url": "https://www.hdiseguros.com.br/"
+  },
+  "migratedAt": "2026-12-17T22:10:05Z",
+  "designSha": "258a8fb4e5f9",
+  "migrationJsonSha": null,
+  "directionJsonSha": null,
+  "sourceCurrentSha": "96f78e46be38",
+  "sourceProposedSha": "0a8798254c2e",
+  "fidelityTier": "archetype",
+  "archetypeSource": null,
+  "archetypeSha": null,
+  "variants": [],
+  "gatesPassed": [
+    "content-fidelity",
+    "content-count",
+    "pixel-gate-1440",
+    "pixel-gate-360",
+    "delivery-lint",
+    "media-reconcile"
+  ],
+  "gateEvidence": {
+    "content-fidelity": "prototype gate content-diff 0🔴/0🟡 at 1440+360 (stardust/replica/gates/index-*/iter4)",
+    "content-count": "content-diff: 485 (0 structural 🔴) (index-content-count.log)",
+    "pixel-gate-1440": "1.30%, height delta 0px, clipped 0, content MISSING 0 / HIDDEN 0 (stardust/replica/gates/all-1440/summary.md) [published regime]",
+    "pixel-gate-360": "4.80%, height delta -1px, clipped 0, content MISSING 0 / HIDDEN 0 (stardust/replica/gates/all-360/summary.md) [published regime]",
+    "delivery-lint": "0 P0 · 0 P1 · 1 P2 (delivery-lint --path /)",
+    "media-reconcile": "49 hosted (index-media-reconcile.log)"
+  },
+  "contentDeviations": [],
+  "assetsBundled": 71,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "https://www.hdiseguros.com.br/produtos",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/produtos/automovel",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/produtos/residencia",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/produtos/vida",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/produtos/moto",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/produtos/marine",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/produtos/empresarial",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/produtos/imobiliario-empresarial",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/produtos/imobiliario-residencial",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/produtos/frota",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/produtos/condominio",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/produtos/rural",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/produtos/rd-equipamentos",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/produtos/canal-afinidades",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/produtos/habitacional",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/servicos",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/servicos/canais-digitais",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/servicos/aproveite",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/servicos/assistencia-24h",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/servicos/oficinas-referenciadas",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/servicos/rastreadores",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/servicos/aviso-de-sinistro",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/servicos/corretores",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/servicos/filiais",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/servicos/portal-do-terceiro",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/grupo-hdi",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/grupo-hdi/nossa-historia",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/grupo-hdi/governanca",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/grupo-hdi/hdi-social",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/grupo-hdi/patrocinios",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/grupo-hdi/codigo-de-etica",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/grupo-hdi/redes-sociais",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/grupo-hdi/sustentabilidade",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/grupo-hdi/politica-de-pld",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/grupo-hdi/fraudes",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/acessos",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/contato",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/contato/telefones-uteis",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/contato/fale-conosco",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/contato/ouvidoria",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/contato/imprensa",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/contato/trabalhe-conosco",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/contato/open-insurance",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/contato/parceiro",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/contato/perguntas-frequentes",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/produtos/vida/hdi-vida-pme",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/produtos/moto/hdi-moto",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/produtos/automovel/hdi-auto-perfil",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/produtos/automovel/hdi-duo",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/produtos/rd-equipamentos",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/produtos/frota",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/grupo-hdi/fraudes",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/produtos/automovel",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/produtos/automovel",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/produtos/automovel",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/produtos/automovel",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/produtos/residencia",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/produtos/residencia",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/produtos/residencia",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/produtos/residencia",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/produtos/vida",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/produtos/vida",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/produtos/vida",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/produtos/vida",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/produtos/moto",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/produtos/moto",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/produtos/moto",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/produtos/moto",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/produtos/marine",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/produtos/marine",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/produtos/marine",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/produtos/marine",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/produtos/empresarial",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/produtos/empresarial",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/produtos/empresarial",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/produtos/empresarial",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/produtos/imobiliario-empresarial",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/produtos/imobiliario-empresarial",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/produtos/imobiliario-empresarial",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/produtos/imobiliario-empresarial",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/produtos/imobiliario-residencial",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/produtos/imobiliario-residencial",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/produtos/imobiliario-residencial",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/produtos/imobiliario-residencial",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/produtos/frota",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/produtos/frota",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/produtos/frota",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/produtos/frota",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/produtos/condominio",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/produtos/condominio",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/produtos/condominio",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/produtos/condominio",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/produtos/rural",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/produtos/rural",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/produtos/rural",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/produtos/rural",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/produtos/rd-equipamentos",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/produtos/rd-equipamentos",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/produtos/rd-equipamentos",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/produtos/rd-equipamentos",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/produtos/canal-afinidades",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/produtos/canal-afinidades",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/produtos/canal-afinidades",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/produtos/canal-afinidades",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/produtos/habitacional",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/produtos/habitacional",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/produtos/habitacional",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.hdiseguros.com.br/produtos/habitacional",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/servicos/portal-do-terceiro",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/servicos/assistencia-24h",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/servicos/oficinas-referenciadas",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/servicos/corretores",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/servicos/filiais",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/contato/telefones-uteis",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/contato/telefones-uteis",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/contato/telefones-uteis",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/grupo-hdi/nossa-historia",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/grupo-hdi/nossa-historia",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/grupo-hdi/nossa-historia",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/politica-de-privacidade",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/mapa-do-site",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/contato/trabalhe-conosco",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/politica-de-privacidade",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "index.html",
+  "outputPathDefault": null,
+  "sidecar": "_meta.json",
+  "driverVersion": "1"
+}

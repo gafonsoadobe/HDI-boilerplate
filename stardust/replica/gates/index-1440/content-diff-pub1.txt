@@ -1,0 +1,562 @@
+[live-session] waiting to pace live navigations to main--e2ce2855--aemcoder.aem.page (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 880 ms
+
+Content diff @ 1440px (profile "generic", roots: #main, main, header, footer)
+source side: the live snapshot stardust/replica/gates/index-1440/live-snapshot.json (frozen 2026-12-17T22:26:31.652Z) — no live navigation
+⚠ root "#main": source has it, build fell back to <main> — both sides measured at <body> (aligned; source has no <main>)
+root "#main" — source: "#main" absent, fell back to <body>
+  source: 260 text nodes — 11 headings, 2 eyebrows, 199 CTAs, 48 body; 68 img
+  build: 250 text nodes — 11 headings, 2 eyebrows, 198 CTAs, 39 body; 66 img
+  editable texts (outermost h*/p/ul/ol): source 123 / build 70
+  attributes (placeholder/aria-label/title): source 55 / build 136; icons: source 27 / build 24
+root "main" — source: absent ("main") — measured as empty
+  source: 0 text nodes — 0 headings, 0 eyebrows, 0 CTAs, 0 body; 0 img
+  build: 160 text nodes — 10 headings, 0 eyebrows, 128 CTAs, 22 body; 63 img
+  editable texts (outermost h*/p/ul/ol): source 0 / build 37
+  attributes (placeholder/aria-label/title): source 0 / build 111; icons: source 0 / build 10
+root "header"
+  source: 3 text nodes — 0 headings, 2 eyebrows, 1 CTAs, 0 body; 0 img
+  build: 74 text nodes — 0 headings, 2 eyebrows, 64 CTAs, 8 body; 0 img
+  editable texts (outermost h*/p/ul/ol): source 1 / build 22
+  attributes (placeholder/aria-label/title): source 2 / build 17; icons: source 0 / build 11
+root "footer"
+  source: 7 text nodes — 1 headings, 0 eyebrows, 4 CTAs, 2 body; 1 img
+  build: 16 text nodes — 1 headings, 0 eyebrows, 6 CTAs, 9 body; 3 img
+  editable texts (outermost h*/p/ul/ol): source 5 / build 11
+  attributes (placeholder/aria-label/title): source 0 / build 8; icons: source 1 / build 3
+
+Findings: 534 (14 structural 🔴)
+Tiers: looks-same 🔴 14 · nothing-lost 🟡 3 · accepted 🟢 0 (owner 0, auto 0) · advisory 517
+  🔴 ROLE SWAP [#main]: "Para clientes" is a cta in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [#main]: "Para corretores" is a cta in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [#main]: "Para terceiros" is a cta in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 MISSING CTA [#main]: source cta "Saiba mais" → /grupo-hdi/governanca has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 ICON DIFF [#main]: source image ico-assist-24h.svg (36×36) vs build image media_1275b8275974e6831a8f3c8891dbf8e22f0b54e12.svg (36×36) at "abrir assistência 24h". Same anchor, different icon — lift the source's glyph, file or svg (or register the change).
+  🔴 ICON DIFF [#main]: source image grupo-22161-07-11-2025-22-03.png (36×36) vs build image media_1a3bc77a5228b3e601b14ae453b6e7f7ccd12a757.png (36×36) at "avisar um sinistro". Same anchor, different icon — lift the source's glyph, file or svg (or register the change).
+  🔴 ICON DIFF [#main]: source image ico-segunda-via-29-07-2020-15-45.svg (36×36) vs build image media_16a3243d95bb0d0465bb36629034abc63dc12516c.svg (36×36) at "emitir 2ª via de boleto". Same anchor, different icon — lift the source's glyph, file or svg (or register the change).
+  🔴 ICON DIFF [#main]: source image ico-group-07-05-2025-22-30.svg (36×36) vs build image media_129872dc184e01e6ffad61fc418ad040955620f22.svg (36×36) at "portal do segurado". Same anchor, different icon — lift the source's glyph, file or svg (or register the change).
+  🔴 ICON DIFF [#main]: source image ico-hdi-digital-03-08-2020-15-57.svg (36×36) vs build image media_1a5b5e8cf5cd7e71e2353c972af580a003c849928.svg (36×36) at "portal do corretor". Same anchor, different icon — lift the source's glyph, file or svg (or register the change).
+  🔴 ICON DIFF [#main]: source image ico-terceiro-29-07-2020-15-24.svg (36×36) vs build image media_107584a6a373715f7bbbfcd4d5f70558fb9e6f8be.svg (36×36) at "portal do terceiro". Same anchor, different icon — lift the source's glyph, file or svg (or register the change).
+  🔴 ICON DIFF [#main]: source image wp-icon.svg (24×24) vs build image media_1ed4197305e3035d18f5438b69c08e03115671d04.svg (24×24) at "fale com a gente!". Same anchor, different icon — lift the source's glyph, file or svg (or register the change).
+  🔴 MISSING ICON [#main]: source inline svg 0 0 24 24 / 1 shape(s) (32×32) at "abrir recursos assistivos." has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 MISSING ICON [#main]: source inline svg 0 0 24 24 / 6 shape(s) (32×32) at "abrir tradutor de língua de sinais." has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 ICON DIFF [footer]: source image wp-icon.svg (24×24) vs build image media_1ed4197305e3035d18f5438b69c08e03115671d04.svg (24×24) at "fale com a gente!". Same anchor, different icon — lift the source's glyph, file or svg (or register the change).
+  🟠 EXTRA [#main]: build cta "WhatsApp" has no source source — Unexpected node with no source.
+  🟠 EXTRA [#main]: build cta "Google Play" has no source source — Unexpected node with no source.
+  🟠 EXTRA [#main]: build cta "App Store" has no source source — Unexpected node with no source.
+  🟠 FONT FORK [#main]: 2 matched line(s) render a DIFFERENT face: cta "FALE COM A GENTE!": source Segoe UI→sys vs build HDICond-Bold (-10%); cta "FALE COM A GENTE!": source HDICond-Bold vs build Segoe UI→sys (12%). A matched line renders a different typeface. A "→sys" on the source side means it named a font it never loaded; confirm the substitution is intended, else load the missing face.
+  🟠 EXTRA [main]: build heading "HDI Seguros" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build heading "Direto ao ponto" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Abrir Assistência 24h" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Avisar um Sinistro" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Emitir 2ª via de boleto" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Portal do Segurado" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Portal do Corretor" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Portal do Terceiro" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Saiba mais" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Rural" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Proteção agrícola." has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Saiba mais" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "RD Equipamentos" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Seguro ideal para os seus aparelhos." has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Saiba mais" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Canal Afinidades" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Proteção na medida certa para você e seu patrimô" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Saiba mais" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Habitacional" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Proteção para sua Vida e seu Imóvel." has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Saiba mais" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Automóvel" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Seguro ideal para seu carro." has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Saiba mais" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Residência" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Segurança para o seu lar!" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Saiba mais" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Vida" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Proteção para o seu time!" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Saiba mais" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Moto" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Proteção contra imprevistos." has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Saiba mais" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Marine" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Cargas e meio ambiente protegidos." has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Saiba mais" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Empresarial" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Soluções para o seu negócio." has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Saiba mais" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Imobiliário Empresarial" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "O seguro perfeito para proteger o imóvel" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Saiba mais" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Imobiliário Residencial" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "O seguro perfeito para proteger o imóvel" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Saiba mais" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Frota" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Ideal para veículos de empresa." has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Saiba mais" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Condomínio" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Seu patrimônio protegido." has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Saiba mais" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Rural" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Proteção agrícola." has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Saiba mais" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "RD Equipamentos" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Seguro ideal para os seus aparelhos." has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Saiba mais" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Canal Afinidades" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Proteção na medida certa para você e seu patrimô" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Saiba mais" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Habitacional" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Proteção para sua Vida e seu Imóvel." has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Saiba mais" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Automóvel" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Seguro ideal para seu carro." has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Saiba mais" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Residência" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Segurança para o seu lar!" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Saiba mais" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Vida" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Proteção para o seu time!" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Saiba mais" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Moto" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Proteção contra imprevistos." has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Saiba mais" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Marine" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Cargas e meio ambiente protegidos." has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Saiba mais" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Empresarial" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Soluções para o seu negócio." has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Saiba mais" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Imobiliário Empresarial" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "O seguro perfeito para proteger o imóvel" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Saiba mais" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Imobiliário Residencial" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "O seguro perfeito para proteger o imóvel" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Saiba mais" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Frota" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Ideal para veículos de empresa." has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Saiba mais" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Condomínio" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Seu patrimônio protegido." has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Saiba mais" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Rural" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Proteção agrícola." has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Saiba mais" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "RD Equipamentos" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Seguro ideal para os seus aparelhos." has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Saiba mais" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Canal Afinidades" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Proteção na medida certa para você e seu patrimô" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Saiba mais" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Habitacional" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Proteção para sua Vida e seu Imóvel." has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Saiba mais" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "WhatsApp" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Google Play" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "App Store" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build heading "Prazer, eu sou a" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Iniciar Chat" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build heading "Portal do Segurado" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Clique e acesse" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build heading "Acesso rápido" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Cadastro de corretores" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Sinistro - Segurado" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Sinistro - Terceiro" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Portal do Corretor" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Portal do Colaborador" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Portal de Serviços" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "CitNet" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Assistência 24h" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Oficinas" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Corretores" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Filiais" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build heading "Veja também:" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Telefones Úteis" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Saiba mais" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Conheça o Grupo HDI" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Saiba mais" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build heading "Como quer acionar o seu seguro?" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build heading "Assistência Auto" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Solicitar Assistência" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Solicitar Assistência via WhatsApp" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build heading "Assistência Vidros" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Solicitar Assistência" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build heading "Assistência Residência" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Solicitar Assistência" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Solicitar Assistência via WhatsApp" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Facebook" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Twitter" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Instagram" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "LinkedIn" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "YouTube" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Spotify" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Facebook" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Twitter" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Instagram" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "LinkedIn" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "YouTube" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Produtos" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Automóvel" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Residência" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Vida" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Moto" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Marine" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Empresarial" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Imobiliário Empresarial" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Imobiliário Residencial" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Frota" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Condomínio" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Rural" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "RD Equipamentos" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Canal Afinidades" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Habitacional" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Serviços" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Portal do Segurado" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Canais Digitais" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Aproveite+" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Assistência 24h" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Oficinas Referenciadas" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Rastreadores" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Aviso de Sinistro" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Corretores" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Filiais" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Cadastro de Corretores" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Portal do Terceiro" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Grupo HDI" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Nossa história" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Governança" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "HDI Social" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Patrocínios" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Código de Ética" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Redes Sociais" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Sustentabilidade" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Política de PLD" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Fraudes" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Acessos" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Portal do Corretor" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Portal do Colaborador" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Portal do Segurado" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Portal de Serviços" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Portal do Desenvolvedor" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "CitNet" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Contato" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Telefones úteis" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Fale Conosco" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Ouvidoria" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Imprensa" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Trabalhe Conosco" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Open Insurance" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Perguntas Frequentes" has no source source — Unexpected node with no source.
+  🟠 EXTRA [footer]: build cta "FALE COM A GENTE!" has no source source — Unexpected node with no source.
+  🟠 EXTRA [footer]: build cta "cookies e privacidade." has no source source — Unexpected node with no source.
+  🟡 MISSING BODY [#main]: source body "Alerta de fraude."… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [#main]: source body "A HDI Seguros comunica que não efetua cobranças "… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [#main]: source body "Existem diversas formas de fraudes, tenha cuidad"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [#main]: source body "(empréstimos, venda de veículos, criptomoedas, p"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [#main]: source body "Oferta de produtos ou serviços que não oferecemo"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [#main]: source body "Links/sites/domínios de e-mails falsos ou suspei"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [#main]: source body "Serviços Advocatícios;"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [#main]: source body "Leilões fraudulentos;"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [#main]: source body "(ao realizar o pagamento, atente-se ao nome do f"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [#main]: source body "Boletos fraudados"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [#main]: source body "Reforçamos também que a HDI não envia mensagens "… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [#main]: source body "Recursos Assistivos"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [#main]: source body "Acessível em Libras"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 EXTRA [#main]: build body "No backend connected." has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EDITABLE COUNT [#main]: build has 70 outermost editable element(s) vs 123 in the source — fewer outermost editable elements after decoration usually means authored elements were rebuilt/merged — see deploy SKILL.md § Experience Workspace editability contract (run ew-editability-probe.mjs on the build URL for the per-block verdict).
+  🟡 MISSING TITLE [#main]: source <a> title="Acionar Seguro" has no build <a> with that title (build <a> titles: "Facebook", "Twitter", "Instagram"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#main]: source <a> title="Telefones Úteis" has no build <a> with that title (build <a> titles: "Facebook", "Twitter", "Instagram"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#main]: source <a> title="Conheça o Grupo HDI" has no build <a> with that title (build <a> titles: "Facebook", "Twitter", "Instagram"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING ARIA-LABEL [#main]: source <button> aria-label="Abrir recursos assistivos." has no build <button> with that aria-label (build <button> aria-labels: "1 of 8", "2 of 8", "3 of 8"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING ARIA-LABEL [#main]: source <button> aria-label="Abrir tradutor de língua de sinais." has no build <button> with that aria-label (build <button> aria-labels: "1 of 8", "2 of 8", "3 of 8"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING ARIA-LABEL [#main]: source <iframe> aria-label="Advertisement" has no build <iframe> with that aria-label. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#main]: source <iframe> title="Advertisement" has no build <iframe> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#main]: source <iframe> title="_hjSafeContext" has no build <iframe> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 EXTRA TITLE [#main]: build <a> title="HDI Seguros - Voltar para a home" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [#main]: build <nav> aria-label="Menu" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [#main]: build <input> aria-label="Buscar" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main]: build <a> title="Saiba mais" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main]: build <a> title="Proteção agrícola." has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main]: build <a> title="Saiba mais" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main]: build <a> title="Seguro ideal para os seus aparelhos." has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main]: build <a> title="Saiba mais" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main]: build <a> title="Proteção na medida certa para você e seu patrimô" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main]: build <a> title="Saiba mais" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main]: build <a> title="Proteção para sua Vida e seu Imóvel." has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main]: build <a> title="Saiba mais" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main]: build <a> title="Seguro ideal para seu carro." has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main]: build <a> title="Saiba mais" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main]: build <a> title="Segurança para o seu lar!" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main]: build <a> title="Saiba mais" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main]: build <a> title="Proteção para o seu time!" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main]: build <a> title="Saiba mais" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main]: build <a> title="Proteção contra imprevistos." has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main]: build <a> title="Saiba mais" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main]: build <a> title="Cargas e meio ambiente protegidos." has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main]: build <a> title="Saiba mais" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main]: build <a> title="Soluções para o seu negócio." has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main]: build <a> title="Saiba mais" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main]: build <a> title="O seguro perfeito para proteger o imóvel" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main]: build <a> title="Saiba mais" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main]: build <a> title="O seguro perfeito para proteger o imóvel" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main]: build <a> title="Saiba mais" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main]: build <a> title="Ideal para veículos de empresa." has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main]: build <a> title="Saiba mais" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main]: build <a> title="Seu patrimônio protegido." has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main]: build <a> title="Saiba mais" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main]: build <a> title="Proteção agrícola." has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main]: build <a> title="Saiba mais" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main]: build <a> title="Seguro ideal para os seus aparelhos." has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main]: build <a> title="Saiba mais" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main]: build <a> title="Proteção na medida certa para você e seu patrimô" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main]: build <a> title="Saiba mais" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main]: build <a> title="Proteção para sua Vida e seu Imóvel." has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main]: build <a> title="Saiba mais" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main]: build <a> title="Seguro ideal para seu carro." has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main]: build <a> title="Saiba mais" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main]: build <a> title="Segurança para o seu lar!" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main]: build <a> title="Saiba mais" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main]: build <a> title="Proteção para o seu time!" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main]: build <a> title="Saiba mais" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main]: build <a> title="Proteção contra imprevistos." has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main]: build <a> title="Saiba mais" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main]: build <a> title="Cargas e meio ambiente protegidos." has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main]: build <a> title="Saiba mais" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main]: build <a> title="Soluções para o seu negócio." has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main]: build <a> title="Saiba mais" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main]: build <a> title="O seguro perfeito para proteger o imóvel" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main]: build <a> title="Saiba mais" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main]: build <a> title="O seguro perfeito para proteger o imóvel" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main]: build <a> title="Saiba mais" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main]: build <a> title="Ideal para veículos de empresa." has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main]: build <a> title="Saiba mais" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main]: build <a> title="Seu patrimônio protegido." has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main]: build <a> title="Saiba mais" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main]: build <a> title="Proteção agrícola." has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main]: build <a> title="Saiba mais" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main]: build <a> title="Seguro ideal para os seus aparelhos." has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main]: build <a> title="Saiba mais" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main]: build <a> title="Proteção na medida certa para você e seu patrimô" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main]: build <a> title="Saiba mais" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main]: build <a> title="Proteção para sua Vida e seu Imóvel." has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main]: build <a> title="Saiba mais" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main]: build <a> title="WhatsApp" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main]: build <a> title="Google Play" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main]: build <a> title="App Store" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main]: build <a> title="Iniciar Chat" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main]: build <a> title="Clique e acesse" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main]: build <a> title="Solicitar Assistência" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main]: build <a> title="Solicitar Assistência via WhatsApp" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main]: build <a> title="Solicitar Assistência" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main]: build <a> title="Solicitar Assistência" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main]: build <a> title="Solicitar Assistência via WhatsApp" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [#main]: build <div> aria-label="Sofia" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [#main]: build <button> aria-label="Fechar" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [#main]: build <textarea> aria-label="Mensagem" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main]: build <a> title="FALE COM A GENTE!" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main]: build <a> title="Política de Privacidade" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main]: build <a> title="Mapa do site" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main]: build <a> title="Trabalhe Conosco" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [#main]: build <div> aria-label="WhatsApp" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [#main]: build <button> aria-label="Fechar" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main]: build <a> title="FALE COM A GENTE!" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main]: build <a> title="cookies e privacidade." has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 ICON DIFF [#main]: source image exclamacao_branco.svg (24×24) vs build image media_148ae8180f49aea2d160ff119525a1c45fe1b18a9.svg (24×24) at "fique atento a golpes! não solicitamos d". Same anchor, different icon — lift the source's glyph, file or svg (or register the change).
+  🟡 ICON MOVED [#main]: source image x.png (20×19) at "como quer acionar o seu seguro? assistên" is at "fechar" in the build — same icon, paired by order. Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 MISSING ICON [#main]: source image iconeWhatsapp.png (40×40) at "facebook twitter instagram linkedin yout" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [#main]: source image x.png (20×19) at "alerta de fraude. a hdi seguros comunica" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [#main]: source inline svg 0 0 333 333 / 3 shape(s) (60×60) at "facebook twitter instagram linkedin yout" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 EXTRA ICON [#main]: build image media_10ef83faae043928187eed8dbd91d99d565573040.svg (64×55) at "assistência vidros encontre assistência " has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build image media_183408857c4de583c262873d4cc4b89ce28d24d55.png (40×40) at "whatsapp" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA [main]: build body "1" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "2" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "3" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "4" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "5" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "6" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "7" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "8" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "Não solicitamos dados ou enviamos cobrança por W" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "Fique atento a Golpes!" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "Previous" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "Next" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "Sofia! :)" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "Estou aqui para te ajudar no que você precisar. " has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "No Portal do Segurado HDI você tem todas as suas" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "Estamos prontos para te auxiliar no que for prec" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "Mais de 60 filiais e escritórios no Brasil." has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "Solicite um serviço para o seu veículo como guin" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "Encontre assistência para vidros, faróis, lanter" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "Aqui te ajudamos com eletricista, encanador, cha" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "Olá, sou a Sofia, atendente virtual da HDI. Por " has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "No backend connected." has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA TITLE [main]: build <a> title="Certeza Que Te Deixa Seguro" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="HDI Vida PME" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="HDI Moto" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="HDI Auto Perfil" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="HDI Duo" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="RD Equipamentos" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="HDI+Corretor" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="HDI Frota" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [main]: build <button> aria-label="1 of 8" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [main]: build <button> aria-label="2 of 8" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [main]: build <button> aria-label="3 of 8" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [main]: build <button> aria-label="4 of 8" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [main]: build <button> aria-label="5 of 8" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [main]: build <button> aria-label="6 of 8" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [main]: build <button> aria-label="7 of 8" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [main]: build <button> aria-label="8 of 8" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="Avisar um Sinistro" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="Emitir 2ª via de boleto" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="Portal do Segurado" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="Portal do Corretor" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="Portal do Terceiro" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="Saiba mais" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [main]: build <button> aria-label="Previous" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="Proteção agrícola." has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="Saiba mais" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="Seguro ideal para os seus aparelhos." has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="Saiba mais" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="Proteção na medida certa para você e seu patrimô" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="Saiba mais" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="Proteção para sua Vida e seu Imóvel." has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="Saiba mais" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="Seguro ideal para seu carro." has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="Saiba mais" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="Segurança para o seu lar!" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="Saiba mais" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="Proteção para o seu time!" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="Saiba mais" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="Proteção contra imprevistos." has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="Saiba mais" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="Cargas e meio ambiente protegidos." has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="Saiba mais" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="Soluções para o seu negócio." has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="Saiba mais" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="O seguro perfeito para proteger o imóvel" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="Saiba mais" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="O seguro perfeito para proteger o imóvel" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="Saiba mais" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="Ideal para veículos de empresa." has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="Saiba mais" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="Seu patrimônio protegido." has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="Saiba mais" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="Proteção agrícola." has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="Saiba mais" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="Seguro ideal para os seus aparelhos." has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="Saiba mais" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="Proteção na medida certa para você e seu patrimô" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="Saiba mais" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="Proteção para sua Vida e seu Imóvel." has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="Saiba mais" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="Seguro ideal para seu carro." has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="Saiba mais" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="Segurança para o seu lar!" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="Saiba mais" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="Proteção para o seu time!" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="Saiba mais" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="Proteção contra imprevistos." has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="Saiba mais" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="Cargas e meio ambiente protegidos." has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="Saiba mais" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="Soluções para o seu negócio." has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="Saiba mais" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="O seguro perfeito para proteger o imóvel" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="Saiba mais" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="O seguro perfeito para proteger o imóvel" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="Saiba mais" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="Ideal para veículos de empresa." has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="Saiba mais" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="Seu patrimônio protegido." has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="Saiba mais" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="Proteção agrícola." has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="Saiba mais" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="Seguro ideal para os seus aparelhos." has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="Saiba mais" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="Proteção na medida certa para você e seu patrimô" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="Saiba mais" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="Proteção para sua Vida e seu Imóvel." has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="Saiba mais" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [main]: build <button> aria-label="Next" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="WhatsApp" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="Google Play" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="App Store" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="Iniciar Chat" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="Clique e acesse" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="Assistência 24h" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="Oficinas" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="Corretores" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="Filiais" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="Telefones Úteis" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="Telefones Úteis" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="Conheça o Grupo HDI" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="Conheça o Grupo HDI" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [main]: build <button> aria-label="Fechar" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="Solicitar Assistência" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="Solicitar Assistência via WhatsApp" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="Solicitar Assistência" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="Solicitar Assistência" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="Solicitar Assistência via WhatsApp" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [main]: build <div> aria-label="Sofia" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [main]: build <button> aria-label="Fechar" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [main]: build <textarea> aria-label="Mensagem" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <button> title="Enviar Mensagem" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ICON [main]: build image media_1275b8275974e6831a8f3c8891dbf8e22f0b54e12.svg (36×36) at "abrir assistência 24h" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [main]: build image media_1a3bc77a5228b3e601b14ae453b6e7f7ccd12a757.png (36×36) at "avisar um sinistro" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [main]: build image media_16a3243d95bb0d0465bb36629034abc63dc12516c.svg (36×36) at "emitir 2ª via de boleto" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [main]: build image media_129872dc184e01e6ffad61fc418ad040955620f22.svg (36×36) at "portal do segurado" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [main]: build image media_1a5b5e8cf5cd7e71e2353c972af580a003c849928.svg (36×36) at "portal do corretor" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [main]: build image media_107584a6a373715f7bbbfcd4d5f70558fb9e6f8be.svg (36×36) at "portal do terceiro" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [main]: build image media_148ae8180f49aea2d160ff119525a1c45fe1b18a9.svg (24×24) at "fique atento a golpes! não solicitamos d" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [main]: build image x.png (20×19) at "fechar" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [main]: build image media_10ef83faae043928187eed8dbd91d99d565573040.svg (64×55) at "assistência vidros encontre assistência " has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [main]: build image logo-hdi.png (43×43) at "olá, sou a sofia, atendente virtual da h" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA [header]: build body "Contraste:" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Tamanho do texto:" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "+" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "-" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Buscar" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Para clientes" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Para corretores" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Para terceiros" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA TITLE [header]: build <a> title="Facebook" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [header]: build <a> title="Twitter" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [header]: build <a> title="Instagram" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [header]: build <a> title="LinkedIn" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [header]: build <a> title="YouTube" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [header]: build <a> title="Spotify" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [header]: build <a> title="HDI Seguros - Voltar para a home" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <nav> aria-label="Menu" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [header]: build <a> title="Facebook" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [header]: build <a> title="Twitter" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [header]: build <a> title="Instagram" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [header]: build <a> title="LinkedIn" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [header]: build <a> title="YouTube" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA PLACEHOLDER [header]: build <input> placeholder="Digite aqui o que deseja buscar" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <input> aria-label="Buscar" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ICON [header]: build icon-font glyph U+F39E (Font Awesome 5 Brands, 9×17) at "facebook" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build icon-font glyph U+F099 (Font Awesome 5 Brands, 17×17) at "twitter" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build icon-font glyph U+F16D (Font Awesome 5 Brands, 15×17) at "instagram" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build icon-font glyph U+F0E1 (Font Awesome 5 Brands, 15×17) at "linkedin" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build icon-font glyph U+F167 (Font Awesome 5 Brands, 19×17) at "youtube" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build icon-font glyph U+F1BC (Font Awesome 5 Brands, 16×17) at "spotify" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build icon-font glyph U+F39E (Font Awesome 5 Brands, 0×0) at "facebook" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build icon-font glyph U+F099 (Font Awesome 5 Brands, 0×0) at "twitter" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build icon-font glyph U+F16D (Font Awesome 5 Brands, 0×0) at "instagram" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build icon-font glyph U+F0E1 (Font Awesome 5 Brands, 0×0) at "linkedin" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build icon-font glyph U+F167 (Font Awesome 5 Brands, 0×0) at "youtube" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA [footer]: build body "×" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [footer]: build body "WhatsApp!" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [footer]: build body "Aqui tem, e muito mais..." has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [footer]: build body "Assistência 24h" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [footer]: build body "11 99524-8188" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [footer]: build body "Este site salva seu histórico de uso. Ao continu" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [footer]: build body "Ok" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA TITLE [footer]: build <a> title="FALE COM A GENTE!" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [footer]: build <a> title="Política de Privacidade" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [footer]: build <a> title="Mapa do site" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [footer]: build <a> title="Trabalhe Conosco" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [footer]: build <div> aria-label="WhatsApp" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [footer]: build <button> aria-label="Fechar" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [footer]: build <a> title="FALE COM A GENTE!" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [footer]: build <a> title="cookies e privacidade." has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ICON [footer]: build image media_183408857c4de583c262873d4cc4b89ce28d24d55.png (40×40) at "whatsapp" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [footer]: build icon-font glyph U+F232 (Font Awesome 5 Brands, 0×0) at "11 99524-8188" has no source source. Build-only icon — confirm it is intended.

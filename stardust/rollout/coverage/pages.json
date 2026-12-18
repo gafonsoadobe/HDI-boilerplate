@@ -1,0 +1,62 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/inventory",
+    "writtenAt": "2026-12-17T22:55:03.353Z",
+    "readArtifacts": [
+      "stardust/migrated",
+      "stardust/state.json"
+    ],
+    "stardustVersion": "0.0.0"
+  },
+  "generatedAt": "2026-12-17T22:55:03.353Z",
+  "pages": [
+    {
+      "slug": "index",
+      "path": "/",
+      "title": "HDI SEGUROS",
+      "templateId": "index",
+      "source": {
+        "migratedHtml": "stardust/migrated/index.html",
+        "metaJson": "stardust/migrated/_meta.json",
+        "sourceHash": "sha256:cdc2cea866e1e3185622092a6b27129e86935a3b8102be8b8fa71952e50ff94c",
+        "sourceUrl": "https://www.hdiseguros.com.br/"
+      },
+      "blocks": [
+        "hero",
+        "quick-access",
+        "alerta-fraudes",
+        "products",
+        "resources",
+        "toolbox",
+        "highlights"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e2ce2855--aemcoder.aem.page/",
+        "deployedAt": "2026-12-17T22:43:27.726Z",
+        "verifiedAt": "2026-12-17T22:48:10.141Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 4.8,
+          "heightDelta": -1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 2,
+            "hiddenButtons": 0,
+            "findings": 6,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-17T22:45:02.009Z"
+        }
+      }
+    }
+  ]
+}

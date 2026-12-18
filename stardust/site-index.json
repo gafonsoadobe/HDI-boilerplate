@@ -1,0 +1,236 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout site-index.mjs",
+    "writtenAt": "2026-12-17T22:55:13.521Z"
+  },
+  "pages": [
+    {
+      "path": "/",
+      "slug": "index",
+      "file": "content/index.html",
+      "blocks": [
+        {
+          "name": "hero",
+          "variants": []
+        },
+        {
+          "name": "quick-access",
+          "variants": []
+        },
+        {
+          "name": "products",
+          "variants": []
+        },
+        {
+          "name": "resources",
+          "variants": []
+        },
+        {
+          "name": "toolbox",
+          "variants": []
+        },
+        {
+          "name": "services",
+          "variants": []
+        },
+        {
+          "name": "see-too",
+          "variants": []
+        },
+        {
+          "name": "quick-access-modal",
+          "variants": []
+        },
+        {
+          "name": "sofia-chat",
+          "variants": []
+        }
+      ]
+    }
+  ],
+  "other": [
+    {
+      "path": "/footer",
+      "slug": null,
+      "file": "content/footer.html",
+      "kind": "chrome",
+      "blocks": []
+    },
+    {
+      "path": "/nav",
+      "slug": null,
+      "file": "content/nav.html",
+      "kind": "chrome",
+      "blocks": []
+    }
+  ],
+  "blocks": {
+    "cards": {
+      "pages": [],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "columns": {
+      "pages": [],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "footer": {
+      "pages": [],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "fragment": {
+      "pages": [],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "header": {
+      "pages": [],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "hero": {
+      "pages": [
+        "/"
+      ],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "products": {
+      "pages": [
+        "/"
+      ],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "quick-access": {
+      "pages": [
+        "/"
+      ],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "quick-access-modal": {
+      "pages": [
+        "/"
+      ],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "resources": {
+      "pages": [
+        "/"
+      ],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "see-too": {
+      "pages": [
+        "/"
+      ],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "services": {
+      "pages": [
+        "/"
+      ],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "sofia-chat": {
+      "pages": [
+        "/"
+      ],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "toolbox": {
+      "pages": [
+        "/"
+      ],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "widget": {
+      "pages": [],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    }
+  },
+  "repo": {
+    "hlxIgnoresStardust": true,
+    "npmDeps": [
+      {
+        "script": "lint:tokens",
+        "command": "node stardust/scripts/stardust/design-tokens.mjs check"
+      },
+      {
+        "script": "lint:breakpoints",
+        "command": "node stardust/scripts/replica/breakpoint-lint.mjs"
+      }
+    ],
+    "workflows": []
+  }
+}

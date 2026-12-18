@@ -1,0 +1,110 @@
+footer {
+    background: #515151;
+    padding: 30px 0;
+    color: #fff;
+}
+
+footer a,
+.social a {
+    color: #999;
+    text-decoration: underline;
+}
+
+footer a:hover,
+.social a:hover {
+    color: #fff;
+}
+
+footer .logo {
+    display: block;
+    background: url(/assets/portal/img/logos/logo.svg) center no-repeat #fff;
+    background-size: 62%;
+    width: 100%;
+    max-width: 97px;
+    max-height: 97px;
+    min-width: 97px;
+    min-height: 97px;
+    text-indent: -10000000px;
+    margin-right: 30px;
+}
+
+footer h3 {
+    font-size: 1.125em;
+    margin-top: 8px;
+}
+
+footer p {
+    margin: 10px;
+    font-size: 16px!important;
+
+}
+
+footer p a {
+    display: inline-block;
+    margin-right: 20px;
+}
+
+footer p:first-child {
+    margin-top: 0;
+}
+footer p:last-child {
+    font-size: 14px;
+}
+
+footer .social {
+    margin-top: 33px;
+}
+
+.social {
+    list-style: none;
+    display: block;
+    width: 100%;
+    text-align: center;
+    padding: 0;
+}
+
+.social li {
+    display: inline-block;
+    font-size: 30px;
+    margin: 0 10px;
+}
+
+.social a span {
+    display: none !important;
+}
+
+footer .row-footer {
+
+    display: flex;
+}
+
+/* O bloco de texto do rodape e um flex item ao lado do logo. Como o botao
+   "FALE COM A GENTE!" usa white-space:nowrap, ele definia a largura minima
+   desse item, que por sua vez se recusava a encolher: o rodape vazava 14px
+   em telas de 390px, criando rolagem horizontal em TODAS as paginas. */
+@media (max-width: 767px) {
+    footer .row-footer {
+        flex-wrap: wrap;
+    }
+
+    footer .row-footer > div {
+        min-width: 0;
+        flex: 1 1 100%;
+    }
+
+    footer .logo {
+        margin-right: 0;
+        margin-bottom: 15px;
+    }
+
+    footer p {
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    footer .button {
+        white-space: normal;
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+}

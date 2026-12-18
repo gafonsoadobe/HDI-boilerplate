@@ -1,0 +1,159 @@
+{
+ "accepted": [
+  {
+   "kind": "ICON DIFF",
+   "text": "abrir assistência 24h",
+   "reason": "EDS media pipeline renames every authored image to media_<sha>; the file is the one captured from the source and uploaded to DA (stardust/deploy/media-ledger.json) — same icon, new name"
+  },
+  {
+   "kind": "ICON DIFF",
+   "text": "avisar um sinistro",
+   "reason": "EDS media pipeline renames every authored image to media_<sha>; the file is the one captured from the source and uploaded to DA (stardust/deploy/media-ledger.json) — same icon, new name"
+  },
+  {
+   "kind": "ICON DIFF",
+   "text": "emitir 2ª via de boleto",
+   "reason": "EDS media pipeline renames every authored image to media_<sha>; the file is the one captured from the source and uploaded to DA (stardust/deploy/media-ledger.json) — same icon, new name"
+  },
+  {
+   "kind": "ICON DIFF",
+   "text": "portal do segurado",
+   "reason": "EDS media pipeline renames every authored image to media_<sha>; the file is the one captured from the source and uploaded to DA (stardust/deploy/media-ledger.json) — same icon, new name"
+  },
+  {
+   "kind": "ICON DIFF",
+   "text": "portal do corretor",
+   "reason": "EDS media pipeline renames every authored image to media_<sha>; the file is the one captured from the source and uploaded to DA (stardust/deploy/media-ledger.json) — same icon, new name"
+  },
+  {
+   "kind": "ICON DIFF",
+   "text": "portal do terceiro",
+   "reason": "EDS media pipeline renames every authored image to media_<sha>; the file is the one captured from the source and uploaded to DA (stardust/deploy/media-ledger.json) — same icon, new name"
+  },
+  {
+   "kind": "ICON DIFF",
+   "text": "fale com a gente!",
+   "reason": "EDS media pipeline renames every authored image to media_<sha>; the file is the one captured from the source and uploaded to DA (stardust/deploy/media-ledger.json) — same icon, new name"
+  },
+  {
+   "kind": "MISSING ICON",
+   "text": "abrir recursos assistivos.",
+   "reason": "Hand Talk accessibility plugin (plugin.handtalk.me), injected by a third-party script; carried over in the martech hand-off switched off (stardust/dynamic-features.md row 10) — the owner enables it"
+  },
+  {
+   "kind": "MISSING ICON",
+   "text": "abrir tradutor de língua de sinais.",
+   "reason": "Hand Talk accessibility plugin (plugin.handtalk.me), injected by a third-party script; carried over in the martech hand-off switched off (stardust/dynamic-features.md row 10) — the owner enables it"
+  },
+  {
+   "kind": "MISSING CTA",
+   "text": "Saiba mais",
+   "reason": "source fraud-alert popup (.popup .modal): its opener script is commented out on the source, so it never shows (motion-observe: dead); not rebuilt — the always-visible red fraud bar carries the message"
+  },
+  {
+   "kind": "MISSING BODY",
+   "text": "Alerta de fraude.",
+   "reason": "source fraud-alert popup (.popup .modal): its opener script is commented out on the source, so it never shows (motion-observe: dead); not rebuilt — the always-visible red fraud bar carries the message"
+  },
+  {
+   "kind": "MISSING BODY",
+   "text": "A HDI Seguros comunica que não efetua cobranças",
+   "reason": "source fraud-alert popup (.popup .modal): its opener script is commented out on the source, so it never shows (motion-observe: dead); not rebuilt — the always-visible red fraud bar carries the message"
+  },
+  {
+   "kind": "MISSING BODY",
+   "text": "Existem diversas formas de fraudes",
+   "reason": "source fraud-alert popup (.popup .modal): its opener script is commented out on the source, so it never shows (motion-observe: dead); not rebuilt — the always-visible red fraud bar carries the message"
+  },
+  {
+   "kind": "MISSING BODY",
+   "text": "(empréstimos, venda de veículos, criptomoedas",
+   "reason": "source fraud-alert popup (.popup .modal): its opener script is commented out on the source, so it never shows (motion-observe: dead); not rebuilt — the always-visible red fraud bar carries the message"
+  },
+  {
+   "kind": "MISSING BODY",
+   "text": "Oferta de produtos ou serviços",
+   "reason": "source fraud-alert popup (.popup .modal): its opener script is commented out on the source, so it never shows (motion-observe: dead); not rebuilt — the always-visible red fraud bar carries the message (verified: div.popup renders 0x0 in the frozen live snapshot)"
+  },
+  {
+   "kind": "MISSING BODY",
+   "text": "Links/sites/domínios",
+   "reason": "source fraud-alert popup (.popup .modal): its opener script is commented out on the source, so it never shows (motion-observe: dead); not rebuilt — the always-visible red fraud bar carries the message (verified: div.popup renders 0x0 in the frozen live snapshot)"
+  },
+  {
+   "kind": "MISSING BODY",
+   "text": "Serviços Advocatícios",
+   "reason": "source fraud-alert popup (.popup .modal): its opener script is commented out on the source, so it never shows (motion-observe: dead); not rebuilt — the always-visible red fraud bar carries the message (verified: div.popup renders 0x0 in the frozen live snapshot)"
+  },
+  {
+   "kind": "MISSING BODY",
+   "text": "Leilões fraudulentos",
+   "reason": "source fraud-alert popup (.popup .modal): its opener script is commented out on the source, so it never shows (motion-observe: dead); not rebuilt — the always-visible red fraud bar carries the message (verified: div.popup renders 0x0 in the frozen live snapshot)"
+  },
+  {
+   "kind": "MISSING BODY",
+   "text": "Boletos fraudados",
+   "reason": "source fraud-alert popup (.popup .modal): its opener script is commented out on the source, so it never shows (motion-observe: dead); not rebuilt — the always-visible red fraud bar carries the message (verified: div.popup renders 0x0 in the frozen live snapshot)"
+  },
+  {
+   "kind": "MISSING BODY",
+   "text": "Reforçamos também que a HDI",
+   "reason": "source fraud-alert popup (.popup .modal): its opener script is commented out on the source, so it never shows (motion-observe: dead); not rebuilt — the always-visible red fraud bar carries the message (verified: div.popup renders 0x0 in the frozen live snapshot)"
+  },
+  {
+   "kind": "MISSING BODY",
+   "text": "(ao realizar o pagamento",
+   "reason": "source fraud-alert popup (.popup .modal): its opener script is commented out on the source, so it never shows (motion-observe: dead); not rebuilt — the always-visible red fraud bar carries the message"
+  },
+  {
+   "kind": "MISSING BODY",
+   "text": "Recursos Assistivos",
+   "reason": "Hand Talk accessibility plugin (plugin.handtalk.me), injected by a third-party script; carried over in the martech hand-off switched off (stardust/dynamic-features.md row 10) — the owner enables it"
+  },
+  {
+   "kind": "MISSING BODY",
+   "text": "Acessível em Libras",
+   "reason": "Hand Talk accessibility plugin (plugin.handtalk.me), injected by a third-party script; carried over in the martech hand-off switched off (stardust/dynamic-features.md row 10) — the owner enables it"
+  },
+  {
+   "kind": "MISSING ICON",
+   "text": "abrir assistência 24h",
+   "reason": "measured present on the delivered page (measure.mjs: .quick-access [aria-controls] img 36×36 at x1042 y187, media_1275b82….svg = the captured ico-assist-24h.svg); the trigger has no href on both sides, so the probe no longer pairs the icon by anchor"
+  },
+  {
+   "kind": "MISSING ICON",
+   "text": "alerta de fraude",
+   "reason": "source fraud-alert popup (.popup .modal): its opener script is commented out on the source, so it never shows (motion-observe: dead); not rebuilt — the always-visible red fraud bar carries the message"
+  },
+  {
+   "kind": "MISSING ICON",
+   "text": "facebook twitter instagram",
+   "reason": "third-party tag/CMP element injected by the source's tag stack (AdOpt controller badge, Hotjar _hjSafeContext frame, AdSense 'Advertisement' frame); carried over in stardust/martech-contract.json switched off — the owner enables it"
+  },
+  {
+   "kind": "MISSING ARIA-LABEL",
+   "text": "Abrir recursos assistivos.",
+   "reason": "Hand Talk accessibility plugin (plugin.handtalk.me), injected by a third-party script; carried over in the martech hand-off switched off (stardust/dynamic-features.md row 10) — the owner enables it"
+  },
+  {
+   "kind": "MISSING ARIA-LABEL",
+   "text": "Abrir tradutor de língua de sinais.",
+   "reason": "Hand Talk accessibility plugin (plugin.handtalk.me), injected by a third-party script; carried over in the martech hand-off switched off (stardust/dynamic-features.md row 10) — the owner enables it"
+  },
+  {
+   "kind": "MISSING ARIA-LABEL",
+   "text": "Advertisement",
+   "reason": "third-party tag/CMP element injected by the source's tag stack (AdOpt controller badge, Hotjar _hjSafeContext frame, AdSense 'Advertisement' frame); carried over in stardust/martech-contract.json switched off — the owner enables it"
+  },
+  {
+   "kind": "MISSING TITLE",
+   "text": "Advertisement",
+   "reason": "third-party tag/CMP element injected by the source's tag stack (AdOpt controller badge, Hotjar _hjSafeContext frame, AdSense 'Advertisement' frame); carried over in stardust/martech-contract.json switched off — the owner enables it"
+  },
+  {
+   "kind": "MISSING TITLE",
+   "text": "_hjSafeContext",
+   "reason": "third-party tag/CMP element injected by the source's tag stack (AdOpt controller badge, Hotjar _hjSafeContext frame, AdSense 'Advertisement' frame); carried over in stardust/martech-contract.json switched off — the owner enables it"
+  }
+ ]
+}

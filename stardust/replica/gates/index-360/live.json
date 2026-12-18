@@ -1,0 +1,11 @@
+{
+  "writtenBy": "gate.sh --gate-against-baseline",
+  "origin": "baseline",
+  "url": "https://www.hdiseguros.com.br/",
+  "width": 360,
+  "at": "2026-12-17T22:30:16.800Z",
+  "originBaseline": {
+    "capturedAt": "2026-12-17T22:30:16.800Z",
+    "height": 4268
+  }
+}

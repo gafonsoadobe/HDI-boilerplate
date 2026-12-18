@@ -1,0 +1,37 @@
+{
+ "units": {
+  "plan": {
+   "status": "done",
+   "kind": "plan",
+   "templates": [
+    "landing"
+   ],
+   "pages": 1,
+   "startedAt": "2026-12-17T22:10:00.750Z",
+   "endedAt": "2026-12-17T22:10:00.750Z",
+   "verdict": "plan: 1 page (index, approved archetype, branch A); no siblings"
+  },
+  "landing": {
+   "status": "done",
+   "kind": "render",
+   "templates": [
+    "landing"
+   ],
+   "pages": 1,
+   "startedAt": "2026-12-17T22:10:18.804Z",
+   "endedAt": "2026-12-17T22:10:18.804Z",
+   "verdict": "rendered 1, unchanged 0, refused 0, passthrough 0 (archetype index, branch A)"
+  },
+  "report": {
+   "status": "done",
+   "kind": "report",
+   "templates": [
+    "landing"
+   ],
+   "pages": 1,
+   "startedAt": "2026-12-17T22:10:18.804Z",
+   "endedAt": "2026-12-17T22:10:18.804Z",
+   "verdict": "1/1 migrated; 123 internal links target uncaptured pages (repointed to the source at E2)"
+  }
+ }
+}

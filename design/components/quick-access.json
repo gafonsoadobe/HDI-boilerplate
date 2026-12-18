@@ -1,0 +1,10 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "quick-access",
+  "title": "\"Direto ao ponto\" quick access (source home.css .home-quick-access).",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ]
+}

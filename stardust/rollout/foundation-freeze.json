@@ -1,0 +1,35 @@
+{
+  "frozenAt": "2026-12-17T22:37:50.022Z",
+  "root": ".",
+  "paths": [
+    "styles/",
+    "fonts/",
+    "blocks/header/",
+    "blocks/footer/",
+    "head.html",
+    "scripts/"
+  ],
+  "files": {
+    "blocks/footer/footer.css": "16b2e6bfdfe64112463dcf887ca05a25a558b768858efb4df4b68cbfdf567dcd",
+    "blocks/footer/footer.js": "39fe55b2471066000e476f51c34c22f21588775b0b20b498bddf6d045c5974bb",
+    "blocks/header/header.css": "ed20a0de7a5b66fe2852663af9189ae5432969d2dc30afce7645e1386b7882fc",
+    "blocks/header/header.js": "7e3796d652740de92c823ec75a6549dd046f29da7f87be606be395d42cec0680",
+    "fonts/LICENSING.md": "2cee182ed7ed7d8d7da663b298c32c5e0bdc377c7c15a2bd6b9f5eefd556cf97",
+    "fonts/fa-brands-400.woff2": "e8562087317b34c4b2ac60e28e272b7b33e37523aacd5f2adba7a4f108e415c6",
+    "fonts/hdisans-bold-web.woff": "3389a761dff940d2b57d492e8c58f09a539663eda70f22077ccf4c4baf78b11d",
+    "fonts/hdisans-italic-web.woff": "b0fc41c41a2d99c272548c3a26819a2bd909f56df25fa56ce8fb805485944ab7",
+    "fonts/hdisans-regular-web.woff": "7cfa6a1db2acfb1ac45cc84db92f48c434aeb48584d6bfb99e8381071ef814d2",
+    "fonts/hdisanscond-bold-web.woff": "e4d7b70348d201624105db3769d66cd1143eb67f4dce63e14018790a065c856b",
+    "fonts/hdisanscond-regular-web.woff": "c49d4701f9a9dc2e583a6dc0e6f98e6e2be1e4c4545f70ccfc2a4f804ef43411",
+    "head.html": "0baaff0f55e47242b3a393346340033a9ee4d9f407c3c15444808afb7ea4a65b",
+    "scripts/aem.js": "786e8019b14b4c0bee9df38a3162f129c04310d9d00e7a6dd326c7e5830c84ae",
+    "scripts/consent-check.js": "16eb4ff15d77d64ec96e8054e97beb84ba19f825b2d67b2fd2de1eadb78d26e6",
+    "scripts/consented.js": "8a6e80585bf898985ae3fa0012dc370a19f4e366ca6922d92b80b319bcf281aa",
+    "scripts/martech.js": "c71a62289fe01e3a0d68451cbbd599d227bb621681cfc0a6ecd94e789ae77d98",
+    "scripts/scripts.js": "083be5b9e4f5c7ed76bbf45d0f5b6153e0b8dca07264c49acbd80ad411652219",
+    "styles/fonts.css": "7496389e1429fbab000e2aafe1a4247f65a46034cf52d6958115da29c8312367",
+    "styles/lazy-styles.css": "391d6721991eb169fa04d7c71d9b597361d76c24ab8a3d5f1dcb47457d8ca2d6",
+    "styles/styles.css": "c3a784e042034be0cc3ff1ed85053c6280242d3a8dee66a24cf6839415f7745a",
+    "styles/tokens.css": "6869796ab9e00036d1e5137d6a3bffce2a663b3b1de297f0fb4a8d260a0a3b6c"
+  }
+}

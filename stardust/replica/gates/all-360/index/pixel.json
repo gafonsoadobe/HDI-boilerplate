@@ -1,0 +1,239 @@
+{
+  "a": "stardust/replica/gates/all-360/index/origin.png",
+  "b": "stardust/replica/gates/all-360/index/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 4268,
+    "mode": "overlap"
+  },
+  "heightDelta": -1,
+  "differingPixels": 73748,
+  "pct": 4.8,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-360/index/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 1.19,
+  "textBoxes": 60,
+  "textPixels": 190519,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 1.9
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 1.9
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0.5
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 1.8
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 1.9
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 11.4
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 21.6
+    },
+    {
+      "y0": 4000,
+      "y1": 4268,
+      "pct": 0
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": false,
+    "pct": 4.8,
+    "differingPixels": 73748,
+    "compared": {
+      "width": 360,
+      "height": 4268,
+      "mode": "overlap"
+    },
+    "steps": [],
+    "maxOffset": 0,
+    "totalShift": 0,
+    "insertedRows": 0,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 1.9,
+        "unaligned": 1.9
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 1.9,
+        "unaligned": 1.9
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.5,
+        "unaligned": 0.5
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 1.8,
+        "unaligned": 1.8
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 1.9,
+        "unaligned": 1.9
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 11.4,
+        "unaligned": 11.4
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 21.6,
+        "unaligned": 21.6
+      },
+      {
+        "y0": 4000,
+        "y1": 4268,
+        "pct": 0,
+        "unaligned": 0
+      }
+    ],
+    "diff": null,
+    "reason": "aligned number not lower than the unaligned one",
+    "candidate": {
+      "pct": 4.82,
+      "steps": 1,
+      "totalShift": 1
+    }
+  },
+  "offsets": {
+    "bound": null,
+    "totalShift": 0,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--e2ce2855--aemcoder.aem.live/",
+    "key": {
+      "v": 3,
+      "build": "https://main--e2ce2855--aemcoder.aem.live/",
+      "source": "https://www.hdiseguros.com.br/",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "27c6c809961f529e",
+      "reference": "d705a1d8112fa40b",
+      "archetype": "b6d52e0e89fbc760",
+      "captures": "afd2b2dfbad26f08",
+      "instruments": "5014c7b0f991df80",
+      "page content": "400bf04e44455aa6",
+      "shared code": "f499d0284e2addf6",
+      "block hero": "f9191d4af9386249",
+      "block products": "f67adc97b71e14a9",
+      "block quick-access": "325f76447d2ef1d7",
+      "block quick-access-modal": "1104e009aa3ba5b1",
+      "block resources": "7291d99d3c9beb9c",
+      "block see-too": "1d4fe702ba9ec9a5",
+      "block services": "b113bbccc96aef16",
+      "block sofia-chat": "c60a0c4cb749bda2",
+      "block toolbox": "18a1c3bf6dc4f284"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 5,
+          "missingButtons": 2,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 0,
+          "findings": 6,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": null,
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 200,
+          "textNodes": 135,
+          "controls": 160,
+          "total": 0
+        },
+        "groups": [],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 200,
+          "textNodes": 137,
+          "controls": 160,
+          "total": 0
+        },
+        "source": "content-presence"
+      }
+    },
+    "at": "2026-12-17T22:44:53.664Z"
+  }
+}

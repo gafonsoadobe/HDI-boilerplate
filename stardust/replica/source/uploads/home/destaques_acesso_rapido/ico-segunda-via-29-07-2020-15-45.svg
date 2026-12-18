@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="39.419" height="39.127" viewBox="0 0 39.419 39.127">
+  <g id="ico-cod-barras" transform="translate(0 -0.361)">
+    <g id="Layer_3" data-name="Layer 3" transform="translate(0.408)">
+      <rect id="Rectangle_1308" data-name="Rectangle 1308" width="39" height="39" transform="translate(0.011 0.488)" fill="#fff" opacity="0"/>
+    </g>
+    <g id="Design" transform="translate(0 0.361)">
+      <g id="Group_1879" data-name="Group 1879" transform="translate(0 17.593)">
+        <rect id="Rectangle_1309" data-name="Rectangle 1309" width="3.808" height="3.922" fill="#e60018"/>
+      </g>
+      <g id="Group_1880" data-name="Group 1880" transform="translate(0.009)">
+        <path id="Path_4066" data-name="Path 4066" d="M52.214,354.938V335.328a1.039,1.039,0,0,0-2.077,0v19.611a1.039,1.039,0,1,0,2.077,0Z" transform="translate(-41.055 -325.579)" fill="#fff"/>
+        <path id="Path_4067" data-name="Path 4067" d="M69.532,334.289a1.039,1.039,0,0,0-1.039,1.039v19.611a1.039,1.039,0,1,0,2.077,0V335.328A1.039,1.039,0,0,0,69.532,334.289Z" transform="translate(-53.056 -325.579)" fill="#fff"/>
+        <path id="Path_4068" data-name="Path 4068" d="M88.675,334.289a1.038,1.038,0,0,0-1.039,1.039v19.611a1.039,1.039,0,1,0,2.077,0V335.328A1.039,1.039,0,0,0,88.675,334.289Z" transform="translate(-65.571 -325.579)" fill="#fff"/>
+        <path id="Path_4069" data-name="Path 4069" d="M106.705,354.938V335.328a1.039,1.039,0,0,0-2.077,0v19.611a1.039,1.039,0,1,0,2.077,0Z" transform="translate(-76.68 -325.579)" fill="#fff"/>
+        <path id="Path_4070" data-name="Path 4070" d="M23.906,311.037v13.727h3.808V312.942h9.862v-3.808H25.81A1.9,1.9,0,0,0,23.906,311.037Z" transform="translate(-23.906 -309.133)" fill="#fff"/>
+        <path id="Path_4071" data-name="Path 4071" d="M109.141,309.133H97.375v3.808h9.862v11.823h3.808V311.037A1.9,1.9,0,0,0,109.141,309.133Z" transform="translate(-71.938 -309.133)" fill="#fff"/>
+        <path id="Path_4072" data-name="Path 4072" d="M107.237,388.761H97.375v3.809h11.766a1.9,1.9,0,0,0,1.9-1.9V376.938h-3.808Z" transform="translate(-71.938 -353.462)" fill="#fff"/>
+        <path id="Path_4073" data-name="Path 4073" d="M27.714,376.938H23.906v13.727a1.9,1.9,0,0,0,1.9,1.9H37.576v-3.809H27.714Z" transform="translate(-23.906 -353.462)" fill="#fff"/>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,34 @@
+.content-header {
+	background-position: top center;
+}
+
+.content-body article {
+	padding: 2.75em 1.175em 1em 1.175em;
+}
+
+.quote-ceo blockquote {
+	margin-left: 0;
+	padding: 2em 2em 2em 2em;
+	position: relative;
+}
+
+.quote-ceo .author {
+	position: relative;
+	top: -2em;
+	left: 0;
+	margin-top: 1em;
+	float: right;
+}
+
+.quote-ceo .author::before {
+	left: -2.3em;
+}
+
+#batepronto-steps {
+	background: none;
+	padding: 0;
+}
+
+.content-body .title .float {
+	font-size: 14px;
+}

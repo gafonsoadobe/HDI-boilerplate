@@ -1,0 +1,79 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-17T22:26:40.681Z",
+  "url": "https://www.hdiseguros.com.br/",
+  "width": 1440,
+  "vh": 900,
+  "height": 3018,
+  "settle": true,
+  "chunks": 4,
+  "fontsFailed": [
+    "slick"
+  ],
+  "deadFaces": [
+    "slick|400|normal"
+  ],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 13,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 20,
+    "intervals": 10,
+    "chains": 10,
+    "delays": [
+      2000,
+      3000,
+      10000,
+      15000,
+      20000,
+      30000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 3018,
+    "pct": 0,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    3018,
+    3018
+  ],
+  "noiseFloor": 0,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [],
+  "variableShare": 0,
+  "maskArg": "",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-12-17T22:27:13.847Z",
+  "flags": {
+    "consent": "#adopt-accept-all-button",
+    "dismiss": ".acceptcookies",
+    "noDismiss": false,
+    "locale": "pt-BR",
+    "vh": null,
+    "headed": false,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  },
+  "snapshot": {
+    "file": "live-snapshot.json",
+    "capturedAt": "2026-12-17T22:26:31.652Z",
+    "contentHash": "sha256:90644e609dd78cf6a451d4ce994f70604e66783b9e99cc701595a0acbf041cfe"
+  }
+}

@@ -1,0 +1,1147 @@
+
+Visual diff @ 360px (profile "generic") — screenshots in stardust/replica/gates/index-360/vdiff-iter1/
+source side: the live snapshot stardust/replica/gates/index-360/live-snapshot.json (frozen 2026-12-17T21:56:53.185Z) — no live navigation; proto-full.png = stardust/replica/gates/index-360/baseline.png
+
+build red flags (advisory): 
+  • HEADING FACE: <h1> "HDI Seguros" is 25.2px Liberation Sans in build vs 25.2px HDI-Bold in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h3> "Direto ao ponto" is 21.6px Liberation Sans in build vs 21.6px HDI-Bold in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h3> "Prazer, eu sou a Sofia! :)" is 27px Liberation Sans in build vs 27px HDI-Bold in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h3> "Veja também:" is 22.5px Liberation Sans Narrow in build vs 22.5px HDICond-Bold in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 360,
+  "blankRender": false,
+  "mainHeight": 3918,
+  "textLen": 2650,
+  "images": [
+   {
+    "src": "logo-hdi.png",
+    "natural": "43x43",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "sofia-modal.png",
+    "natural": "451x252",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "banner-siteinstitucionalmobile-07-11-2025-12-47.png",
+    "natural": "900x768",
+    "rendered": "360x307",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "17fev-banner-institucional-360x421-08-03-2023-10-31.webp",
+    "natural": "360x421",
+    "rendered": "360x421",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "00-banner-site-institucional-mobile-hdi-moto-360x421-27-02-2024-10-36.jpg",
+    "natural": "360x421",
+    "rendered": "360x421",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "00-hdi-auto-perfil-mobile-16-02-2024-17-36.jpg",
+    "natural": "360x421",
+    "rendered": "360x421",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "00-banner-site-institucional-mobile-360x421-v2-27-02-2024-10-30.jpg",
+    "natural": "360x421",
+    "rendered": "360x421",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "rd-banner-institucional-768x900-28-03-2023-16-42.jpg",
+    "natural": "768x900",
+    "rendered": "360x422",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "24fev-banner-institucional-360x4211-09-05-2023-18-01.jpg",
+    "natural": "360x421",
+    "rendered": "360x421",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "hdi-frota-mobile-25-08-2023-15-15.webp",
+    "natural": "360x421",
+    "rendered": "360x421",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ico-assist-24h.svg",
+    "natural": "39x39",
+    "rendered": "36x36",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "grupo-22161-07-11-2025-22-03.png",
+    "natural": "43x42",
+    "rendered": "36x36",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ico-segunda-via-29-07-2020-15-45.svg",
+    "natural": "39x39",
+    "rendered": "36x36",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ico-group-07-05-2025-22-30.svg",
+    "natural": "40x40",
+    "rendered": "36x36",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ico-hdi-digital-03-08-2020-15-57.svg",
+    "natural": "40x34",
+    "rendered": "36x36",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ico-terceiro-29-07-2020-15-24.svg",
+    "natural": "38x38",
+    "rendered": "36x36",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "exclamacao_branco.svg",
+    "natural": "24x24",
+    "rendered": "24x24",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "habitacional-26-02-2025-09-10.png",
+    "natural": "124x120",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "auto-color-19-07-2018-15-56.svg",
+    "natural": "257x150",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "icone-03-08-2018-13-00.svg",
+    "natural": "159x150",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "seguro-vida-20-11-2020-13-57.svg",
+    "natural": "176x150",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "icone-03-08-2018-14-27.svg",
+    "natural": "215x150",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "marine-28-11-2022-11-37.svg",
+    "natural": "140x150",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "icone-24-07-2018-18-38.svg",
+    "natural": "179x150",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "hdi-imobiliario-empresarial-23-04-2024-11-09-15-07-2024-18-05.svg",
+    "natural": "135x150",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "hdi-imobiliario-residencial-23-04-2024-11-19-15-07-2024-18-30.svg",
+    "natural": "165x150",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "seguro-frota-01-08-03-2021-11-32-12-03-2021-14-37.svg",
+    "natural": "150x150",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "icone-condominio-19-10-2020-17-03.svg",
+    "natural": "146x150",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "penhor-rural-09-11-2021-10-25.svg",
+    "natural": "163x150",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "rd-icone-modelo-1-24-03-2023-15-59.svg",
+    "natural": "140x150",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "grupo-21558-26-02-2025-09-53.png",
+    "natural": "124x125",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "habitacional-26-02-2025-09-10.png",
+    "natural": "124x120",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "auto-color-19-07-2018-15-56.svg",
+    "natural": "257x150",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "icone-03-08-2018-13-00.svg",
+    "natural": "159x150",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "seguro-vida-20-11-2020-13-57.svg",
+    "natural": "176x150",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "icone-03-08-2018-14-27.svg",
+    "natural": "215x150",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "marine-28-11-2022-11-37.svg",
+    "natural": "140x150",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "icone-24-07-2018-18-38.svg",
+    "natural": "179x150",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "hdi-imobiliario-empresarial-23-04-2024-11-09-15-07-2024-18-05.svg",
+    "natural": "135x150",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "hdi-imobiliario-residencial-23-04-2024-11-19-15-07-2024-18-30.svg",
+    "natural": "165x150",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "seguro-frota-01-08-03-2021-11-32-12-03-2021-14-37.svg",
+    "natural": "150x150",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "icone-condominio-19-10-2020-17-03.svg",
+    "natural": "146x150",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "penhor-rural-09-11-2021-10-25.svg",
+    "natural": "163x150",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "rd-icone-modelo-1-24-03-2023-15-59.svg",
+    "natural": "140x150",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "grupo-21558-26-02-2025-09-53.png",
+    "natural": "124x125",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "habitacional-26-02-2025-09-10.png",
+    "natural": "124x120",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "whatsapp.png",
+    "natural": "1520x490",
+    "rendered": "390x126",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "aplicativo.png",
+    "natural": "1520x490",
+    "rendered": "390x126",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "assist-24h-25-10-2022-14-20.jpg",
+    "natural": "336x189",
+    "rendered": "150x84",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "oficinas-29-07-2020-15-19.jpg",
+    "natural": "336x189",
+    "rendered": "150x84",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "corretores-29-07-2020-15-53.jpg",
+    "natural": "336x189",
+    "rendered": "150x84",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "filiais-29-07-2020-15-46.jpg",
+    "natural": "336x189",
+    "rendered": "150x84",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "site-hdi-telefones-uteis-03-02-2020-16-36.png",
+    "natural": "400x400",
+    "rendered": "341x341",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "destaque-historia-09-08-2018-17-22.jpg",
+    "natural": "400x400",
+    "rendered": "341x341",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "x.png",
+    "natural": "20x19",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "ico-auto.svg",
+    "natural": "257x150",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ico-whatsapp.svg",
+    "natural": "800x800",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ico-glass.svg",
+    "natural": "175x150",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ico-house.svg",
+    "natural": "159x150",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ico-whatsapp.svg",
+    "natural": "800x800",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "iconeWhatsapp.png",
+    "natural": "218x219",
+    "rendered": "40x40",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "QRCodeWhatsappHDI.png",
+    "natural": "969x969",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "wp-icon.svg",
+    "natural": "24x24",
+    "rendered": "24x24",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "x.png",
+    "natural": "20x19",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "icon-alerta.svg",
+    "natural": "100x89",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "HDI Seguros",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "25.2px",
+    "family": "HDI-Bold",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Direto ao ponto",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "21.6px",
+    "family": "HDI-Bold",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Prazer, eu sou a Sofia! :)",
+    "color": "rgb(77, 78, 76)",
+    "fontSize": "27px",
+    "family": "HDI-Bold",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Veja também:",
+    "color": "rgb(77, 78, 76)",
+    "fontSize": "22.5px",
+    "family": "HDICond-Bold",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [
+   {
+    "text": "Menu",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "Fechar",
+    "color": "rgb(255, 255, 255)"
+   }
+  ],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "home-quick-access-items",
+    "width": 328,
+    "left": 10
+   },
+   {
+    "sel": "item",
+    "width": 360,
+    "left": -360
+   },
+   {
+    "sel": "item",
+    "width": 360,
+    "left": 0
+   },
+   {
+    "sel": "item",
+    "width": 360,
+    "left": 360
+   },
+   {
+    "sel": "item",
+    "width": 360,
+    "left": 720
+   },
+   {
+    "sel": "item",
+    "width": 360,
+    "left": 1080
+   },
+   {
+    "sel": "item",
+    "width": 360,
+    "left": 1440
+   },
+   {
+    "sel": "item",
+    "width": 360,
+    "left": 1800
+   },
+   {
+    "sel": "item",
+    "width": 360,
+    "left": 2160
+   },
+   {
+    "sel": "item",
+    "width": 360,
+    "left": 2520
+   },
+   {
+    "sel": "item",
+    "width": 360,
+    "left": 2880
+   },
+   {
+    "sel": "item",
+    "width": 360,
+    "left": 3240
+   }
+  ]
+ },
+ "build": {
+  "viewport": 360,
+  "blankRender": false,
+  "mainHeight": 3918,
+  "textLen": 1779,
+  "images": [
+   {
+    "src": "banner-siteinstitucionalmobile-07-11-2025-12-47.png",
+    "natural": "900x768",
+    "rendered": "360x307",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "17fev-banner-institucional-360x421-08-03-2023-10-31.webp",
+    "natural": "360x421",
+    "rendered": "360x421",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "00-banner-site-institucional-mobile-hdi-moto-360x421-27-02-2024-10-36.jpg",
+    "natural": "360x421",
+    "rendered": "360x421",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "00-hdi-auto-perfil-mobile-16-02-2024-17-36.jpg",
+    "natural": "360x421",
+    "rendered": "360x421",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "00-banner-site-institucional-mobile-360x421-v2-27-02-2024-10-30.jpg",
+    "natural": "360x421",
+    "rendered": "360x421",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "rd-banner-institucional-768x900-28-03-2023-16-42.jpg",
+    "natural": "768x900",
+    "rendered": "360x422",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "24fev-banner-institucional-360x4211-09-05-2023-18-01.jpg",
+    "natural": "360x421",
+    "rendered": "360x421",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "hdi-frota-mobile-25-08-2023-15-15.webp",
+    "natural": "360x421",
+    "rendered": "360x421",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ico-assist-24h.svg",
+    "natural": "39x39",
+    "rendered": "36x36",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "grupo-22161-07-11-2025-22-03.png",
+    "natural": "43x42",
+    "rendered": "36x36",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ico-segunda-via-29-07-2020-15-45.svg",
+    "natural": "39x39",
+    "rendered": "36x36",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ico-group-07-05-2025-22-30.svg",
+    "natural": "40x40",
+    "rendered": "36x36",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ico-hdi-digital-03-08-2020-15-57.svg",
+    "natural": "40x34",
+    "rendered": "36x36",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ico-terceiro-29-07-2020-15-24.svg",
+    "natural": "38x38",
+    "rendered": "36x36",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "exclamacao_branco.svg",
+    "natural": "24x24",
+    "rendered": "24x24",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "auto-color-19-07-2018-15-56.svg",
+    "natural": "257x150",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "icone-03-08-2018-13-00.svg",
+    "natural": "159x150",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "seguro-vida-20-11-2020-13-57.svg",
+    "natural": "176x150",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "icone-03-08-2018-14-27.svg",
+    "natural": "215x150",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "marine-28-11-2022-11-37.svg",
+    "natural": "140x150",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "icone-24-07-2018-18-38.svg",
+    "natural": "179x150",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "hdi-imobiliario-empresarial-23-04-2024-11-09-15-07-2024-18-05.svg",
+    "natural": "135x150",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "hdi-imobiliario-residencial-23-04-2024-11-19-15-07-2024-18-30.svg",
+    "natural": "165x150",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "seguro-frota-01-08-03-2021-11-32-12-03-2021-14-37.svg",
+    "natural": "150x150",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "icone-condominio-19-10-2020-17-03.svg",
+    "natural": "146x150",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "penhor-rural-09-11-2021-10-25.svg",
+    "natural": "163x150",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "rd-icone-modelo-1-24-03-2023-15-59.svg",
+    "natural": "140x150",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "grupo-21558-26-02-2025-09-53.png",
+    "natural": "124x125",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "habitacional-26-02-2025-09-10.png",
+    "natural": "124x120",
+    "rendered": "124x124",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "whatsapp.png",
+    "natural": "1520x490",
+    "rendered": "390x126",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "aplicativo.png",
+    "natural": "1520x490",
+    "rendered": "390x126",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "assist-24h-25-10-2022-14-20.jpg",
+    "natural": "336x189",
+    "rendered": "150x84",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "oficinas-29-07-2020-15-19.jpg",
+    "natural": "336x189",
+    "rendered": "150x84",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "corretores-29-07-2020-15-53.jpg",
+    "natural": "336x189",
+    "rendered": "150x84",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "filiais-29-07-2020-15-46.jpg",
+    "natural": "336x189",
+    "rendered": "150x84",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "site-hdi-telefones-uteis-03-02-2020-16-36.png",
+    "natural": "400x400",
+    "rendered": "341x341",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "destaque-historia-09-08-2018-17-22.jpg",
+    "natural": "400x400",
+    "rendered": "341x341",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "wp-icon.svg",
+    "natural": "24x24",
+    "rendered": "24x24",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "iconeWhatsapp.png",
+    "natural": "218x219",
+    "rendered": "40x40",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "QRCodeWhatsappHDI.png",
+    "natural": "969x969",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "x.png",
+    "natural": "20x19",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "ico-auto.svg",
+    "natural": "257x150",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ico-whatsapp.svg",
+    "natural": "800x800",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ico-glass.svg",
+    "natural": "175x150",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ico-house.svg",
+    "natural": "159x150",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ico-whatsapp.svg",
+    "natural": "800x800",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "logo-hdi.png",
+    "natural": "43x43",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "sofia-modal.png",
+    "natural": "451x252",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "HDI Seguros",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "25.2px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Direto ao ponto",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "21.6px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Prazer, eu sou a Sofia! :)",
+    "color": "rgb(77, 78, 76)",
+    "fontSize": "27px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Veja também:",
+    "color": "rgb(77, 78, 76)",
+    "fontSize": "22.5px",
+    "family": "Liberation Sans Narrow",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [
+   {
+    "text": "Menu",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "Fechar",
+    "color": "rgb(255, 255, 255)"
+   }
+  ],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "home-quick-access-items",
+    "width": 328,
+    "left": 10
+   },
+   {
+    "sel": "alerta-fraudes",
+    "width": 360,
+    "left": 0
+   },
+   {
+    "sel": "product",
+    "width": 360,
+    "left": 0
+   },
+   {
+    "sel": "product",
+    "width": 360,
+    "left": 360
+   },
+   {
+    "sel": "product",
+    "width": 360,
+    "left": 720
+   },
+   {
+    "sel": "product",
+    "width": 360,
+    "left": 1080
+   },
+   {
+    "sel": "product",
+    "width": 360,
+    "left": 1440
+   },
+   {
+    "sel": "product",
+    "width": 360,
+    "left": 1800
+   },
+   {
+    "sel": "product",
+    "width": 360,
+    "left": 2160
+   },
+   {
+    "sel": "product",
+    "width": 360,
+    "left": 2520
+   },
+   {
+    "sel": "product",
+    "width": 360,
+    "left": 2880
+   },
+   {
+    "sel": "product",
+    "width": 360,
+    "left": 3240
+   }
+  ]
+ }
+}

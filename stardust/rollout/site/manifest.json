@@ -1,0 +1,23 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/assemble",
+    "writtenAt": "2026-12-17T22:45:47.009Z",
+    "stardustVersion": "0.0.0"
+  },
+  "generatedAt": "2026-12-17T22:45:47.009Z",
+  "host": "https://main--e2ce2855--aemcoder.aem.live",
+  "sitemap": "stardust/rollout/site/sitemap.xml",
+  "robots": "stardust/rollout/site/robots.txt",
+  "fragments": [],
+  "servedSitemap": {
+    "origin": "https://main--e2ce2855--aemcoder.aem.live",
+    "url": "https://main--e2ce2855--aemcoder.aem.live/sitemap.xml",
+    "checkedAt": "2026-12-17T22:45:47.008Z",
+    "match": true,
+    "error": null,
+    "count": 1,
+    "assembled": 1,
+    "extra": [],
+    "missing": []
+  }
+}

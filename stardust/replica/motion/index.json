@@ -1,0 +1,1010 @@
+{
+  "url": "https://www.hdiseguros.com.br/",
+  "width": 1440,
+  "headerTimeline": [
+    {
+      "y": 0,
+      "cls": "",
+      "position": "fixed",
+      "height": "97px",
+      "transform": "none",
+      "transition": "0.2s",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 0,
+      "cls": "",
+      "position": "fixed",
+      "height": "97px",
+      "transform": "none",
+      "transition": "0.2s",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 1200,
+      "cls": "min",
+      "position": "fixed",
+      "height": "50px",
+      "transform": "none",
+      "transition": "0.2s",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 1018,
+      "cls": "min",
+      "position": "fixed",
+      "height": "50px",
+      "transform": "none",
+      "transition": "0.2s",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 2118,
+      "cls": "min",
+      "position": "fixed",
+      "height": "50px",
+      "transform": "none",
+      "transition": "0.2s",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 1200,
+      "cls": "min",
+      "position": "fixed",
+      "height": "50px",
+      "transform": "none",
+      "transition": "0.2s",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 800,
+      "cls": "min",
+      "position": "fixed",
+      "height": "50px",
+      "transform": "none",
+      "transition": "0.2s",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 500,
+      "cls": "min",
+      "position": "fixed",
+      "height": "50px",
+      "transform": "none",
+      "transition": "0.2s",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 300,
+      "cls": "min",
+      "position": "fixed",
+      "height": "50px",
+      "transform": "none",
+      "transition": "0.2s",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 200,
+      "cls": "",
+      "position": "fixed",
+      "height": "97px",
+      "transform": "none",
+      "transition": "0.2s",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 150,
+      "cls": "",
+      "position": "fixed",
+      "height": "97px",
+      "transform": "none",
+      "transition": "0.2s",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 120,
+      "cls": "",
+      "position": "fixed",
+      "height": "97px",
+      "transform": "none",
+      "transition": "0.2s",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 90,
+      "cls": "",
+      "position": "fixed",
+      "height": "97px",
+      "transform": "none",
+      "transition": "0.2s",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 60,
+      "cls": "",
+      "position": "fixed",
+      "height": "97px",
+      "transform": "none",
+      "transition": "0.2s",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 30,
+      "cls": "",
+      "position": "fixed",
+      "height": "97px",
+      "transform": "none",
+      "transition": "0.2s",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 0,
+      "cls": "",
+      "position": "fixed",
+      "height": "97px",
+      "transform": "none",
+      "transition": "0.2s",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    }
+  ],
+  "widgetSamples": [
+    {
+      "sel": ".carousel__dots li:nth-child(2) button",
+      "frames": [
+        {
+          "t": 19260,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": 0,
+          "boxTransform": "none",
+          "dots": []
+        },
+        {
+          "t": 19462.70000000298,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": 0,
+          "boxTransform": "none",
+          "dots": []
+        },
+        {
+          "t": 19665.30000000447,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": 0,
+          "boxTransform": "none",
+          "dots": []
+        },
+        {
+          "t": 19868,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": 0,
+          "boxTransform": "none",
+          "dots": []
+        }
+      ]
+    },
+    {
+      "sel": "#slider-products .slick-next",
+      "frames": [
+        {
+          "t": 20889.70000000298,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": 0,
+          "boxTransform": "matrix(1, 0, 0, 1, 0, -38)",
+          "dots": []
+        },
+        {
+          "t": 21092.60000000149,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": 0,
+          "boxTransform": "matrix(1, 0, 0, 1, 0, -38)",
+          "dots": []
+        },
+        {
+          "t": 21295.30000000447,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": 0,
+          "boxTransform": "matrix(1, 0, 0, 1, 0, -38)",
+          "dots": []
+        },
+        {
+          "t": 21498.60000000149,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": 0,
+          "boxTransform": "matrix(1, 0, 0, 1, 0, -38)",
+          "dots": []
+        }
+      ]
+    },
+    {
+      "sel": "#qrcode-float",
+      "frames": [
+        {
+          "t": 22516.20000000298,
+          "trackTransform": "matrix(1, 0, 0, 1, 0, 0)",
+          "trackTransition": "all",
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        },
+        {
+          "t": 22719.10000000149,
+          "trackTransform": "matrix(1, 0, 0, 1, 0, 0)",
+          "trackTransition": "all",
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        },
+        {
+          "t": 22922.20000000298,
+          "trackTransform": "matrix(1, 0, 0, 1, 0, 0)",
+          "trackTransition": "all",
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        },
+        {
+          "t": 23125,
+          "trackTransform": "matrix(1, 0, 0, 1, 0, 0)",
+          "trackTransition": "all",
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        }
+      ]
+    },
+    {
+      "sel": "#quickAccessModal",
+      "frames": [
+        {
+          "t": 24149.20000000298,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": 0,
+          "boxTransform": "none",
+          "dots": []
+        },
+        {
+          "t": 24352.40000000596,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": 0,
+          "boxTransform": "none",
+          "dots": []
+        },
+        {
+          "t": 24555,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": 0,
+          "boxTransform": "none",
+          "dots": []
+        },
+        {
+          "t": 24757.60000000149,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": 0,
+          "boxTransform": "none",
+          "dots": []
+        }
+      ]
+    },
+    {
+      "sel": "header .menu",
+      "frames": [
+        {
+          "t": 25786.40000000596,
+          "trackTransform": "matrix(1, 0, 0, 1, 0, 0)",
+          "trackTransition": "all",
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        },
+        {
+          "t": 25989,
+          "trackTransform": "matrix(1, 0, 0, 1, 0, 0)",
+          "trackTransition": "all",
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        },
+        {
+          "t": 26192.30000000447,
+          "trackTransform": "matrix(1, 0, 0, 1, 0, 0)",
+          "trackTransition": "all",
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        },
+        {
+          "t": 26396.10000000149,
+          "trackTransform": "matrix(1, 0, 0, 1, 0, 0)",
+          "trackTransition": "all",
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        }
+      ]
+    }
+  ],
+  "hoverSamples": [
+    {
+      "sel": ".home-quick-access-items > a",
+      "changed": [],
+      "before": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(0, 156, 73)",
+          "background": "rgb(0, 145, 68)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "all"
+        },
+        "subs": [
+          {
+            "el": "img.",
+            "transform": "none",
+            "color": "rgb(0, 156, 73)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "all"
+          }
+        ]
+      },
+      "after": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(0, 156, 73)",
+          "background": "rgb(0, 145, 68)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "all"
+        },
+        "subs": [
+          {
+            "el": "img.",
+            "transform": "none",
+            "color": "rgb(0, 156, 73)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "all"
+          }
+        ]
+      }
+    },
+    {
+      "sel": ".home-highlight-service",
+      "changed": [],
+      "before": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(77, 78, 76)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "all"
+        },
+        "subs": [
+          {
+            "el": "a.botao-servicos-assistencia-24h-pt",
+            "transform": "none",
+            "color": "rgb(0, 156, 73)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "all"
+          },
+          {
+            "el": "img.",
+            "transform": "none",
+            "color": "rgb(0, 156, 73)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "0.5s linear"
+          }
+        ]
+      },
+      "after": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(77, 78, 76)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "all"
+        },
+        "subs": [
+          {
+            "el": "a.botao-servicos-assistencia-24h-pt",
+            "transform": "none",
+            "color": "rgb(0, 156, 73)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "all"
+          },
+          {
+            "el": "img.",
+            "transform": "none",
+            "color": "rgb(0, 156, 73)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "0.5s linear"
+          }
+        ]
+      }
+    },
+    {
+      "sel": "#highlights .item .mais",
+      "changed": [],
+      "before": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(0, 156, 73)",
+          "background": "rgb(210, 35, 42)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "all"
+        },
+        "subs": []
+      },
+      "after": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(0, 156, 73)",
+          "background": "rgb(210, 35, 42)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "all"
+        },
+        "subs": []
+      }
+    },
+    {
+      "sel": "#toolbox .button",
+      "changed": [],
+      "before": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(0, 156, 73)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "0.2s"
+        },
+        "subs": []
+      },
+      "after": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(0, 156, 73)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "0.2s"
+        },
+        "subs": []
+      }
+    },
+    {
+      "sel": "#slider-products .slick-next",
+      "changed": [],
+      "before": {
+        "self": {
+          "transform": "matrix(1, 0, 0, 1, 0, -38)",
+          "color": "rgba(0, 0, 0, 0)",
+          "background": "rgb(175, 175, 175)",
+          "boxShadow": "none",
+          "opacity": "0.4",
+          "transition": "0.2s"
+        },
+        "subs": []
+      },
+      "after": {
+        "self": {
+          "transform": "matrix(1, 0, 0, 1, 0, -38)",
+          "color": "rgba(0, 0, 0, 0)",
+          "background": "rgb(175, 175, 175)",
+          "boxShadow": "none",
+          "opacity": "0.4",
+          "transition": "0.2s"
+        },
+        "subs": []
+      }
+    },
+    {
+      "sel": "header .menu",
+      "changed": [],
+      "before": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(77, 78, 76)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "0.2s"
+        },
+        "subs": []
+      },
+      "after": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(77, 78, 76)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "0.2s"
+        },
+        "subs": []
+      }
+    },
+    {
+      "sel": "footer a",
+      "changed": [],
+      "before": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(0, 156, 73)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "0.2s"
+        },
+        "subs": [
+          {
+            "el": "img.",
+            "transform": "none",
+            "color": "rgb(255, 255, 255)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "all"
+          }
+        ]
+      },
+      "after": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(0, 156, 73)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "0.2s"
+        },
+        "subs": [
+          {
+            "el": "img.",
+            "transform": "none",
+            "color": "rgb(255, 255, 255)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "all"
+          }
+        ]
+      }
+    },
+    {
+      "sel": ".slider .item.product h4 a",
+      "changed": [],
+      "before": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(77, 78, 76)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "all"
+        },
+        "subs": []
+      },
+      "after": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(77, 78, 76)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "all"
+        },
+        "subs": []
+      }
+    }
+  ],
+  "media": {
+    "videos": [],
+    "idleClassMutations": [],
+    "idleClassMutationCount": 0
+  },
+  "events": {
+    "animations": [],
+    "transitions": [
+      {
+        "prop": "width",
+        "el": "html.js.sizes.customelements > body.none > header.min",
+        "y": 400,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "height",
+        "el": "html.js.sizes.customelements > body.none > header.min",
+        "y": 400,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "width",
+        "el": "html.js.sizes.customelements > body.none > header.min > div.menu.open > span.line",
+        "y": 400,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html.js.sizes.customelements > body.none > header.min > div.menu.open > span.line",
+        "y": 400,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "bottom",
+        "el": "html.js.sizes.customelements > body.none > header.min > div.menu.open > span.line",
+        "y": 400,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html.js.sizes.customelements > body.none > header.min > div.menu.open > span.line",
+        "y": 400,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "width",
+        "el": "html.js.sizes.customelements > body.none > header",
+        "y": 200,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "height",
+        "el": "html.js.sizes.customelements > body.none > header",
+        "y": 200,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "width",
+        "el": "html.js.sizes.customelements > body.none > header > div.menu.open > span.line",
+        "y": 200,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html.js.sizes.customelements > body.none > header > div.menu.open > span.line",
+        "y": 200,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "bottom",
+        "el": "html.js.sizes.customelements > body.none > header > div.menu.open > span.line",
+        "y": 200,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html.js.sizes.customelements > body.none > header > div.menu.open > span.line",
+        "y": 200,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "opacity",
+        "el": "div.home-container > section.carousel.home-banner.slick-initialized > div.slick-list.draggable > div.slick-track > div.slick-slide",
+        "y": 44,
+        "dur": "0.5s"
+      },
+      {
+        "prop": "opacity",
+        "el": "div.home-container > section.carousel.home-banner.slick-initialized > div.slick-list.draggable > div.slick-track > div.slick-slide.slick-current.slick-active",
+        "y": 44,
+        "dur": "0.5s"
+      },
+      {
+        "prop": "width",
+        "el": "html.js.sizes.customelements > body.none > header.min",
+        "y": 372,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "height",
+        "el": "html.js.sizes.customelements > body.none > header.min",
+        "y": 372,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "width",
+        "el": "html.js.sizes.customelements > body.none > header.min > div.menu.open > span.line",
+        "y": 372,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html.js.sizes.customelements > body.none > header.min > div.menu.open > span.line",
+        "y": 372,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "bottom",
+        "el": "html.js.sizes.customelements > body.none > header.min > div.menu.open > span.line",
+        "y": 372,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html.js.sizes.customelements > body.none > header.min > div.menu.open > span.line",
+        "y": 372,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "transform",
+        "el": "section > div.container-full > div.slider.slick-initialized.slick-slider > div.slick-list.draggable > div.slick-track",
+        "y": 372,
+        "dur": "0.5s"
+      },
+      {
+        "prop": "width",
+        "el": "html.js.sizes.customelements > body.none > header",
+        "y": 0,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "height",
+        "el": "html.js.sizes.customelements > body.none > header",
+        "y": 0,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "width",
+        "el": "html.js.sizes.customelements > body.none > header > div.menu.open > span.line",
+        "y": 0,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html.js.sizes.customelements > body.none > header > div.menu.open > span.line",
+        "y": 0,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "bottom",
+        "el": "html.js.sizes.customelements > body.none > header > div.menu.open > span.line",
+        "y": 0,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html.js.sizes.customelements > body.none > header > div.menu.open > span.line",
+        "y": 0,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "opacity",
+        "el": "html.js.sizes.customelements > body.none.lock > header > div.menu.close > span.label.open",
+        "y": 0,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "background-color",
+        "el": "html.js.sizes.customelements > body.none.lock > header > div.menu.close > span.line",
+        "y": 0,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "opacity",
+        "el": "html.js.sizes.customelements > body.none.lock > header > div.menu.close > span.label.close",
+        "y": 0,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "transform",
+        "el": "html.js.sizes.customelements > body.none.lock > header > div.menu.close > span.line",
+        "y": 0,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "bottom",
+        "el": "html.js.sizes.customelements > body.none.lock > header > div.menu.close > span.line",
+        "y": 0,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "transform",
+        "el": "html.js.sizes.customelements > body.none.lock > header > div.menu.close > span.line",
+        "y": 0,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html.js.sizes.customelements > body.none.lock > header > div.menu.close > span.line",
+        "y": 0,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "width",
+        "el": "html.js.sizes.customelements > body.none.lock > header.min",
+        "y": 1511,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "height",
+        "el": "html.js.sizes.customelements > body.none.lock > header.min",
+        "y": 1511,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "width",
+        "el": "html.js.sizes.customelements > body.none.lock > header.min > div.menu.close > span.line",
+        "y": 1511,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html.js.sizes.customelements > body.none.lock > header.min > div.menu.close > span.line",
+        "y": 1511,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "background-color",
+        "el": "div.modal > div.modal-content > div.modal-columns > div.modal-column > a.column-button.whatsapp-button",
+        "y": 2118,
+        "dur": "0.2s"
+      }
+    ],
+    "classMutations": [
+      {
+        "added": [
+          "min"
+        ],
+        "el": "html.js.sizes.customelements > body.none > header.min",
+        "y": 400
+      },
+      {
+        "added": [
+          "slick-current",
+          "slick-active"
+        ],
+        "el": "div.home-container > section.carousel.home-banner.slick-initialized > div.slick-list.draggable > div.slick-track > div.slick-slide.slick-current.slick-active",
+        "y": 44
+      },
+      {
+        "added": [
+          "slick-active"
+        ],
+        "el": "div.home-container > section.carousel.home-banner.slick-initialized > div.slick-list.draggable > div.slick-track > div.slick-slide.slick-current.slick-active",
+        "y": 44
+      },
+      {
+        "added": [
+          "slick-active"
+        ],
+        "el": "section > div.home-container > section.carousel.home-banner.slick-initialized > ul.carousel__dots > li.slick-active",
+        "y": 44
+      },
+      {
+        "added": [
+          "min"
+        ],
+        "el": "html.js.sizes.customelements > body.none > header.min",
+        "y": 372
+      },
+      {
+        "added": [
+          "slick-current"
+        ],
+        "el": "div.container-full > div.slider.slick-initialized.slick-slider > div.slick-list.draggable > div.slick-track > div.slick-slide.slick-current.slick-active",
+        "y": 372
+      },
+      {
+        "added": [
+          "slick-current",
+          "slick-active"
+        ],
+        "el": "div.container-full > div.slider.slick-initialized.slick-slider > div.slick-list.draggable > div.slick-track > div.slick-slide.slick-current.slick-active",
+        "y": 372
+      },
+      {
+        "added": [
+          "slick-active"
+        ],
+        "el": "div.container-full > div.slider.slick-initialized.slick-slider > div.slick-list.draggable > div.slick-track > div.slick-slide.slick-current.slick-active",
+        "y": 372
+      },
+      {
+        "added": [
+          "slick-active"
+        ],
+        "el": "div.container-full > div.slider.slick-initialized.slick-slider > div.slick-list.draggable > div.slick-track > div.slick-slide.slick-active",
+        "y": 372
+      },
+      {
+        "added": [
+          "slick-active"
+        ],
+        "el": "div.container-full > div.slider.slick-initialized.slick-slider > div.slick-list.draggable > div.slick-track > div.slick-slide.slick-active",
+        "y": 372
+      },
+      {
+        "added": [
+          "slick-active"
+        ],
+        "el": "div.container-full > div.slider.slick-initialized.slick-slider > div.slick-list.draggable > div.slick-track > div.slick-slide.slick-active",
+        "y": 372
+      },
+      {
+        "added": [
+          "close"
+        ],
+        "el": "html.js.sizes.customelements > body.none.lock > header > div.menu.close",
+        "y": 0
+      },
+      {
+        "added": [
+          "close"
+        ],
+        "el": "html.js.sizes.customelements > body.none.lock > header > div.menu.close",
+        "y": 0
+      },
+      {
+        "added": [
+          "lock"
+        ],
+        "el": "html.js.sizes.customelements > body.none.lock",
+        "y": 0
+      },
+      {
+        "added": [
+          "min"
+        ],
+        "el": "html.js.sizes.customelements > body.none.lock > header.min",
+        "y": 1511
+      }
+    ]
+  }
+}

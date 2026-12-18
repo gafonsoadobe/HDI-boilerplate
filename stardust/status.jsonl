@@ -1,0 +1,44 @@
+{"ts":"2026-12-17T21:33:39Z","skill":"stardust:replica","phase":"extract","event":"start","detail":"bounded-single extract of https://www.hdiseguros.com.br/ (--single --dynamics)"}
+{"ts":"2026-12-17T21:35:21Z","skill":"stardust:replica","phase":"extract","event":"end","detail":"1/1 live (index, 200, playwright); type landing; dynamics reach 0 endpoints/0 search/0 hydrated; AdOpt CMP present"}
+{"ts":"2026-12-17T21:35:32Z","skill":"stardust:replica","phase":"preserve-direction","event":"start","detail":"bounded-single promotion branch, register, dynamics surface"}
+{"ts":"2026-12-17T21:39:21Z","skill":"stardust:replica","phase":"preserve-direction","event":"end","detail":"bounded-single; register empty; dynamics 22 findings → 16 curated rows (0 undecided); martech contract: AdOpt CMP + GTM route, all disabled"}
+{"ts":"2026-12-17T21:39:35Z","skill":"stardust:replica","phase":"recreate","event":"start","detail":"archetype index (landing) at 1440,360"}
+{"ts":"2026-12-17T22:09:03Z","skill":"stardust:replica","phase":"recreate","event":"end","detail":"index (landing) prototype authored; source-spec compare 0 @1440 (360: hero autoplay band unmeasured by spec, else 0); design/ synthesized bounded-single, validate exit 0; fonts self-hosted (R-01 deferred licensing)"}
+{"ts":"2026-12-17T22:09:03Z","skill":"stardust:replica","phase":"source-fidelity-gate","event":"start","detail":"index 1440,360 (rounds run inside recreate)"}
+{"ts":"2026-12-17T22:09:03Z","skill":"stardust:replica","phase":"source-fidelity-gate","event":"end","detail":"index 1440: px 0.38% Δh0 content 0🔴 vdiff 0 clip0 crops 0.11/0.00%; 360: px 1.00% Δh0 content 0🔴 vdiff 0 clip0 crops 0/0%; cap measured PASS @1920; motion 13 parity/0 missing; residual: header contract not recordable (Akamai 403, no stealth) — accept-residual after 4 rounds"}
+{"ts":"2026-12-17T22:09:20Z","skill":"stardust:replica","phase":"handoff","event":"start","detail":"migrate → deploy → rollout for index (single page, publish)"}
+{"ts":"2026-12-17T22:10:00Z","skill":"stardust:migrate","phase":"plan","event":"start","detail":"single page index (approved archetype)"}
+{"ts":"2026-12-17T22:10:00Z","skill":"stardust:migrate","phase":"plan","event":"end","detail":"1 page: index (approved, branch A), no siblings"}
+{"ts":"2026-12-17T22:10:00Z","skill":"stardust:migrate","phase":"render","event":"start","detail":"index"}
+{"ts":"2026-12-17T22:10:18Z","skill":"stardust:migrate","phase":"render","event":"end","detail":"rendered 1 (index)"}
+{"ts":"2026-12-17T22:10:18Z","skill":"stardust:migrate","phase":"state-and-report","event":"start"}
+{"ts":"2026-12-17T22:10:18Z","skill":"stardust:migrate","phase":"state-and-report","event":"end","detail":"1/1 migrated"}
+{"ts":"2026-12-17T22:10:25Z","skill":"stardust:rollout","phase":"A-inventory","event":"start"}
+{"ts":"2026-12-17T22:10:30Z","skill":"stardust:rollout","phase":"A-inventory","event":"end","detail":"1 page, 1 template","artifact":"stardust/rollout/coverage/pages.json"}
+{"ts":"2026-12-17T22:10:30Z","skill":"stardust:rollout","phase":"B-block","event":"start"}
+{"ts":"2026-12-17T22:10:35Z","skill":"stardust:rollout","phase":"B-block","event":"end","detail":"7 blocks, 1 page"}
+{"ts":"2026-12-17T22:10:35Z","skill":"stardust:rollout","phase":"B2-dynamic","event":"start"}
+{"ts":"2026-12-17T22:10:39Z","skill":"stardust:rollout","phase":"B2-dynamic","event":"end","detail":"22 findings, 0 new, 4 delivered, 0 host-bound; all rows dispositioned"}
+{"ts":"2026-12-17T22:10:53Z","skill":"stardust:rollout","phase":"C-deliver","event":"start","detail":"units: foundation, archetype index, cluster landing, gate-all, final"}
+{"ts":"2026-12-17T22:20:40Z","skill":"stardust:dynamics","phase":"implement","event":"start","detail":"martech scaffold (all parts disabled)"}
+{"ts":"2026-12-17T22:45:22Z","skill":"stardust:rollout","phase":"C-deliver","event":"end","detail":"1/1 page live; units foundation, archetype-index, cluster-landing, gate-all, final done; published gate 1440 1.3% / 360 4.8% PASS"}
+{"ts":"2026-12-17T22:45:25Z","skill":"stardust:rollout","phase":"D-site","event":"start"}
+{"ts":"2026-12-17T22:46:07Z","skill":"stardust:rollout","phase":"D-site","event":"end","detail":"sitemap served 1 = assembled 1; redirects sheet live (0 rows); / 200; DA library published"}
+{"ts":"2026-12-17T22:46:07Z","skill":"stardust:rollout","phase":"D2-dynamic","event":"start"}
+{"ts":"2026-12-17T22:46:25Z","skill":"stardust:dynamics","phase":"verify","event":"start","detail":"dynamics-check on main--e2ce2855--aemcoder.aem.live"}
+{"ts":"2026-12-17T22:47:16Z","skill":"stardust:rollout","phase":"E2-link-audit","event":"start"}
+{"ts":"2026-12-17T22:48:10Z","skill":"stardust:rollout","phase":"E2-link-audit","event":"end","detail":"79 hrefs; 20 source-relative internal targets repointed to the source (scope extension, direction.md); 0 internal 404; 13 external targets bot-walled/unanswered from this network (verbatim source hrefs)"}
+{"ts":"2026-12-17T22:48:10Z","skill":"stardust:rollout","phase":"E-full-site","event":"start"}
+{"ts":"2026-12-17T22:48:58Z","skill":"stardust:rollout","phase":"E-full-site","event":"end","detail":"1/1 verified; render check ok (appear, 0 errors, 0 broken images, carousel advances); gate-all 1/1 PASS"}
+{"ts":"2026-12-17T22:48:58Z","skill":"stardust:rollout","phase":"F-optimize","event":"start"}
+{"ts":"2026-12-17T22:49:03Z","skill":"stardust:rollout","phase":"F-optimize","event":"end","detail":"open P1 0, P2 1 (no JSON-LD), gate pass"}
+{"ts":"2026-12-17T22:49:03Z","skill":"stardust:rollout","phase":"G-aem","event":"start"}
+{"ts":"2026-12-17T22:49:08Z","skill":"stardust:rollout","phase":"G-aem","event":"end","detail":"1 candidate (P2 jsonld), manual; nothing applied"}
+{"ts":"2026-12-17T22:54:59Z","skill":"stardust:dynamics","phase":"implement","event":"end","detail":"martech scaffold off; carousel, overlay, dialogs, chat UI, widgets delivered"}
+{"ts":"2026-12-17T22:55:00Z","skill":"stardust:dynamics","phase":"verify","event":"end","detail":"parity 8/8 on preview; live 6/8 until the aem.live CDN's stale Origin-variant of the block JS expires (max-age 7200) — re-run after ~00:50Z"}
+{"ts":"2026-12-17T22:55:00Z","skill":"stardust:rollout","phase":"D2-dynamic","event":"end","detail":"7 features, 8 checks; preview 8/8; live re-check pending CDN expiry"}
+{"ts":"2026-12-17T22:55:00Z","skill":"stardust:rollout","phase":"H-report","event":"start"}
+{"ts":"2026-12-17T22:55:30Z","skill":"stardust:rollout","phase":"H-report","event":"end","detail":"1/1 verified; P1 0 / P2 1; pixel tables 1/1 PASS; report.md + learnings.md","artifact":"stardust/rollout/report.md"}
+{"ts":"2026-12-17T22:55:30Z","skill":"stardust:rollout","phase":"I-dashboard","event":"start"}
+{"ts":"2026-12-17T22:55:35Z","skill":"stardust:rollout","phase":"I-dashboard","event":"end","artifact":"stardust/rollout/dashboard/index.html"}
+{"ts":"2026-12-17T22:56:24Z","skill":"stardust:replica","phase":"handoff","event":"end","detail":"index live on aem.live; gate-all 1/1 PASS (1440 1.3%, 360 4.8%); martech shipped disabled; dynamics 8/8 preview, 6/8 live pending CDN expiry (~00:50Z); done-check complete"}

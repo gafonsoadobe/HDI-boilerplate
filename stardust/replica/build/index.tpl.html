@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HDI SEGUROS</title>
+  <meta name="description" content="A HDI oferece seguros de carro, moto, residencial, empresarial, vida e diversos outros para garantir a sua tranquilidade e da sua empresa.">
+  <link rel="preload" href="assets/fonts/hdisans-regular-web.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="assets/fonts/hdisans-bold-web.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="assets/fonts/hdisanscond-regular-web.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="assets/fonts/hdisanscond-bold-web.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="index-proposed.css">
+</head>
+<body>
+  <div id="accessibility">
+    <div class="container">
+      <ul class="social">
+        <li><a href="https://www.facebook.com/HDISegurosBrasil" title="Facebook" target="_blank"><i class="fab fa-facebook-f" aria-hidden="true"></i><span>Facebook</span></a></li>
+        <li><a href="https://twitter.com/HDISegurosBr" target="_blank" title="Twitter"><i class="fab fa-twitter" aria-hidden="true"></i><span>Twitter</span></a></li>
+        <li><a href="https://www.instagram.com/hdisegurosbr/" target="_blank" title="Instagram"><i class="fab fa-instagram" aria-hidden="true"></i><span>Instagram</span></a></li>
+        <li><a href="https://www.linkedin.com/company/grupo-hdi-brasil/" target="_blank" title="LinkedIn"><i class="fab fa-linkedin-in" aria-hidden="true"></i><span>LinkedIn</span></a></li>
+        <li><a href="https://www.youtube.com/user/HDISegurosBrasil" target="_blank" title="YouTube"><i class="fab fa-youtube" aria-hidden="true"></i><span>YouTube</span></a></li>
+        <li><a href="https://open.spotify.com/user/hdi-seguros" target="_blank" title="Spotify"><i class="fab fa-spotify" aria-hidden="true"></i><span>Spotify</span></a></li>
+      </ul>
+      <div class="option">
+        <strong class="hidden-xs">Contraste:</strong>
+        <span class="contrast a selected"></span>
+        <span class="contrast b"></span>
+        <span class="contrast c"></span>
+      </div>
+      <div class="option">
+        <strong class="hidden-xs">Tamanho do texto:</strong>
+        <span class="text">+</span>
+        <span class="text selected">-</span>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <p class="site-header__logo" title="HDI Seguros - Voltar para a home"><a href="/">HDI Seguros</a></p>
+    <button class="site-header__menu open" type="button" title="Abrir o Menu" aria-expanded="false" aria-controls="site-nav">
+      <span class="label open">Menu</span>
+      <span class="label close">Fechar</span>
+      <span class="line"></span>
+    </button>
+  </header>
+
+  <nav id="site-nav" class="site-nav" aria-label="Menu">
+    <ul class="social">
+      <li><a href="https://www.facebook.com/HDISegurosBrasil" title="Facebook" target="_blank"><i class="fab fa-facebook-f" aria-hidden="true"></i><span>Facebook</span></a></li>
+      <li><a href="https://twitter.com/HDISegurosBr" target="_blank" title="Twitter"><i class="fab fa-twitter" aria-hidden="true"></i><span>Twitter</span></a></li>
+      <li><a href="https://www.instagram.com/hdisegurosbr/" target="_blank" title="Instagram"><i class="fab fa-instagram" aria-hidden="true"></i><span>Instagram</span></a></li>
+      <li><a href="https://www.linkedin.com/company/grupo-hdi-brasil/" target="_blank" title="LinkedIn"><i class="fab fa-linkedin-in" aria-hidden="true"></i><span>LinkedIn</span></a></li>
+      <li><a href="https://www.youtube.com/user/HDISegurosBrasil" target="_blank" title="YouTube"><i class="fab fa-youtube" aria-hidden="true"></i><span>YouTube</span></a></li>
+    </ul>
+    <div id="searchbox">
+      <form action="https://www.hdiseguros.com.br/busca" role="search">
+        <div class="search-console">
+          <input type="text" placeholder="Digite aqui o que deseja buscar" name="q" aria-label="Buscar">
+          <button type="submit" class="button">Buscar</button>
+        </div>
+      </form>
+    </div>
+    {{NAVBOX}}
+  </nav>
+
+  <main id="main">
+    <div class="home-container">
+      <section class="hero" aria-roledescription="carousel">
+        <ul class="hero__slides">
+{{SLIDES}}
+        </ul>
+        <ul class="hero__dots">
+{{DOTS}}
+        </ul>
+      </section>
+      <section class="home-quick-access">
+        <h1>HDI Seguros</h1>
+        <h3>Direto ao ponto</h3>
+        <div class="home-quick-access-items">
+          <a title="Acionar Seguro" class="botao-acionar-seguro-pt" id="quickAccessModal" role="button" tabindex="0" aria-haspopup="dialog" aria-controls="acionar-seguro">
+            <div class="home-quick-access-item"><img src="assets/hdi/img/quickAccess/ico-assist-24h.svg" alt="Acionar Seguro"><p class="home-quick-access-title">Abrir Assistência 24h</p></div>
+          </a>
+          <a href="https://avisodesinistro.hdi.com.br/" target="_blank" title="Avisar um Sinistro">
+            <div class="home-quick-access-item"><img src="assets/hdi/uploads/home/destaques_acesso_rapido/grupo-22161-07-11-2025-22-03.png" alt="Aviso de Sinistro"><p class="home-quick-access-title">Avisar um Sinistro</p></div>
+          </a>
+          <a class="botao-direto-2-via-pt" href="https://www.hdi.com.br/segurado/v2/portalDoSegurado/login" target="_blank" title="Emitir 2ª via de boleto">
+            <div class="home-quick-access-item"><img src="assets/hdi/uploads/home/destaques_acesso_rapido/ico-segunda-via-29-07-2020-15-45.svg" alt="2ª via de boleto"><p class="home-quick-access-title">Emitir 2ª via de boleto</p></div>
+          </a>
+          <a class="botao-portal-do-segurado-pt" href="https://www.hdi.com.br/segurado/v2/portalDoSegurado/login" target="_blank" title="Portal do Segurado">
+            <div class="home-quick-access-item"><img src="assets/hdi/uploads/home/destaques_acesso_rapido/ico-group-07-05-2025-22-30.svg" alt="Portal do Segurado"><p class="home-quick-access-title">Portal do Segurado</p></div>
+          </a>
+          <a class="botao-direto-hdi-digital-pt" href="http://www.hdi.com.br/hdidigital" target="_blank" title="Portal do Corretor">
+            <div class="home-quick-access-item"><img src="assets/hdi/uploads/home/destaques_acesso_rapido/ico-hdi-digital-03-08-2020-15-57.svg" alt="HDI Digital"><p class="home-quick-access-title">Portal do Corretor</p></div>
+          </a>
+          <a class="botao-direto-portal-terceiro-pt" href="https://www.hdi.com.br/terceiro/cadastrar" target="_blank" title="Portal do Terceiro">
+            <div class="home-quick-access-item"><img src="assets/hdi/uploads/home/destaques_acesso_rapido/ico-terceiro-29-07-2020-15-24.svg" alt="Portal do Terceiro"><p class="home-quick-access-title">Portal do Terceiro</p></div>
+          </a>
+        </div>
+      </section>
+    </div>
+
+    <section class="alerta-fraudes">
+      <p class="fraudes"><img src="assets/hdi/img/popup/exclamacao_branco.svg" alt="Ícone de Alerta"> <strong>Fique atento a Golpes!</strong> Não solicitamos dados ou enviamos cobrança por Whatsapp. Clique em <a href="/grupo-hdi/fraudes">Saiba mais</a>.</p>
+    </section>
+
+    <section id="products" class="products">
+      <button class="products__arrow products__arrow--prev" type="button" aria-label="Previous">Previous</button>
+      <div class="products__viewport">
+        <ul class="products__track">
+{{PRODUCTS}}
+        </ul>
+      </div>
+      <button class="products__arrow products__arrow--next" type="button" aria-label="Next">Next</button>
+    </section>
+
+    <section id="resources" class="resources">
+      <div class="resources__item">
+        <img src="assets/hdi/img/banners/whatsapp.png" alt="Whatsapp HDI Seguros">
+        <a class="resources__hit resources__hit--whatsapp" href="https://api.whatsapp.com/send/?phone=%2B5511995248188&amp;text&amp;type=phone_number&amp;app_absent=0" target="_blank"></a>
+      </div>
+      <div class="resources__item">
+        <img src="assets/hdi/img/banners/aplicativo.png" alt="Aplicativo HDI Seguros">
+        <a class="resources__hit resources__hit--play" href="https://play.google.com/store/apps/details?id=com.hdi.segurado&amp;hl=pt_BR" target="_blank"></a>
+        <a class="resources__hit resources__hit--apple" href="https://itunes.apple.com/us/app/hdi-segurado/id1170248571?mt=8" target="_blank"></a>
+      </div>
+    </section>
+
+    <section id="toolbox" class="toolbox">
+      <div class="container toolbox__grid">
+        <div class="toolbox__sofia">
+        <div id="sofia" class="sofia">
+          <div class="float">
+            <h3>Prazer, eu sou a <span>Sofia! :)</span></h3>
+            <p>Estou aqui para te ajudar no que você precisar. Para falar comigo, clique no botão abaixo.</p>
+            <a href="#" class="button lg GA-Ativacao_Sofia_iniciar-HOME" data-sofia="true">Iniciar Chat</a>
+          </div>
+        </div>
+        </div>
+        <div class="safe toolbox__portal">
+          <h4>Portal do Segurado</h4>
+          <p>No Portal do Segurado HDI você tem todas as suas informações e dados em um só lugar. Apólice, serviços contratados, dados pessoais e muito mais!</p>
+          <a class="button white GA-Portal_Segurado" href="https://www.hdi.com.br/segurado/v2/portalDoSegurado/login" target="_blank">Clique e acesse</a>
+        </div>
+        <div class="safe toolbox__links">
+          <h4>Acesso rápido</h4>
+          <ul class="list-links">
+            <li><a href="https://www.yelumseguros.com.br/Pages/corretor/seja-nosso-parceiro.aspx?tpc=1" class="GA-cadastro-de-corretores ga-acessos-rapidos">Cadastro de corretores</a></li>
+            <li><a href="https://avisodesinistro.hdi.com.br/" class="GA-sinistro-segurado ga-acessos-rapidos">Sinistro - Segurado</a></li>
+            <li><a href="/servicos/portal-do-terceiro" class="GA-sinistro-terceiro ga-acessos-rapidos">Sinistro - Terceiro</a></li>
+            <li><a href="http://www.hdi.com.br/hdidigital" class="GA-portal-do-corretor ga-acessos-rapidos">Portal do Corretor</a></li>
+            <li><a href="https://www.hdi.com.br/hdi_intranet/login_form/" class="GA-portal-do-colaborador ga-acessos-rapidos">Portal do Colaborador</a></li>
+            <li><a href="http://www.hdi.com.br/hdiprestador" class="GA-portal-de-servicos ga-acessos-rapidos">Portal de Serviços</a></li>
+            <li><a href="https://www.hdi.com.br/citnet/Index.asp" class="GA-citnet ga-acessos-rapidos">CitNet</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="highlights" class="highlights">
+      <div class="container">
+        <div class="safe">
+          <ul class="services">
+            <li class="home-highlight-service"><a href="/servicos/assistencia-24h" title="Assistência 24h" class="botao-servicos-assistencia-24h-pt"><div class="home-highlight-service--img"><img src="assets/hdi/uploads/home/destaques-servicos/assist-24h-25-10-2022-14-20.jpg" alt="Assistência 24h"></div><p class="home-highlight-service-title">Assistência 24h</p></a></li>
+            <li class="home-highlight-service"><a href="/servicos/oficinas-referenciadas" title="Oficinas" class="botao-servicos-oficinas-pt"><div class="home-highlight-service--img"><img src="assets/hdi/uploads/home/destaques-servicos/oficinas-29-07-2020-15-19.jpg" alt="Oficinas"></div><p class="home-highlight-service-title">Oficinas</p></a></li>
+            <li class="home-highlight-service"><a href="/servicos/corretores" title="Corretores" class="botao-servicos-corretores-pt"><div class="home-highlight-service--img"><img src="assets/hdi/uploads/home/destaques-servicos/corretores-29-07-2020-15-53.jpg" alt="Corretores"></div><p class="home-highlight-service-title">Corretores</p></a></li>
+            <li class="home-highlight-service"><a href="/servicos/filiais" title="Filiais" class="botao-servicos-filiais-pt"><div class="home-highlight-service--img"><img src="assets/hdi/uploads/home/destaques-servicos/filiais-29-07-2020-15-46.jpg" alt="Filiais"></div><p class="home-highlight-service-title">Filiais</p></a></li>
+          </ul>
+          <h3 class="home-see-too">Veja também:</h3>
+          <ul class="see-too">
+            <li>
+              <div class="item">
+              <div class="thumb"><a href="/contato/telefones-uteis" title="Telefones Úteis"><img src="assets/hdi/uploads/home/destaques/site-hdi-telefones-uteis-03-02-2020-16-36.png" alt="Telefones úteis"></a></div>
+              <div class="box"><h5><a href="/contato/telefones-uteis" title="Telefones Úteis">Telefones Úteis</a></h5><p>Estamos prontos para te auxiliar no que for preciso.</p></div>
+              <a href="/contato/telefones-uteis" title="Telefones Úteis" class="mais">Saiba mais</a>
+              </div>
+            </li>
+            <li>
+              <div class="item">
+              <div class="thumb"><a href="/grupo-hdi/nossa-historia" title="Conheça o Grupo HDI"><img src="assets/hdi/uploads/home/destaques/destaque-historia-09-08-2018-17-22.jpg" alt="Foto: Fachada da sede da HDI na Alemanha"></a></div>
+              <div class="box"><h5><a href="/grupo-hdi/nossa-historia" title="Conheça o Grupo HDI">Conheça o Grupo HDI</a></h5><p>Mais de 60 filiais e escritórios no Brasil.</p></div>
+              <a href="/grupo-hdi/nossa-historia" title="Conheça o Grupo HDI" class="mais">Saiba mais</a>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__grid">
+      <div class="site-footer__brand">
+        <h2 class="logo">HDI Seguros</h2>
+        <div>
+          <p>HDI Seguros - Todos os direitos reservados</p>
+          <p>Nosso WhatsApp (11) 99524-8188</p>
+          <p><a href="https://api.whatsapp.com/send/?phone=%2B5511995248188&amp;text&amp;type=phone_number&amp;app_absent=0" class="button" target="_blank"><img src="assets/hdi/img/icons/redes-sociais/wp-icon.svg" alt=""> FALE COM A GENTE!</a></p>
+        </div>
+      </div>
+      <div class="site-footer__links">
+        <p><a href="/politica-de-privacidade">Política de Privacidade</a> <a href="/mapa-do-site">Mapa do site</a><a href="/contato/trabalhe-conosco">Trabalhe Conosco</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <div id="qrcode-float" role="button" tabindex="0" aria-label="WhatsApp" aria-controls="qrcode-expanded" aria-expanded="false"><img src="assets/hdi/img/banners/iconeWhatsapp.png" alt=""></div>
+  <div id="qrcode-expanded" hidden>
+    <button id="qrcode-close" type="button" aria-label="Fechar"><span>×</span></button>
+    <div class="qrcode-content">
+      <div class="qrcode-text">
+        <span class="qrcode-text-title">WhatsApp!</span><br>
+        <span>Aqui tem, <strong>Assistência 24h</strong><br>e muito mais...</span><br>
+        <span class="qrcode-text-phone"><i class="fab fa-whatsapp" aria-hidden="true"></i> 11 99524-8188</span><br>
+        <a class="qrcode-cta" href="https://api.whatsapp.com/send/?phone=%2B5511995248188&amp;text&amp;type=phone_number&amp;app_absent=0" target="_blank">FALE COM A GENTE!</a>
+      </div>
+      <div class="qrcode-image"><img src="assets/hdi/img/banners/QRCodeWhatsappHDI.png" alt="QR Code WhatsApp"></div>
+    </div>
+  </div>
+
+  <div class="modal-layer quickAccess" id="acionar-seguro" role="dialog" aria-modal="true" aria-labelledby="qa-title" hidden>
+    <div class="overlay" data-close></div>
+    <div class="modal">
+      <button class="modal-close" type="button" data-close aria-label="Fechar"><img src="assets/hdi/img/popup/x.png" alt=""></button>
+      <div class="modal-content">
+        <h2 class="modal-header-title" id="qa-title">Como quer acionar o seu seguro?</h2>
+        <div class="modal-columns">
+          <div class="modal-column">
+            <img src="assets/hdi/img/quickAccess/ico-auto.svg" alt="" class="modal-icon">
+            <h3 class="column-title">Assistência Auto</h3>
+            <p class="column-description">Solicite um serviço para o seu veículo como guincho, mecânico, reparo de vidros ou pneus, e muito mais.</p>
+            <a target="_blank" href="https://autoatendimento.facil24h.com.br/Acesso?ClienteInstitucional=377" class="column-button">Solicitar Assistência</a>
+            <a href="https://api.whatsapp.com/send?phone=551155020700&amp;text=&amp;source=&amp;data=&amp;app_absent=" class="column-button whatsapp-button" target="_blank"><img src="assets/hdi/img/quickAccess/ico-whatsapp.svg" alt="WhatsApp" class="whatsapp-icon"> Solicitar Assistência via WhatsApp</a>
+          </div>
+          <div class="modal-column">
+            <img src="assets/hdi/img/quickAccess/ico-glass.svg" alt="" class="modal-icon">
+            <h3 class="column-title">Assistência Vidros</h3>
+            <p class="column-description">Encontre assistência para vidros, faróis, lanternas, retrovisores e reparos abaixo da franquia para o seu veículo.</p>
+            <a target="_blank" href="https://www.abraseuatendimento.com.br/#/hdi/menu-atendimento" class="column-button">Solicitar Assistência</a>
+          </div>
+          <div class="modal-column">
+            <img src="assets/hdi/img/quickAccess/ico-house.svg" alt="" class="modal-icon">
+            <h3 class="column-title">Assistência Residência</h3>
+            <p class="column-description">Aqui te ajudamos com eletricista, encanador, chaveiro, eletrodoméstico e eletroeletrônicos.</p>
+            <a target="_blank" href="https://autoatendimento.facil24h.com.br/AcessoResidencial?ClienteInstitucional=377" class="column-button">Solicitar Assistência</a>
+            <a href="https://api.whatsapp.com/send?phone=551155020700&amp;text=&amp;source=&amp;data=&amp;app_absent=" class="column-button whatsapp-button" target="_blank"><img src="assets/hdi/img/quickAccess/ico-whatsapp.svg" alt="WhatsApp" class="whatsapp-icon"> Solicitar Assistência via WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-layer sofia-chat" id="modalSofia" role="dialog" aria-modal="true" aria-label="Sofia" hidden>
+    <div class="chat-container">
+      <div id="watson" class="watson">
+        <button id="btn-close-sofia" type="button" data-close aria-label="Fechar"></button>
+        <div class="image-container"><img src="assets/hdi/img/sofia/logo-hdi.png" class="logo-hdi" alt=""><img src="assets/hdi/img/sofia/sofia-modal.png" alt=""></div>
+        <div class="mensagens"><div id="chat"><div class="conversation-container"><div class="texto chatbot">Olá, sou a Sofia, atendente virtual da HDI. Por favor me conte no que posso te ajudar.</div></div></div></div>
+        <div class="mensagem-container">
+          <form id="mensagem" class="mensagem">
+            <textarea id="texto" rows="5" cols="5" aria-label="Mensagem"></textarea>
+            <button type="submit" title="Enviar Mensagem"></button>
+          </form>
+          <p class="chat-status" role="status" hidden>No backend connected.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="cookie-alert cookie-alert-show">
+    <p>Este site salva seu histórico de uso. Ao continuar navegando você concorda com a política de <a href="/politica-de-privacidade">cookies e privacidade.</a></p>
+    <button class="cookie-alert-button acceptcookies" type="button">Ok</button>
+  </div>
+
+  <script src="index-proposed.js" defer></script>
+</body>
+</html>

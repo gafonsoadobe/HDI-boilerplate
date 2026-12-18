@@ -1,0 +1,10 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "quick-access-modal",
+  "title": "\"Como quer acionar o seu seguro?\" dialog (source quickAccessModal.js / quick-access-modal.css),",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ]
+}

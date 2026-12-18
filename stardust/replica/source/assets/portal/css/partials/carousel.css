@@ -1,0 +1,38 @@
+.carousel {
+    opacity: 0;
+    margin-bottom: -7px !important;
+}
+
+.carousel .carousel__dots {
+    position: absolute;
+    bottom: 1.5625em;
+    right: 1em;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center
+}
+
+.carousel .carousel__dots li {
+    margin-right: .625em
+}
+
+.carousel .carousel__dots li:last-of-type {
+    margin: 0
+}
+
+.carousel .carousel__dots li button {
+    height: 15px;
+    width: 15px;
+    outline: none;
+    background: #FFFFFF;
+    border: none;
+    font-size: 0;
+}
+
+.carousel .carousel__dots li.slick-active button {
+    background: #009C49;
+}

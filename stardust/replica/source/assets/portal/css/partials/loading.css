@@ -1,0 +1,44 @@
+.loading__container {
+    margin: 20px 0;
+    display: none;
+}
+
+.loading__container h6 {
+    color: #009c49;
+    font-size: 2.125em;
+    line-height: 90%;
+    font-family: 'HDICond-Bold';
+}
+
+.loading__container h6 span.loading__dot {
+    position: relative;
+    color: #dc241f;
+}
+
+.loading__container h6 span.loading__dot:before,
+.loading__container h6 span.loading__dot:after {
+    content: '.';
+    color: #dc241f;
+}
+
+.loading__container .loading__bg {
+    position: relative;
+}
+
+.loading__container .loading__bg:after {
+    content: '';
+    background: #FFFFFF;
+    width: 30px;
+    height: 100%;
+    position: absolute;
+    right: 0;
+    animation: loading__bg--ani 1s infinite;
+}
+@keyframes loading__bg--ani {
+    from {
+        width: 30px;
+    }
+    to {
+        width: 0;
+    }
+}

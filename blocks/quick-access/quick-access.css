@@ -1,0 +1,106 @@
+/* "Direto ao ponto" — source home.css .home-quick-access */
+.quick-access {
+  height: 100%;
+}
+
+.quick-access .home-quick-access {
+  height: 100%;
+  padding: 22px;
+  background: var(--hdi-green);
+}
+
+.quick-access h1 {
+  color: #fff;
+  font-size: 1.4em;
+}
+
+.quick-access h3 {
+  margin-bottom: 5px;
+  color: #fff;
+  font-size: 1.2em;
+}
+
+.quick-access .home-quick-access-items {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  width: calc(100% + 12px);
+  margin: -12px 0 15% -12px;
+}
+
+.quick-access .home-quick-access-items > a {
+  width: 130px;
+  height: 130px;
+  margin: 12px 0 0 12px;
+  padding: 17px 10px;
+  background: var(--hdi-green-dark);
+  text-decoration: none;
+}
+
+.quick-access .home-quick-access-items > a:hover {
+  background: #03803d;
+}
+
+.quick-access .home-quick-access-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+}
+
+.quick-access .home-quick-access-item picture {
+  display: contents;
+}
+
+.quick-access .home-quick-access-item img {
+  width: 2em;
+  height: 2em;
+}
+
+.quick-access .home-quick-access-item .home-quick-access-title {
+  margin: 1em 0 0;
+  color: #fff;
+  font-size: 0.68em;
+  text-align: center;
+}
+
+.quick-access [aria-controls="acionar-seguro"] {
+  cursor: pointer;
+}
+
+@media (width >= 440px) {
+  .quick-access .home-quick-access-items {
+    width: calc(100% + 15px);
+    margin: -15px 0 6% -15px;
+  }
+
+  .quick-access .home-quick-access-items > a {
+    margin: 15px 0 0 15px;
+  }
+}
+
+@media (width >= 992px) {
+  .quick-access {
+    flex: 1;
+  }
+
+  .quick-access .home-quick-access {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+  }
+
+  .quick-access h1 {
+    font-size: 1.875em;
+  }
+
+  .quick-access h3 {
+    margin-bottom: 22px;
+    font-size: 1.6em;
+  }
+
+  .quick-access .home-quick-access-items {
+    justify-content: flex-start;
+  }
+}

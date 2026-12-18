@@ -1,0 +1,181 @@
+/* ==========================================================================
+   Widgets flutuantes (WhatsApp + acessibilidade HandTalk)
+
+   O plugin de acessibilidade e renderizado pela HandTalk com z-index 1000000
+   e, no mobile, ancorado em "bottom: 22vh". O balao do WhatsApp ficava em
+   "bottom: 200px" com z-index 9999, ou seja, na mesma faixa vertical e atras
+   do icone de acessibilidade -- por isso o icone de acessibilidade aparecia
+   na frente do icone de chat/WhatsApp.
+
+   A correcao tem duas partes:
+   1. o plugin passa a usar mobileConfig align "bottom" (35px do rodape),
+      configurado em resources/views/portal/partials/components/_footer.blade.php;
+   2. as regras abaixo empilham o balao do WhatsApp acima dessa faixa e
+      garantem que o painel expandido caiba na tela em qualquer aparelho.
+   ========================================================================== */
+
+#qrcode-float,
+#qrcode-expanded {
+    position: fixed;
+    bottom: 200px;
+    right: 0;
+    z-index: 9999;
+    background: #fff;
+    border: 1px solid #009C49;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, .15);
+    box-sizing: border-box;
+    cursor: pointer;
+}
+
+#qrcode-float {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px;
+}
+
+#qrcode-float img {
+    width: 40px;
+    height: 40px;
+}
+
+/* o estado aberto/fechado e controlado por style inline no JS (ver _footer),
+   para que o painel continue escondido mesmo se este arquivo nao carregar */
+#qrcode-expanded {
+    padding: 16px;
+    max-width: calc(100vw - 20px);
+}
+
+#qrcode-close {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    width: 20px;
+    height: 20px;
+    background: #009C49;
+    border: none;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    padding: 0;
+}
+
+#qrcode-close span {
+    color: #fff;
+    font-size: 20px;
+    line-height: 1;
+}
+
+.qrcode-content {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    align-items: center;
+}
+
+.qrcode-text {
+    flex: 1 1 200px;
+    min-width: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    font-size: 15px;
+    padding-right: 20px;
+}
+
+.qrcode-text-title {
+    font-size: 18px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.qrcode-text-phone {
+    font-size: 16px;
+    font-weight: bold;
+    background: #e6f9f1;
+    padding: 2px 8px;
+    border-radius: 4px;
+    display: inline-block;
+    margin-top: 4px;
+}
+
+.qrcode-cta {
+    display: inline-block;
+    margin-top: 8px;
+    padding: 8px 16px;
+    background: #009C49;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.qrcode-cta:hover {
+    color: #fff;
+}
+
+.qrcode-image {
+    flex: 0 0 auto;
+    margin: 0 auto;
+}
+
+.qrcode-image img {
+    width: 150px;
+    height: 150px;
+    max-width: 100%;
+}
+
+/* Tablet e mobile: o painel ocupa a largura util da tela e o QR Code, que so
+   e utilizavel a partir de outro aparelho, vai para baixo do texto em vez de
+   espremer o conteudo (ou ser cortado pela lateral da tela). */
+/* No mobile o balao vai para a ESQUERDA.
+   O plugin de acessibilidade e ancorado em "right: 0" com z-index 1000000 e a
+   altura da pilha dele depende de quantos recursos estao ativos, ou seja, nao
+   da para garantir folga vertical contra um elemento de terceiro cuja posicao
+   muda. Trocando de lado a sobreposicao fica impossivel, seja qual for a
+   altura dele -- e sem precisar empurrar o botao de acessibilidade para perto
+   do rodape, onde a barra do navegador do celular o cobria.
+   Medido em 390x844 com UA de iPhone: balao x=10..76, plugin x=348..390. */
+@media (max-width: 991px) {
+    #qrcode-float {
+        left: 10px;
+        right: auto;
+    }
+
+    #qrcode-expanded {
+        right: 10px;
+        left: 10px;
+        max-width: none;
+    }
+}
+
+@media (max-width: 767px) {
+    .qrcode-content {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .qrcode-text {
+        flex: 1 1 auto;
+        width: 100%;
+    }
+
+    .qrcode-image {
+        margin: 0;
+    }
+
+    .qrcode-image img {
+        width: 120px;
+        height: 120px;
+    }
+}
+
+/* Telas baixas: o QR Code sai de cena para o painel nao ultrapassar a
+   altura da janela e esconder o botao de fechar. */
+@media (max-height: 640px) {
+    .qrcode-image {
+        display: none;
+    }
+}

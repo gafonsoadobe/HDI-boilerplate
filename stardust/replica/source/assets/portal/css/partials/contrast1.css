@@ -1,0 +1,51 @@
+.contrastA header {
+	background: #e4e4e3;
+}
+
+.contrastA header .line,
+.contrastA header .line::after,
+.contrastA header .line::before {
+	background: #1a1919;
+}
+
+.contrastA header .menu .label {
+	color: #1a1919;
+}
+
+.contrastA #billboard::before {
+	opacity: .48;
+}
+
+.contrastA .button {
+	background: #008946;
+}
+
+.contrastA .button.white {
+	background: #fff;
+}
+
+.contrastA #highlights .item .box h5 {
+	color: #4d4e4c;
+}
+
+.contrastA .content-header::before {
+	display: block;
+	content: '';
+	opacity: .48;
+	background: #000;
+	width: 100%;
+	height: 100%;
+	position: absolute;
+	top: 0;
+	left: 0;
+}
+
+.contrastA .content-body article ul.list-items p a {
+	color: #4d4e4c;
+}
+
+.contrastA .slider button.slick-next,
+.contrastA .slider button.slick-prev {
+	background: #595959;
+	opacity: 1;
+}

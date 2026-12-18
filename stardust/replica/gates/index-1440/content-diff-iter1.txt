@@ -1,0 +1,86 @@
+
+Content diff @ 1440px (profile "generic", roots: #main, header, footer)
+source side: the live snapshot stardust/replica/gates/index-1440/live-snapshot.json (frozen 2026-12-17T21:56:49.942Z) — no live navigation
+root "#main"
+  source: 143 text nodes — 6 headings, 0 eyebrows, 120 CTAs, 17 body; 55 img
+  build: 89 text nodes — 6 headings, 0 eyebrows, 66 CTAs, 17 body; 37 img
+  editable texts (outermost h*/p/ul/ol): source 88 / build 20
+  attributes (placeholder/aria-label/title): source 34 / build 30; icons: source 7 / build 7
+root "header"
+  source: 3 text nodes — 0 headings, 2 eyebrows, 1 CTAs, 0 body; 0 img
+  build: 3 text nodes — 0 headings, 2 eyebrows, 1 CTAs, 0 body; 0 img
+  editable texts (outermost h*/p/ul/ol): source 1 / build 1
+  attributes (placeholder/aria-label/title): source 2 / build 0; icons: source 0 / build 0
+root "footer"
+  source: 7 text nodes — 1 headings, 0 eyebrows, 4 CTAs, 2 body; 1 img
+  build: 7 text nodes — 1 headings, 0 eyebrows, 4 CTAs, 2 body; 1 img
+  editable texts (outermost h*/p/ul/ol): source 5 / build 5
+  attributes (placeholder/aria-label/title): source 0 / build 0; icons: source 1 / build 1
+
+Findings: 65 (54 structural 🔴)
+Tiers: looks-same 🔴 54 · nothing-lost 🟡 0 · accepted 🟢 0 (owner 0, auto 0) · advisory 11
+  🔴 MISSING CTA [#main]: source cta "Rural" → https://www.hdiseguros.com.br/produtos/rural has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [#main]: source cta "Proteção agrícola." → https://www.hdiseguros.com.br/produtos/rural has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [#main]: source cta "RD Equipamentos" → https://www.hdiseguros.com.br/produtos/rd-equipamentos has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [#main]: source cta "Seguro ideal para os seus aparelhos." → https://www.hdiseguros.com.br/produtos/rd-equipamentos has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [#main]: source cta "Canal Afinidades" → https://www.hdiseguros.com.br/produtos/canal-afinidades has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [#main]: source cta "Proteção na medida certa para você e seu patrimô" → https://www.hdiseguros.com.br/produtos/canal-afinidades has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [#main]: source cta "Saiba mais" → https://www.hdiseguros.com.br/produtos/canal-afinidades has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [#main]: source cta "Habitacional" → https://www.hdiseguros.com.br/produtos/habitacional has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [#main]: source cta "Proteção para sua Vida e seu Imóvel." → https://www.hdiseguros.com.br/produtos/habitacional has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [#main]: source cta "Saiba mais" → https://www.hdiseguros.com.br/produtos/habitacional has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [#main]: source cta "Automóvel" → https://www.hdiseguros.com.br/produtos/automovel has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [#main]: source cta "Seguro ideal para seu carro." → https://www.hdiseguros.com.br/produtos/automovel has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [#main]: source cta "Saiba mais" → https://www.hdiseguros.com.br/produtos/automovel has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [#main]: source cta "Residência" → https://www.hdiseguros.com.br/produtos/residencia has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [#main]: source cta "Segurança para o seu lar!" → https://www.hdiseguros.com.br/produtos/residencia has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [#main]: source cta "Saiba mais" → https://www.hdiseguros.com.br/produtos/residencia has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [#main]: source cta "Vida" → https://www.hdiseguros.com.br/produtos/vida has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [#main]: source cta "Proteção para o seu time!" → https://www.hdiseguros.com.br/produtos/vida has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [#main]: source cta "Saiba mais" → https://www.hdiseguros.com.br/produtos/vida has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [#main]: source cta "Moto" → https://www.hdiseguros.com.br/produtos/moto has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [#main]: source cta "Proteção contra imprevistos." → https://www.hdiseguros.com.br/produtos/moto has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [#main]: source cta "Saiba mais" → https://www.hdiseguros.com.br/produtos/moto has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [#main]: source cta "Marine" → https://www.hdiseguros.com.br/produtos/marine has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [#main]: source cta "Cargas e meio ambiente protegidos." → https://www.hdiseguros.com.br/produtos/marine has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [#main]: source cta "Saiba mais" → https://www.hdiseguros.com.br/produtos/marine has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [#main]: source cta "Empresarial" → https://www.hdiseguros.com.br/produtos/empresarial has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [#main]: source cta "Soluções para o seu negócio." → https://www.hdiseguros.com.br/produtos/empresarial has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [#main]: source cta "Saiba mais" → https://www.hdiseguros.com.br/produtos/empresarial has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [#main]: source cta "Imobiliário Empresarial" → https://www.hdiseguros.com.br/produtos/imobiliario-empresarial has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [#main]: source cta "O seguro perfeito para proteger o imóvel" → https://www.hdiseguros.com.br/produtos/imobiliario-empresarial has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [#main]: source cta "Saiba mais" → https://www.hdiseguros.com.br/produtos/imobiliario-empresarial has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [#main]: source cta "Imobiliário Residencial" → https://www.hdiseguros.com.br/produtos/imobiliario-residencial has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [#main]: source cta "O seguro perfeito para proteger o imóvel" → https://www.hdiseguros.com.br/produtos/imobiliario-residencial has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [#main]: source cta "Saiba mais" → https://www.hdiseguros.com.br/produtos/imobiliario-residencial has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [#main]: source cta "Frota" → https://www.hdiseguros.com.br/produtos/frota has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [#main]: source cta "Ideal para veículos de empresa." → https://www.hdiseguros.com.br/produtos/frota has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [#main]: source cta "Saiba mais" → https://www.hdiseguros.com.br/produtos/frota has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [#main]: source cta "Condomínio" → https://www.hdiseguros.com.br/produtos/condominio has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [#main]: source cta "Seu patrimônio protegido." → https://www.hdiseguros.com.br/produtos/condominio has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [#main]: source cta "Saiba mais" → https://www.hdiseguros.com.br/produtos/condominio has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [#main]: source cta "Rural" → https://www.hdiseguros.com.br/produtos/rural has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [#main]: source cta "Proteção agrícola." → https://www.hdiseguros.com.br/produtos/rural has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [#main]: source cta "Saiba mais" → https://www.hdiseguros.com.br/produtos/rural has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [#main]: source cta "RD Equipamentos" → https://www.hdiseguros.com.br/produtos/rd-equipamentos has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [#main]: source cta "Seguro ideal para os seus aparelhos." → https://www.hdiseguros.com.br/produtos/rd-equipamentos has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [#main]: source cta "Saiba mais" → https://www.hdiseguros.com.br/produtos/rd-equipamentos has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [#main]: source cta "Canal Afinidades" → https://www.hdiseguros.com.br/produtos/canal-afinidades has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [#main]: source cta "Proteção na medida certa para você e seu patrimô" → https://www.hdiseguros.com.br/produtos/canal-afinidades has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [#main]: source cta "Saiba mais" → https://www.hdiseguros.com.br/produtos/canal-afinidades has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [#main]: source cta "Habitacional" → https://www.hdiseguros.com.br/produtos/habitacional has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [#main]: source cta "Proteção para sua Vida e seu Imóvel." → https://www.hdiseguros.com.br/produtos/habitacional has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [#main]: source cta "Saiba mais" → https://www.hdiseguros.com.br/produtos/habitacional has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [#main]: source cta "Saiba mais" → /contato/telefones-uteis has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [#main]: source cta "Saiba mais" → /grupo-hdi/nossa-historia has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🟡 EDITABLE COUNT [#main]: build has 20 outermost editable element(s) vs 88 in the source — fewer outermost editable elements after decoration usually means authored elements were rebuilt/merged — see deploy SKILL.md § Experience Workspace editability contract (run ew-editability-probe.mjs on the build URL for the per-block verdict).
+  🟡 MISSING TITLE [#main]: source <a> title="Acionar Seguro" has no build <a> with that title (build <a> titles: "Certeza Que Te Deixa Seguro", "HDI Vida PME", "HDI Moto"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#main]: source <a> title="Avisar um Sinistro" has no build <a> with that title (build <a> titles: "Certeza Que Te Deixa Seguro", "HDI Vida PME", "HDI Moto"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#main]: source <a> title="Emitir 2ª via de boleto" has no build <a> with that title (build <a> titles: "Certeza Que Te Deixa Seguro", "HDI Vida PME", "HDI Moto"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#main]: source <a> title="Portal do Segurado" has no build <a> with that title (build <a> titles: "Certeza Que Te Deixa Seguro", "HDI Vida PME", "HDI Moto"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#main]: source <a> title="Portal do Corretor" has no build <a> with that title (build <a> titles: "Certeza Que Te Deixa Seguro", "HDI Vida PME", "HDI Moto"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#main]: source <a> title="Portal do Terceiro" has no build <a> with that title (build <a> titles: "Certeza Que Te Deixa Seguro", "HDI Vida PME", "HDI Moto"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 EXTRA ARIA-LABEL [#main]: build <section> aria-label="Destaques" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [#main]: build <section> aria-label="Produtos" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 MISSING TITLE [header]: source <p> title="HDI Seguros - Voltar para a home" has no build <p> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [header]: source <div> title="Abrir o Menu" has no build <div> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.

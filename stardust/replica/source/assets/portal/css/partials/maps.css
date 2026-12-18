@@ -1,0 +1,264 @@
+.map-component {
+	width: 100%;
+	position: relative;
+	float: left;
+	clear: both;
+}
+
+.map-component h5 {
+	color: #646464;
+	font-size: 1em;
+	margin-bottom: 1.5em;
+	font-family: 'HDICond-Bold';
+}
+
+.map-component #map {
+	position: relative;
+	float: left;
+	background: #000;
+	width: 100%;
+	height: 24em;
+}
+
+.map-component .box {
+	position: relative;
+	float: left;
+	margin: 0 0 6em 0;
+	top: 0;
+	background: #fff;
+	box-sizing: border-box;
+	padding: 0;
+	width: 100%;
+}
+
+.map-component .box #search {
+	padding: .5em;
+	position: relative;
+	float: left;
+	width: 100%;
+	box-sizing: border-box;
+	background: #4d4e4c;
+}
+
+.map-component .box #search form {
+	position: relative;
+	float: left;
+	width: 100%;
+	height: 40px;
+	background: #fff;
+}
+
+.map-component .box #search form input[type="text"] {
+	border: 0;
+	position: absolute;
+	outline: 0;
+	border: 0;
+	width: calc(100% - 45px);
+	top: 5px;
+	left: 5px;
+	height: 30px;
+	color: #646464;
+	font-size: 0.750em;
+	line-height: 30px;
+    padding: 0;
+    min-height: 0;
+}
+
+.map-component .box #search form input[type="text"]::-webkit-input-placeholder {
+	color: #9e9f9e;
+	font-family: 'HDI-Italic';
+}
+
+.map-component .box #search form input[type="text"]::-moz-placeholder {
+	color: #9e9f9e;
+	font-family: 'HDI-Italic';
+}
+
+.map-component .box #search form input[type="text"]:-ms-input-placeholder {
+	color: #9e9f9e;
+	font-family: 'HDI-Italic';
+}
+
+.map-component .box #search form input[type="text"]:-moz-placeholder {
+	color: #9e9f9e;
+	font-family: 'HDI-Italic';
+}
+
+.map-component .box #search form button {
+	position: absolute;
+	top: 5px;
+	right: 5px;
+	display: block;
+	color: #fff;
+	background: #009a4d;
+	border:0;
+	text-transform: uppercase;
+	font-family: 'HDI-Regular';
+	width: 30px;
+	height: 30px;
+	font-size: 0.750em;
+	box-sizing: border-box;
+	padding-top: .3em;
+	text-align: center;
+	outline: 0;
+	cursor: pointer;
+}
+
+.map-component .box #search form button::after {
+	content:'';
+	display: block;
+	background: black;
+	width: 100%;
+	height: 0;
+	position: absolute;
+	bottom: 0;
+	left: 0;
+	-webkit-transition: height 200ms ease;
+	-moz-transition: height 200ms ease;
+	-ms-transition: height 200ms ease;
+	-o-transition: height 200ms ease;
+	transition: height 200ms ease;
+	opacity:.1;
+}
+
+.map-component .box #search form button:hover::after {
+	height:100%;
+}
+
+.map-component .box .list-places {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+	position: relative;
+	float: left;
+	width: 100%;
+}
+
+.map-component .box .list-places .alert {
+	display: block;
+    padding: 1em 0;
+}
+
+.map-component .box .list-places li {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+	border-top:1px solid #e9e9e9;
+	margin-bottom: .5em;
+	padding: 1em 0 1em 6em;
+	position: relative;
+	float: left;
+	width: 100%;
+}
+
+.map-component .box .list-places li .distance {
+	position: absolute;
+	top: 1em;
+	width: 5em;
+	height: 4em;
+	left: 1em;
+	text-align: center;
+	color: #009a4d;
+	font-size: 0.875em;
+	font-family: 'HDICond-Regular';
+}
+
+.map-component .box .list-places li .distance .icon {
+	width: 3em;
+	height: 3em;
+	display: block;
+    margin: 0 auto .5em auto;
+}
+
+.map-component .box .list-places li .distance span {
+	display: none;
+}
+
+.map-component .box .list-places li h5 {
+	width: 100%;
+	position: relative;
+	float: left;
+	font-size: 0.813em;
+	color: #009a4d;
+	line-height: 90%;
+	font-family: 'HDICond-Bold';
+	text-transform: uppercase;
+	margin-bottom: 0;
+}
+
+.map-component .box .list-places li p {
+	width: 100%;
+	position: relative;
+	float: left;
+	font-size: 0.938em;
+	line-height: 90%;
+	color: #636463;
+	font-family: 'HDICond-Regular';
+	margin:.5em 0;
+}
+
+.map-component .box .list-places li .button-more {
+	position: relative;
+	float: left;
+	clear: both;
+	display: inline-block;
+	line-height: 1.250em;
+	text-transform: uppercase;
+	color: #fff;
+	background-color: #009a4d;
+	padding:.3em 1em .2em 1em;
+	font-size: 0.750em;
+	text-decoration: none;
+}
+
+.map-component .box .list-places li .button-more::after {
+	content:'';
+	display: block;
+	background: black;
+	width: 100%;
+	height: 0;
+	position: absolute;
+	bottom: 0;
+	left: 0;
+	-webkit-transition: height 200ms ease;
+	-moz-transition: height 200ms ease;
+	-ms-transition: height 200ms ease;
+	-o-transition: height 200ms ease;
+	transition: height 200ms ease;
+	opacity:.1;
+}
+
+.map-component .box .list-places li .button-more:hover::after {
+	height:100%;
+}
+
+.map-component .box .list-places li .info {
+	width: 100%;
+	position: relative;
+	float: left;
+	clear: both;
+	margin-bottom: 1em;
+	display: none;
+}
+
+.map-component .box .list-places li .info h6 {
+	width: 100%;
+	position: relative;
+	float: left;
+	font-size: 0.938em;
+	color: #636463;
+	line-height: 90%;
+	font-family: 'HDICond-Bold';
+	margin-top: .5em;
+}
+
+.map-component .box .list-places li .info a {
+	color: #636463;
+}
+
+.map-component .box .list-places li .info img {
+	cursor: pointer;
+	display: block;
+	margin:.5em .5em 0 0;
+	float: left;
+}

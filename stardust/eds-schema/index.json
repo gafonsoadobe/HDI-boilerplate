@@ -1,0 +1,979 @@
+{
+ "source": "http://localhost:8791/index-proposed.html",
+ "width": 1280,
+ "profile": "eds",
+ "sections": [
+  {
+   "section": "hero",
+   "items": [
+    {
+     "role": "body",
+     "order": 0,
+     "text": "1"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "2"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "3"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "4"
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "5"
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "6"
+    },
+    {
+     "role": "body",
+     "order": 6,
+     "text": "7"
+    },
+    {
+     "role": "body",
+     "order": 7,
+     "text": "8"
+    }
+   ],
+   "imgCount": 8,
+   "editableTexts": 1,
+   "repeats": [
+    {
+     "unitSelector": "LI.hero__slide",
+     "count": 8,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 2,
+      "textRuns": 0
+     },
+     "uniform": true
+    },
+    {
+     "unitSelector": "LI.",
+     "count": 7,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 0,
+      "textRuns": 1
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "home-quick-access",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "HDI Seguros"
+    },
+    {
+     "role": "heading",
+     "order": 1,
+     "text": "Direto ao ponto"
+    },
+    {
+     "role": "cta",
+     "order": 2,
+     "text": "Abrir Assistência 24h",
+     "href": ""
+    },
+    {
+     "role": "cta",
+     "order": 3,
+     "text": "Avisar um Sinistro",
+     "href": "https://avisodesinistro.hdi.com.br/"
+    },
+    {
+     "role": "cta",
+     "order": 4,
+     "text": "Emitir 2ª via de boleto",
+     "href": "https://www.hdi.com.br/segurado/v2/portalDoSegurado/login"
+    },
+    {
+     "role": "cta",
+     "order": 5,
+     "text": "Portal do Segurado",
+     "href": "https://www.hdi.com.br/segurado/v2/portalDoSegurado/login"
+    },
+    {
+     "role": "cta",
+     "order": 6,
+     "text": "Portal do Corretor",
+     "href": "http://www.hdi.com.br/hdidigital"
+    },
+    {
+     "role": "cta",
+     "order": 7,
+     "text": "Portal do Terceiro",
+     "href": "https://www.hdi.com.br/terceiro/cadastrar"
+    }
+   ],
+   "imgCount": 6,
+   "editableTexts": 8,
+   "repeats": []
+  },
+  {
+   "section": "alerta-fraudes",
+   "items": [
+    {
+     "role": "body",
+     "order": 0,
+     "text": "Não solicitamos dados ou enviamos cobrança por Whatsapp. Clique em ."
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Fique atento a Golpes!"
+    },
+    {
+     "role": "cta",
+     "order": 2,
+     "text": "Saiba mais",
+     "href": "/grupo-hdi/fraudes"
+    }
+   ],
+   "imgCount": 1,
+   "editableTexts": 1,
+   "repeats": []
+  },
+  {
+   "section": "products",
+   "items": [
+    {
+     "role": "body",
+     "order": 0,
+     "text": "Previous"
+    },
+    {
+     "role": "cta",
+     "order": 1,
+     "text": "Rural",
+     "href": "https://www.hdiseguros.com.br/produtos/rural"
+    },
+    {
+     "role": "cta",
+     "order": 2,
+     "text": "Proteção agrícola.",
+     "href": "https://www.hdiseguros.com.br/produtos/rural"
+    },
+    {
+     "role": "cta",
+     "order": 3,
+     "text": "Saiba mais",
+     "href": "https://www.hdiseguros.com.br/produtos/rural"
+    },
+    {
+     "role": "cta",
+     "order": 4,
+     "text": "RD Equipamentos",
+     "href": "https://www.hdiseguros.com.br/produtos/rd-equipamentos"
+    },
+    {
+     "role": "cta",
+     "order": 5,
+     "text": "Seguro ideal para os seus aparelhos.",
+     "href": "https://www.hdiseguros.com.br/produtos/rd-equipamentos"
+    },
+    {
+     "role": "cta",
+     "order": 6,
+     "text": "Saiba mais",
+     "href": "https://www.hdiseguros.com.br/produtos/rd-equipamentos"
+    },
+    {
+     "role": "cta",
+     "order": 7,
+     "text": "Canal Afinidades",
+     "href": "https://www.hdiseguros.com.br/produtos/canal-afinidades"
+    },
+    {
+     "role": "cta",
+     "order": 8,
+     "text": "Proteção na medida certa para você e seu patrimônio.",
+     "href": "https://www.hdiseguros.com.br/produtos/canal-afinidades"
+    },
+    {
+     "role": "cta",
+     "order": 9,
+     "text": "Saiba mais",
+     "href": "https://www.hdiseguros.com.br/produtos/canal-afinidades"
+    },
+    {
+     "role": "cta",
+     "order": 10,
+     "text": "Habitacional",
+     "href": "https://www.hdiseguros.com.br/produtos/habitacional"
+    },
+    {
+     "role": "cta",
+     "order": 11,
+     "text": "Proteção para sua Vida e seu Imóvel.",
+     "href": "https://www.hdiseguros.com.br/produtos/habitacional"
+    },
+    {
+     "role": "cta",
+     "order": 12,
+     "text": "Saiba mais",
+     "href": "https://www.hdiseguros.com.br/produtos/habitacional"
+    },
+    {
+     "role": "cta",
+     "order": 13,
+     "text": "Automóvel",
+     "href": "https://www.hdiseguros.com.br/produtos/automovel"
+    },
+    {
+     "role": "cta",
+     "order": 14,
+     "text": "Seguro ideal para seu carro.",
+     "href": "https://www.hdiseguros.com.br/produtos/automovel"
+    },
+    {
+     "role": "cta",
+     "order": 15,
+     "text": "Saiba mais",
+     "href": "https://www.hdiseguros.com.br/produtos/automovel"
+    },
+    {
+     "role": "cta",
+     "order": 16,
+     "text": "Residência",
+     "href": "https://www.hdiseguros.com.br/produtos/residencia"
+    },
+    {
+     "role": "cta",
+     "order": 17,
+     "text": "Segurança para o seu lar!",
+     "href": "https://www.hdiseguros.com.br/produtos/residencia"
+    },
+    {
+     "role": "cta",
+     "order": 18,
+     "text": "Saiba mais",
+     "href": "https://www.hdiseguros.com.br/produtos/residencia"
+    },
+    {
+     "role": "cta",
+     "order": 19,
+     "text": "Vida",
+     "href": "https://www.hdiseguros.com.br/produtos/vida"
+    },
+    {
+     "role": "cta",
+     "order": 20,
+     "text": "Proteção para o seu time!",
+     "href": "https://www.hdiseguros.com.br/produtos/vida"
+    },
+    {
+     "role": "cta",
+     "order": 21,
+     "text": "Saiba mais",
+     "href": "https://www.hdiseguros.com.br/produtos/vida"
+    },
+    {
+     "role": "cta",
+     "order": 22,
+     "text": "Moto",
+     "href": "https://www.hdiseguros.com.br/produtos/moto"
+    },
+    {
+     "role": "cta",
+     "order": 23,
+     "text": "Proteção contra imprevistos.",
+     "href": "https://www.hdiseguros.com.br/produtos/moto"
+    },
+    {
+     "role": "cta",
+     "order": 24,
+     "text": "Saiba mais",
+     "href": "https://www.hdiseguros.com.br/produtos/moto"
+    },
+    {
+     "role": "cta",
+     "order": 25,
+     "text": "Marine",
+     "href": "https://www.hdiseguros.com.br/produtos/marine"
+    },
+    {
+     "role": "cta",
+     "order": 26,
+     "text": "Cargas e meio ambiente protegidos.",
+     "href": "https://www.hdiseguros.com.br/produtos/marine"
+    },
+    {
+     "role": "cta",
+     "order": 27,
+     "text": "Saiba mais",
+     "href": "https://www.hdiseguros.com.br/produtos/marine"
+    },
+    {
+     "role": "cta",
+     "order": 28,
+     "text": "Empresarial",
+     "href": "https://www.hdiseguros.com.br/produtos/empresarial"
+    },
+    {
+     "role": "cta",
+     "order": 29,
+     "text": "Soluções para o seu negócio.",
+     "href": "https://www.hdiseguros.com.br/produtos/empresarial"
+    },
+    {
+     "role": "cta",
+     "order": 30,
+     "text": "Saiba mais",
+     "href": "https://www.hdiseguros.com.br/produtos/empresarial"
+    },
+    {
+     "role": "cta",
+     "order": 31,
+     "text": "Imobiliário Empresarial",
+     "href": "https://www.hdiseguros.com.br/produtos/imobiliario-empresarial"
+    },
+    {
+     "role": "cta",
+     "order": 32,
+     "text": "O seguro perfeito para proteger o imóvel",
+     "href": "https://www.hdiseguros.com.br/produtos/imobiliario-empresarial"
+    },
+    {
+     "role": "cta",
+     "order": 33,
+     "text": "Saiba mais",
+     "href": "https://www.hdiseguros.com.br/produtos/imobiliario-empresarial"
+    },
+    {
+     "role": "cta",
+     "order": 34,
+     "text": "Imobiliário Residencial",
+     "href": "https://www.hdiseguros.com.br/produtos/imobiliario-residencial"
+    },
+    {
+     "role": "cta",
+     "order": 35,
+     "text": "O seguro perfeito para proteger o imóvel",
+     "href": "https://www.hdiseguros.com.br/produtos/imobiliario-residencial"
+    },
+    {
+     "role": "cta",
+     "order": 36,
+     "text": "Saiba mais",
+     "href": "https://www.hdiseguros.com.br/produtos/imobiliario-residencial"
+    },
+    {
+     "role": "cta",
+     "order": 37,
+     "text": "Frota",
+     "href": "https://www.hdiseguros.com.br/produtos/frota"
+    },
+    {
+     "role": "cta",
+     "order": 38,
+     "text": "Ideal para veículos de empresa.",
+     "href": "https://www.hdiseguros.com.br/produtos/frota"
+    },
+    {
+     "role": "cta",
+     "order": 39,
+     "text": "Saiba mais",
+     "href": "https://www.hdiseguros.com.br/produtos/frota"
+    },
+    {
+     "role": "cta",
+     "order": 40,
+     "text": "Condomínio",
+     "href": "https://www.hdiseguros.com.br/produtos/condominio"
+    },
+    {
+     "role": "cta",
+     "order": 41,
+     "text": "Seu patrimônio protegido.",
+     "href": "https://www.hdiseguros.com.br/produtos/condominio"
+    },
+    {
+     "role": "cta",
+     "order": 42,
+     "text": "Saiba mais",
+     "href": "https://www.hdiseguros.com.br/produtos/condominio"
+    },
+    {
+     "role": "cta",
+     "order": 43,
+     "text": "Rural",
+     "href": "https://www.hdiseguros.com.br/produtos/rural"
+    },
+    {
+     "role": "cta",
+     "order": 44,
+     "text": "Proteção agrícola.",
+     "href": "https://www.hdiseguros.com.br/produtos/rural"
+    },
+    {
+     "role": "cta",
+     "order": 45,
+     "text": "Saiba mais",
+     "href": "https://www.hdiseguros.com.br/produtos/rural"
+    },
+    {
+     "role": "cta",
+     "order": 46,
+     "text": "RD Equipamentos",
+     "href": "https://www.hdiseguros.com.br/produtos/rd-equipamentos"
+    },
+    {
+     "role": "cta",
+     "order": 47,
+     "text": "Seguro ideal para os seus aparelhos.",
+     "href": "https://www.hdiseguros.com.br/produtos/rd-equipamentos"
+    },
+    {
+     "role": "cta",
+     "order": 48,
+     "text": "Saiba mais",
+     "href": "https://www.hdiseguros.com.br/produtos/rd-equipamentos"
+    },
+    {
+     "role": "cta",
+     "order": 49,
+     "text": "Canal Afinidades",
+     "href": "https://www.hdiseguros.com.br/produtos/canal-afinidades"
+    },
+    {
+     "role": "cta",
+     "order": 50,
+     "text": "Proteção na medida certa para você e seu patrimônio.",
+     "href": "https://www.hdiseguros.com.br/produtos/canal-afinidades"
+    },
+    {
+     "role": "cta",
+     "order": 51,
+     "text": "Saiba mais",
+     "href": "https://www.hdiseguros.com.br/produtos/canal-afinidades"
+    },
+    {
+     "role": "cta",
+     "order": 52,
+     "text": "Habitacional",
+     "href": "https://www.hdiseguros.com.br/produtos/habitacional"
+    },
+    {
+     "role": "cta",
+     "order": 53,
+     "text": "Proteção para sua Vida e seu Imóvel.",
+     "href": "https://www.hdiseguros.com.br/produtos/habitacional"
+    },
+    {
+     "role": "cta",
+     "order": 54,
+     "text": "Saiba mais",
+     "href": "https://www.hdiseguros.com.br/produtos/habitacional"
+    },
+    {
+     "role": "cta",
+     "order": 55,
+     "text": "Automóvel",
+     "href": "https://www.hdiseguros.com.br/produtos/automovel"
+    },
+    {
+     "role": "cta",
+     "order": 56,
+     "text": "Seguro ideal para seu carro.",
+     "href": "https://www.hdiseguros.com.br/produtos/automovel"
+    },
+    {
+     "role": "cta",
+     "order": 57,
+     "text": "Saiba mais",
+     "href": "https://www.hdiseguros.com.br/produtos/automovel"
+    },
+    {
+     "role": "cta",
+     "order": 58,
+     "text": "Residência",
+     "href": "https://www.hdiseguros.com.br/produtos/residencia"
+    },
+    {
+     "role": "cta",
+     "order": 59,
+     "text": "Segurança para o seu lar!",
+     "href": "https://www.hdiseguros.com.br/produtos/residencia"
+    },
+    {
+     "role": "cta",
+     "order": 60,
+     "text": "Saiba mais",
+     "href": "https://www.hdiseguros.com.br/produtos/residencia"
+    },
+    {
+     "role": "cta",
+     "order": 61,
+     "text": "Vida",
+     "href": "https://www.hdiseguros.com.br/produtos/vida"
+    },
+    {
+     "role": "cta",
+     "order": 62,
+     "text": "Proteção para o seu time!",
+     "href": "https://www.hdiseguros.com.br/produtos/vida"
+    },
+    {
+     "role": "cta",
+     "order": 63,
+     "text": "Saiba mais",
+     "href": "https://www.hdiseguros.com.br/produtos/vida"
+    },
+    {
+     "role": "cta",
+     "order": 64,
+     "text": "Moto",
+     "href": "https://www.hdiseguros.com.br/produtos/moto"
+    },
+    {
+     "role": "cta",
+     "order": 65,
+     "text": "Proteção contra imprevistos.",
+     "href": "https://www.hdiseguros.com.br/produtos/moto"
+    },
+    {
+     "role": "cta",
+     "order": 66,
+     "text": "Saiba mais",
+     "href": "https://www.hdiseguros.com.br/produtos/moto"
+    },
+    {
+     "role": "cta",
+     "order": 67,
+     "text": "Marine",
+     "href": "https://www.hdiseguros.com.br/produtos/marine"
+    },
+    {
+     "role": "cta",
+     "order": 68,
+     "text": "Cargas e meio ambiente protegidos.",
+     "href": "https://www.hdiseguros.com.br/produtos/marine"
+    },
+    {
+     "role": "cta",
+     "order": 69,
+     "text": "Saiba mais",
+     "href": "https://www.hdiseguros.com.br/produtos/marine"
+    },
+    {
+     "role": "cta",
+     "order": 70,
+     "text": "Empresarial",
+     "href": "https://www.hdiseguros.com.br/produtos/empresarial"
+    },
+    {
+     "role": "cta",
+     "order": 71,
+     "text": "Soluções para o seu negócio.",
+     "href": "https://www.hdiseguros.com.br/produtos/empresarial"
+    },
+    {
+     "role": "cta",
+     "order": 72,
+     "text": "Saiba mais",
+     "href": "https://www.hdiseguros.com.br/produtos/empresarial"
+    },
+    {
+     "role": "cta",
+     "order": 73,
+     "text": "Imobiliário Empresarial",
+     "href": "https://www.hdiseguros.com.br/produtos/imobiliario-empresarial"
+    },
+    {
+     "role": "cta",
+     "order": 74,
+     "text": "O seguro perfeito para proteger o imóvel",
+     "href": "https://www.hdiseguros.com.br/produtos/imobiliario-empresarial"
+    },
+    {
+     "role": "cta",
+     "order": 75,
+     "text": "Saiba mais",
+     "href": "https://www.hdiseguros.com.br/produtos/imobiliario-empresarial"
+    },
+    {
+     "role": "cta",
+     "order": 76,
+     "text": "Imobiliário Residencial",
+     "href": "https://www.hdiseguros.com.br/produtos/imobiliario-residencial"
+    },
+    {
+     "role": "cta",
+     "order": 77,
+     "text": "O seguro perfeito para proteger o imóvel",
+     "href": "https://www.hdiseguros.com.br/produtos/imobiliario-residencial"
+    },
+    {
+     "role": "cta",
+     "order": 78,
+     "text": "Saiba mais",
+     "href": "https://www.hdiseguros.com.br/produtos/imobiliario-residencial"
+    },
+    {
+     "role": "cta",
+     "order": 79,
+     "text": "Frota",
+     "href": "https://www.hdiseguros.com.br/produtos/frota"
+    },
+    {
+     "role": "cta",
+     "order": 80,
+     "text": "Ideal para veículos de empresa.",
+     "href": "https://www.hdiseguros.com.br/produtos/frota"
+    },
+    {
+     "role": "cta",
+     "order": 81,
+     "text": "Saiba mais",
+     "href": "https://www.hdiseguros.com.br/produtos/frota"
+    },
+    {
+     "role": "cta",
+     "order": 82,
+     "text": "Condomínio",
+     "href": "https://www.hdiseguros.com.br/produtos/condominio"
+    },
+    {
+     "role": "cta",
+     "order": 83,
+     "text": "Seu patrimônio protegido.",
+     "href": "https://www.hdiseguros.com.br/produtos/condominio"
+    },
+    {
+     "role": "cta",
+     "order": 84,
+     "text": "Saiba mais",
+     "href": "https://www.hdiseguros.com.br/produtos/condominio"
+    },
+    {
+     "role": "cta",
+     "order": 85,
+     "text": "Rural",
+     "href": "https://www.hdiseguros.com.br/produtos/rural"
+    },
+    {
+     "role": "cta",
+     "order": 86,
+     "text": "Proteção agrícola.",
+     "href": "https://www.hdiseguros.com.br/produtos/rural"
+    },
+    {
+     "role": "cta",
+     "order": 87,
+     "text": "Saiba mais",
+     "href": "https://www.hdiseguros.com.br/produtos/rural"
+    },
+    {
+     "role": "cta",
+     "order": 88,
+     "text": "RD Equipamentos",
+     "href": "https://www.hdiseguros.com.br/produtos/rd-equipamentos"
+    },
+    {
+     "role": "cta",
+     "order": 89,
+     "text": "Seguro ideal para os seus aparelhos.",
+     "href": "https://www.hdiseguros.com.br/produtos/rd-equipamentos"
+    },
+    {
+     "role": "cta",
+     "order": 90,
+     "text": "Saiba mais",
+     "href": "https://www.hdiseguros.com.br/produtos/rd-equipamentos"
+    },
+    {
+     "role": "cta",
+     "order": 91,
+     "text": "Canal Afinidades",
+     "href": "https://www.hdiseguros.com.br/produtos/canal-afinidades"
+    },
+    {
+     "role": "cta",
+     "order": 92,
+     "text": "Proteção na medida certa para você e seu patrimônio.",
+     "href": "https://www.hdiseguros.com.br/produtos/canal-afinidades"
+    },
+    {
+     "role": "cta",
+     "order": 93,
+     "text": "Saiba mais",
+     "href": "https://www.hdiseguros.com.br/produtos/canal-afinidades"
+    },
+    {
+     "role": "cta",
+     "order": 94,
+     "text": "Habitacional",
+     "href": "https://www.hdiseguros.com.br/produtos/habitacional"
+    },
+    {
+     "role": "cta",
+     "order": 95,
+     "text": "Proteção para sua Vida e seu Imóvel.",
+     "href": "https://www.hdiseguros.com.br/produtos/habitacional"
+    },
+    {
+     "role": "cta",
+     "order": 96,
+     "text": "Saiba mais",
+     "href": "https://www.hdiseguros.com.br/produtos/habitacional"
+    },
+    {
+     "role": "body",
+     "order": 97,
+     "text": "Next"
+    }
+   ],
+   "imgCount": 32,
+   "editableTexts": 1,
+   "repeats": [
+    {
+     "unitSelector": "LI.product",
+     "count": 32,
+     "unit": {
+      "headings": 1,
+      "ctas": 3,
+      "imgs": 1,
+      "textRuns": 3
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "resources",
+   "items": [],
+   "imgCount": 2,
+   "editableTexts": 0,
+   "repeats": [
+    {
+     "unitSelector": "DIV.resources__item",
+     "count": 2,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 1,
+      "textRuns": 0
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "toolbox",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Prazer, eu sou a"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Sofia! :)"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "Estou aqui para te ajudar no que você precisar. Para falar comigo, clique no botão abaixo."
+    },
+    {
+     "role": "cta",
+     "order": 3,
+     "text": "Iniciar Chat",
+     "href": "#"
+    },
+    {
+     "role": "heading",
+     "order": 4,
+     "text": "Portal do Segurado"
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "No Portal do Segurado HDI você tem todas as suas informações e dados em um só lugar. Apólice, serviços contratados, dados pessoais e muito mais!"
+    },
+    {
+     "role": "cta",
+     "order": 6,
+     "text": "Clique e acesse",
+     "href": "https://www.hdi.com.br/segurado/v2/portalDoSegurado/login"
+    },
+    {
+     "role": "heading",
+     "order": 7,
+     "text": "Acesso rápido"
+    },
+    {
+     "role": "cta",
+     "order": 8,
+     "text": "Cadastro de corretores",
+     "href": "https://www.yelumseguros.com.br/Pages/corretor/seja-nosso-parceiro.aspx?tpc=1"
+    },
+    {
+     "role": "cta",
+     "order": 9,
+     "text": "Sinistro - Segurado",
+     "href": "https://avisodesinistro.hdi.com.br/"
+    },
+    {
+     "role": "cta",
+     "order": 10,
+     "text": "Sinistro - Terceiro",
+     "href": "/servicos/portal-do-terceiro"
+    },
+    {
+     "role": "cta",
+     "order": 11,
+     "text": "Portal do Corretor",
+     "href": "http://www.hdi.com.br/hdidigital"
+    },
+    {
+     "role": "cta",
+     "order": 12,
+     "text": "Portal do Colaborador",
+     "href": "https://www.hdi.com.br/hdi_intranet/login_form/"
+    },
+    {
+     "role": "cta",
+     "order": 13,
+     "text": "Portal de Serviços",
+     "href": "http://www.hdi.com.br/hdiprestador"
+    },
+    {
+     "role": "cta",
+     "order": 14,
+     "text": "CitNet",
+     "href": "https://www.hdi.com.br/citnet/Index.asp"
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 6,
+   "repeats": [
+    {
+     "unitSelector": "DIV.safe",
+     "count": 2,
+     "unit": {
+      "headings": 1,
+      "ctas": 1,
+      "imgs": 0,
+      "textRuns": 3
+     },
+     "uniform": false
+    }
+   ]
+  },
+  {
+   "section": "highlights",
+   "items": [
+    {
+     "role": "cta",
+     "order": 0,
+     "text": "Assistência 24h",
+     "href": "/servicos/assistencia-24h"
+    },
+    {
+     "role": "cta",
+     "order": 1,
+     "text": "Oficinas",
+     "href": "/servicos/oficinas-referenciadas"
+    },
+    {
+     "role": "cta",
+     "order": 2,
+     "text": "Corretores",
+     "href": "/servicos/corretores"
+    },
+    {
+     "role": "cta",
+     "order": 3,
+     "text": "Filiais",
+     "href": "/servicos/filiais"
+    },
+    {
+     "role": "heading",
+     "order": 4,
+     "text": "Veja também:"
+    },
+    {
+     "role": "cta",
+     "order": 5,
+     "text": "Telefones Úteis",
+     "href": "/contato/telefones-uteis"
+    },
+    {
+     "role": "body",
+     "order": 6,
+     "text": "Estamos prontos para te auxiliar no que for preciso."
+    },
+    {
+     "role": "cta",
+     "order": 7,
+     "text": "Saiba mais",
+     "href": "/contato/telefones-uteis"
+    },
+    {
+     "role": "cta",
+     "order": 8,
+     "text": "Conheça o Grupo HDI",
+     "href": "/grupo-hdi/nossa-historia"
+    },
+    {
+     "role": "body",
+     "order": 9,
+     "text": "Mais de 60 filiais e escritórios no Brasil."
+    },
+    {
+     "role": "cta",
+     "order": 10,
+     "text": "Saiba mais",
+     "href": "/grupo-hdi/nossa-historia"
+    }
+   ],
+   "imgCount": 6,
+   "editableTexts": 3,
+   "repeats": [
+    {
+     "unitSelector": "LI.home-highlight-service",
+     "count": 4,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 1,
+      "textRuns": 1
+     },
+     "uniform": true
+    },
+    {
+     "unitSelector": "LI.",
+     "count": 2,
+     "unit": {
+      "headings": 1,
+      "ctas": 2,
+      "imgs": 1,
+      "textRuns": 3
+     },
+     "uniform": true
+    }
+   ]
+  }
+ ]
+}

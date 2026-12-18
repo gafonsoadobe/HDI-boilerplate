@@ -1,0 +1,59 @@
+@font-face {
+    font-family: 'HDICond-Black';
+    src: url('//assets/portal/fonts/hdisanscond-black-web.eot');
+    src: local('☺'), url('//assets/portal/fonts/hdisanscond-black-web.woff') format('woff'), url('//assets/portal/fonts/hdisanscond-black-web.ttf') format('truetype'), url('//assets/portal/fonts/hdisanscond-black-web.svg') format('svg');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'HDICond-Bold';
+    src: url('//assets/portal/fonts/hdisanscond-bold-web.eot');
+    src: local('☺'), url('//assets/portal/fonts/hdisanscond-bold-web.woff') format('woff'), url('//assets/portal/fonts/hdisanscond-bold-web.ttf') format('truetype'), url('//assets/portal/fonts/hdisanscond-bold-web.svg') format('svg');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'HDICond-Light';
+    src: url('//assets/portal/fonts/hdisanscond-light-web.eot');
+    src: local('☺'), url('//assets/portal/fonts/hdisanscond-light-web.woff') format('woff'), url('//assets/portal/fonts/hdisanscond-light-web.ttf') format('truetype'), url('//assets/portal/fonts/hdisanscond-light-web.svg') format('svg');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'HDICond-Regular';
+    src: url('//assets/portal/fonts/hdisanscond-regular-web.eot');
+    src: local('☺'), url('//assets/portal/fonts/hdisanscond-regular-web.woff') format('woff'), url('//assets/portal/fonts/hdisanscond-regular-web.ttf') format('truetype'), url('//assets/portal/fonts/hdisanscond-regular-web.svg') format('svg');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'HDI-Regular';
+    src: url('//assets/portal/fonts/hdisans-regular-web.eot');
+    src: local('☺'), url('//assets/portal/fonts/hdisans-regular-web.woff') format('woff'), url('//assets/portal/fonts/hdisans-regular-web.ttf') format('truetype'), url('//assets/portal/fonts/hdisans-regular-web.svg') format('svg');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'HDI-Italic';
+    src: url('//assets/portal/fonts/hdisans-italic-web.eot');
+    src: local('☺'), url('//assets/portal/fonts/hdisans-italic-web.woff') format('woff'), url('//assets/portal/fonts/hdisans-italic-web.ttf') format('truetype'), url('//assets/portal/fonts/hdisans-italic-web.svg') format('svg');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'HDI-Bold';
+    src: url('//assets/portal/fonts/hdisans-bold-web.eot');
+    src: local('☺'), url('//assets/portal/fonts/hdisans-bold-web.woff') format('woff'), url('//assets/portal/fonts/hdisans-bold-web.ttf') format('truetype'), url('//assets/portal/fonts/hdisans-bold-web.svg') format('svg');
+    font-weight: normal;
+    font-style: normal;
+}
+
+body {
+	font-family: 'HDI-Regular';
+}

@@ -1,0 +1,190 @@
+/* quick-access dialog — source quick-access-modal.css */
+.quick-access-modal .overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 99999;
+  width: 100%;
+  height: 100%;
+  background: rgb(0 0 0 / 70%);
+}
+
+.quick-access-modal .modal {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  z-index: 999991;
+  width: 90%;
+  max-width: 1000px;
+  max-height: 80vh;
+  padding: 20px;
+  overflow: auto;
+  background: #f4f5f5;
+  box-shadow: 0 4px 6px rgb(0 0 0 / 10%);
+  transform: translate(-50%, -50%);
+}
+
+.quick-access-modal .modal-close {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+
+.quick-access-modal h2 {
+  margin-bottom: 20px;
+  color: #333;
+  font-family: var(--font-sans);
+  font-size: 24px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.quick-access-modal .modal-columns {
+  display: flex;
+  flex-flow: column wrap;
+  justify-content: space-between;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.quick-access-modal .modal-column {
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 100%;
+  padding: 15px;
+  background: #fff;
+  box-shadow: 0 2px 5px rgb(0 0 0 / 10%);
+  text-align: left;
+}
+
+.quick-access-modal .modal-icon {
+  display: block;
+  width: 50px;
+  height: 50px;
+  margin-bottom: 20px;
+}
+
+.quick-access-modal .modal-icon img {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.quick-access-modal .modal-column h3 {
+  margin-bottom: 10px;
+  color: #333;
+  font-family: var(--font-sans);
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.quick-access-modal .modal-column > p {
+  margin: 0 0 20px;
+  color: #666;
+  font-size: 14px;
+}
+
+.quick-access-modal .column-button-wrap {
+  width: 100%;
+}
+
+.quick-access-modal .column-button-wrap p {
+  margin: 0;
+}
+
+.quick-access-modal .column-button {
+  display: block;
+  width: 100%;
+  margin-top: 20px;
+  padding: 10px 20px;
+  border: 1px solid #e6e6e6;
+  background: #fff;
+  color: #333;
+  font-size: 14px;
+  text-align: center;
+}
+
+.quick-access-modal .column-button:hover {
+  border-color: var(--hdi-green);
+  background: var(--hdi-green);
+  color: #fff;
+  text-decoration: none;
+  transition: background-color 0.2s ease;
+}
+
+.quick-access-modal .whatsapp-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px;
+  border-color: var(--hdi-green);
+  background: var(--hdi-green);
+  color: #fff;
+}
+
+.quick-access-modal .whatsapp-button:hover {
+  background: #25d366;
+}
+
+.quick-access-modal .whatsapp-button picture {
+  display: contents;
+}
+
+.quick-access-modal .whatsapp-button img {
+  width: 20px;
+  height: 20px;
+}
+
+@media (width >= 769px) {
+  .quick-access-modal .modal {
+    width: 80%;
+    padding: 40px;
+  }
+
+  .quick-access-modal h2 {
+    margin-bottom: 30px;
+    font-size: 28px;
+  }
+
+  .quick-access-modal .modal-columns {
+    flex-direction: row;
+    gap: 14px;
+  }
+
+  .quick-access-modal .modal-column {
+    flex: 1 1 260px;
+    width: auto;
+    padding: 24px;
+  }
+
+  .quick-access-modal .modal-icon {
+    width: 60px;
+    height: 60px;
+    margin-bottom: 25px;
+  }
+
+  .quick-access-modal .modal-column h3 {
+    font-size: 20px;
+  }
+
+  .quick-access-modal .column-button {
+    width: auto;
+    padding: 12px 25px;
+    font-size: 12px;
+  }
+
+  .quick-access-modal .column-button-wrap:not(.is-whatsapp) {
+    margin-top: auto;
+  }
+
+  .quick-access-modal .whatsapp-button {
+    padding: 12px;
+  }
+}

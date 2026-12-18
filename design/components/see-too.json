@@ -1,0 +1,10 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "see-too",
+  "title": "\"Veja também\" cards (source home.css #highlights .see-too): one row per card —",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ]
+}

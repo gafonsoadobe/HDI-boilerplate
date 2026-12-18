@@ -1,0 +1,820 @@
+.content-header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 50vh;
+    min-height: 420px;
+    max-height: 540px;
+    background: #fff;
+    padding-bottom: 160px;
+    box-sizing: content-box;
+    background-position: top right;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.content-header::after {
+    position: absolute;
+    content: '';
+    display: block;
+    width: 50%;
+    right: 0;
+    top: 100%;
+    background: #009c49;
+    height: 160px;
+}
+
+.content-header::before {
+    display: block;
+    content: '';
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    background: #000;
+    opacity: 0;
+}
+
+.content-header.fix::after {
+    display: none;
+}
+
+.content-body {
+    position: relative;
+    float: left;
+    width: 100%;
+}
+
+.content-body .title {
+    position: relative;
+    float: left;
+    height: 50vh;
+    min-height: 420px;
+    color: #fff;
+}
+
+.content-body .title .float {
+    position: absolute;
+    bottom: 40px;
+    width: 90%;
+    font-size: 16px;
+}
+
+
+
+.content-body .title .float h2 {
+    font-size: 7.188em;
+    line-height: 90%;
+    letter-spacing: -0.05em;
+}
+
+.content-body .title .float h2.uppercase {
+    text-transform: uppercase;
+}
+
+.content-body .title .float h2::after{
+    content:'.';
+    color: #dc241f;
+}
+
+.content-body .title .float h1, .news-title {
+    font-size: 7.188em;
+    line-height: 90%;
+    letter-spacing: -0.05em;
+}
+
+.content-body .title .float h1.uppercase {
+    text-transform: uppercase;
+}
+
+.content-body .title .float h1::after, .news-title {
+    content:'.';
+    color: #dc241f;
+}
+
+.content-body .title .float h3 {
+    font-size: 1.563em;
+    margin-bottom: 0;
+}
+
+.content-body article {
+    width: 100%;
+    position: relative;
+    float: left;
+    box-sizing: border-box;
+    padding: 3.750em 4.375em 1em 4.375em;;
+    background: #fff;
+    min-height: 700px;
+}
+
+/* Imagens do conteudo vem do CMS e nao tem controle de largura. Sem este teto
+   elas estouram a coluna no mobile e o que passa da tela e cortado pelo
+   overflow-x do #main, ou seja, o usuario perde parte da informacao. */
+.content-body article img,
+.content-body aside img {
+    max-width: 100%;
+}
+
+/* a miniatura dos destaques usa 110% de proposito, para preencher o quadro */
+.content-body aside #highlights .item .thumb img {
+    max-width: none;
+}
+
+/* palavras longas (URLs, nomes de produto) nao podem furar a coluna */
+.content-body article {
+    overflow-wrap: break-word;
+    word-wrap: break-word;
+}
+
+.content-body article h1 {
+    color: #009c49 !important;
+    font-size: 2.125em !important;
+    line-height: 90% !important;
+    font-family: 'HDICond-Bold' !important;
+    margin-bottom: 0.5em;
+}
+
+.content-body article h1::after {
+    content:'.' !important;
+    color: #dc241f !important;
+}
+
+.content-body article h1.pointless::after {
+    display: none !important;
+}
+
+.content-body article h1.sub {
+    color: #646464 !important;
+    font-size: 1.875em !important;
+    line-height: 90% !important;
+    font-family: 'HDICond-Bold' !important;
+    margin-bottom: 1em !important;
+}
+
+.content-body article h1.sub::after {
+    content:'' !important;
+}
+.content-body article div.product-why-hdi-content{
+    text-align: justify;
+}
+.content-body article h4.why_hdi {
+    color: #646464 !important;
+    font-family: 'HDICond-Regular' !important;
+    font-size: 1.125em !important;
+    margin-top: 0 !important;
+    margin-bottom: 2em !important;
+    line-height: 1.5 !important;
+}
+
+.content-body article h4.why_hdi::after {
+    content: '' !important;
+}
+
+h2.quick-accesses{
+    width: 100vw;
+    position: relative;
+    left: -30px;
+    right: 50%;
+    margin-left: 0;
+    margin-right: -50vw;
+    padding: 30px 66vw 30px 30px;
+    box-sizing: border-box;
+    color: #fff;
+    font-size: 18px;
+    font-family: 'HDI-Regular';
+}
+
+.content-body article h2, .content-body article h4 {
+    color: #009c49 !important;
+    font-size: 2.125em !important;
+    line-height: 90% !important;
+    font-family: 'HDICond-Bold' !important;
+}
+
+.content-body article h2::after, .content-body article h4::after {
+    content:'.' !important;
+    color: #dc241f !important;
+}
+
+.content-body article h2.pointless::after, .content-body article h4.pointless::after {
+    display: none !important;
+}
+
+.content-body article h2.sub {
+    color: #646464 !important;
+    font-size: 1.875em !important;
+    line-height: 90% !important;
+    font-family: 'HDICond-Bold' !important;
+    margin-bottom: 1em !important;
+}
+
+.content-body article h2.sub::after {
+    content:'' !important;
+}
+
+.content-body article h3, .content-body article p {
+    color: #646464 !important;
+    font-family: 'HDICond-Regular' !important;
+    font-size: 1.125em !important;
+    margin-top: 0 !important;
+    margin-bottom: 1em !important;
+}
+
+.content-body article h3 strong {
+    font-family: 'HDICond-Bold';
+}
+
+.content-body article h3.olho {
+    font-size: 1.125em;
+    margin-top: 1.125em;
+    margin-bottom: 0;
+}
+
+.content-body article h2 {
+    color: #646464;
+    font-size: 1em;
+    margin-bottom: .5em;
+    font-family: 'HDICond-Bold';
+}
+
+.content-body article figure {
+    margin:0;
+    display: block;
+    position: relative;
+    width: 100%;
+    clear: both;
+    margin-bottom: 2em;
+}
+
+.content-body article figure img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.content-body article figure span {
+    font-size: 0.813em;
+    font-family: 'HDI-Italic';
+    display: block;
+    margin: 1em 0;
+}
+
+.content-body article .coverage-title {
+    font-size: 2em;
+    font-family: 'HDICond-Bold';
+}
+
+.content-body article .uppercase {
+    font-size: 1.125em;
+    text-transform: uppercase;
+    margin-bottom: .5em;
+}
+
+.content-body article blockquote.product {
+    margin:0;
+    padding: 2em;
+    background: #f4f4f4;
+    position: relative;
+    margin-bottom: 1em;
+    font-family: 'HDICond-Regular';
+}
+
+.content-body article blockquote.product strong {
+    font-family: 'HDICond-Bold';
+}
+
+.content-body article blockquote.product h6 {
+    font-size: 1.025em;
+    margin-bottom: .5em;
+    font-family: 'HDICond-Bold';
+}
+
+.content-body article blockquote.product p:last-child {
+    margin-bottom: 0;
+}
+
+.content-body article ul.list-bullets {
+    margin:0;
+    padding:0;
+    list-style: none;
+    margin-bottom: 2em;
+}
+
+.content-body article ul.list-bullets li {
+    margin-bottom: .5em;
+    list-style: none;
+    padding-left: 1.2em;
+    position: relative;
+    font-size: 1em;
+}
+
+.content-body article ul.list-bullets li::before {
+    content: '';
+    display: block;
+    width: 7px;
+    height: 7px;
+    background: #009c49;
+    top: 8px;
+    left: 0;
+    position: absolute;
+}
+
+.content-body article blockquote.product ul {
+    margin-bottom: 0;
+}
+
+.content-body article #terms {
+    position: relative;
+    width: 100%;
+    margin: 3em 0;
+    border-top: 2px solid #e4e4e3;
+    padding-top: .5em;
+}
+
+.content-body article #terms .panel-terms {
+    position: relative;
+    width: 100%;
+    margin-top: 2em;
+    display: none;
+}
+
+.content-body article #terms .panel-terms.forms {
+    display: block;
+
+}
+
+.content-body article #terms .panel-terms .list-terms {
+    position: relative;
+    width: 100%;
+    margin: 1em 0;
+    list-style: none;
+    padding: 0;
+}
+
+.content-body article #terms .panel-terms .list-terms ul {
+    margin: 1em;
+    display: none;
+}
+
+.content-body article #terms .panel-terms.forms .list-terms > li {
+    padding-left: 0;
+}
+
+.content-body article #terms .panel-terms .list-terms h3 {
+    position: relative;
+    width: 100%;
+    background: #f4f4f4;
+    line-height: 33px;
+    padding-top: 2px;
+    padding: 0 1em;
+    font-size: 1.125em;
+    font-family: 'HDICond-Bold';
+    cursor: pointer;
+    margin-top: 2px;
+}
+
+.content-body article #terms .panel-terms .list-terms h3::after {
+    content:'';
+    display: block;
+    background: black;
+    width: 100%;
+    height: 0;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    -webkit-transition: height 200ms ease;
+    -moz-transition: height 200ms ease;
+    -ms-transition: height 200ms ease;
+    -o-transition: height 200ms ease;
+    transition: height 200ms ease;
+    opacity:.1;
+}
+
+.content-body article #terms .panel-terms .list-terms h3:hover::after {
+    height:100%;
+}
+
+.content-body article #terms .panel-terms .list-terms h3 i {
+    position: absolute;
+    right: 1em;
+    width: 17px;
+    height: 17px;
+    display: block;
+    border: 2px solid #6e6e6e;
+    top: 7px;
+}
+
+.content-body article #terms .panel-terms .list-terms h3 i::before,
+.content-body article #terms .panel-terms .list-terms h3 i::after {
+    display: block;
+    content: '';
+    background: #6e6e6e;
+    position: absolute;
+}
+
+.content-body article #terms .panel-terms .list-terms h3 i::before {
+    width: 1px;
+    height: 7px;
+    top: 3px;
+    left: 6px;
+}
+
+.content-body article #terms .panel-terms .list-terms h3 i::after {
+    height: 1px;
+    width: 7px;
+    top: 6px;
+    left: 3px;
+}
+
+.content-body article #terms .panel-terms .list-terms li.open h3 i::before{
+    display: none;
+}
+
+.content-body article .boxes {
+    margin-bottom: 2em;
+}
+
+.content-body article .boxes .col {
+    box-sizing: border-box;
+    padding: .5em;
+}
+
+.content-body article .boxes .box {
+    width: 100%;
+    height: 100%;
+    border:1px solid #ccc;
+    min-height: 100px;
+    box-sizing: border-box;
+    padding: 1em;
+}
+
+.content-body article .boxes .box span {
+    font-family: 'HDICond-Bold';
+    font-size: 1.125em;
+    line-height: 90%;
+    position: absolute;
+    top: 50%;
+    left: 6em;
+    width: calc(100% - 7em);
+    -moz-transform: translateY(-50%);
+    -webkit-transform: translateY(-50%);
+    -o-transform: translateY(-50%);
+    -ms-transform: translateY(-50%);
+    transform: translateY(-50%);
+}
+
+.content-body article .boxes div i {
+    width: 3.5em;
+    height: 3.5em;
+    position: absolute;
+    top: 50%;
+    -moz-transform: translateY(-50%);
+    -webkit-transform: translateY(-50%);
+    -o-transform: translateY(-50%);
+    -ms-transform: translateY(-50%);
+    transform: translateY(-50%);
+    left: 2em;
+}
+
+.content-body aside {
+    margin-top: 0;
+}
+
+.content-body aside::before {
+    display: block;
+    width: 100%;
+    position: relative;
+    height: 21vh;
+    max-height: 160px;
+    min-height: 160px;
+    display: block;
+    content: '';
+}
+
+.content-body aside h4 {
+    color: #fff;
+    font-family: 'HDICond-Bold';
+    font-size: 1.563em;
+    margin-bottom: 1em;
+    margin-top: 1em;
+}
+
+/* O branco so faz sentido dentro das caixas verdes. Um h4 solto no aside
+   (listagem de categorias de produto) nao tem nenhum fundo colorido atras e
+   ficava branco no branco, ou seja, invisivel. */
+.content-body aside > h4 {
+    color: #009c49;
+}
+
+/* Titulo dos destaques ("Outros canais digitais", "Conheca!"), renderizado
+   como h2 solto no aside pelo page-single.blade.php. Ele cai exatamente sobre
+   a faixa verde do .content-header::after (metade direita, 160px logo abaixo
+   do banner) e, sem cor propria, herdava o cinza #4d4e4c do body -- cinza
+   escuro sobre verde, ilegivel. Quando esse mesmo titulo vem dentro de uma
+   .side-box ele ja era branco; isto alinha o caso solto. */
+.content-body aside > h2 {
+    color: #fff;
+}
+
+.content-body aside .side-box {
+    background: #009c49;
+    width: 100vw;
+    position: relative;
+    left: -30px;
+    right: 50%;
+    margin-left: 0;
+    margin-right: -50vw;
+    padding: 30px 70vw 30px 30px;
+    box-sizing: border-box;
+    color: #fff;
+}
+
+.content-body aside .side-box.dark {
+    background-color: #018a46;
+}
+
+.content-body aside .side-box .icon {
+    margin: auto;
+    display: block;
+    width: 100%;
+    height: 5em;
+}
+
+.content-body aside .side-box h4 {
+    font-size: 1.375em;
+    font-weight: normal;
+    line-height: 130%;
+    font-family: 'HDI-Regular';
+    margin-top: 0;
+}
+
+.content-body aside .side-box h4 strong {
+    font-family: 'HDI-Bold';
+    display: block;
+}
+
+#batepronto-steps {
+    width: 100%;
+    position: relative;
+    float: left;
+    margin:3em 0;
+    padding: 0 0 0 115px;
+    list-style: none;
+    background: url(/assets/portal/img/bgs/batepronto-steps.png) center left no-repeat;
+}
+
+#batepronto-steps li {
+    margin:0 0 25px 116px;
+    padding:50px 0 0 0;
+    list-style: none;
+    position: relative;
+    float: left;
+    min-height: 100px;
+    color: #646464;
+    font-size: 1em;
+    font-family: 'HDI-Italic';
+}
+
+#batepronto-steps li .counter {
+    position: absolute;
+    display: block;
+    top: 0;
+    left: -15px;
+    width: 35px;
+    height: 35px;
+    line-height: 35px;
+    background: #009c49;
+    text-align: center;
+    color: #fff;
+    font-family: 'HDI-Bold';
+    font-size: 1.500em;
+}
+
+#batepronto-steps li img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    background: black;
+    width: 100px;
+    height: 100px;
+    left: -115px;
+}
+
+.quote-ceo {
+    position: relative;
+    float: left;
+    width: 100%;
+}
+
+.quote-ceo blockquote {
+    position: relative;
+    margin-left: 5em;
+    margin-right: 0;
+    margin-top: 0;
+    padding: 3em 2em 2em 7em;
+    background-color: #f4f4f4;
+    color: #646464;
+    font-family: 'HDICond-Regular';
+    font-size: 1em;
+    line-height: 170%
+}
+
+.quote-ceo .author {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 10em;
+    background: #fff;
+    text-align: right;
+}
+
+.quote-ceo .author strong {
+    color: #24a253;
+    font-size: 1.2em;
+    display: block;
+    white-space: nowrap;
+    font-family: 'HDICond-Regular';
+    font-weight: normal
+}
+
+.quote-ceo .author img {
+    width: 10em;
+    position: relative;
+    float: left;
+}
+
+.quote-ceo .author div {
+    position: relative;
+    float: left;
+    padding: .5em 1em;
+    font-family: 'HDICond-Light';
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.quote-ceo .author::before {
+    width: 2.3em;
+    height: 2.3em;
+    background: url(/assets/portal/img/icons/objects/quote-white.svg) center no-repeat #009c49;
+    background-size: 50%;
+    display: block;
+    content: '';
+    position: absolute;
+    top: 0;
+    right: -2.3em;
+}
+
+.g-recaptcha {
+    position: relative;
+    float: left;
+    margin: 0 0 2em 0;
+    width: 100%;
+}
+
+/* ==========================================================================
+   Responsividade da barra lateral (aside)
+   Até 991px o aside deixa de ficar ao lado do conteúdo e passa a ser
+   empilhado abaixo dele. As regras de "full bleed" (100vw + margens
+   negativas + padding em vw) existem apenas para o layout de 4 colunas do
+   desktop; abaixo de 992px elas precisam ser desfeitas, caso contrário o
+   conteúdo do aside fica comprimido e é cortado pelo overflow do #main.
+   ========================================================================== */
+
+@media (max-width: 991px) {
+    /* espaçador de 160px que alinha o aside ao banner apenas no desktop */
+    .content-body aside::before {
+        display: none;
+    }
+
+    /* Faixa verde decorativa de 195x160px que no desktop fica atras da coluna
+       lateral. Com o aside empilhado ela perde a funcao e o artigo branco
+       cobre quase tudo, sobrando so uma tira de 15px na borda direita. */
+    .content-header::after {
+        display: none;
+    }
+
+    .content-body aside {
+        margin-bottom: 2em;
+    }
+
+    /* as margens negativas da .row so se justificam quando ha colunas ao lado;
+       empilhado, elas desalinham o aside em relacao ao texto acima */
+    .content-body aside > .row {
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    .content-body aside > .row > [class*="col-"] {
+        padding-left: 0;
+        padding-right: 0;
+    }
+
+    /* no desktop este titulo fica sobre a faixa verde de fundo (:before), que
+       nao existe no empilhado -- sem cor propria ficaria branco no branco */
+    .content-body aside .side-box-more-information > h4 {
+        color: #009c49;
+    }
+
+    /* mesma razao para o titulo dos destaques: com o .content-header::after
+       escondido aqui embaixo, o branco ficaria branco no branco */
+    .content-body aside > h2 {
+        color: #009c49;
+    }
+
+    .content-body aside .side-box {
+        width: auto;
+        left: auto;
+        right: auto;
+        margin-left: 0;
+        margin-right: 0;
+        padding: 25px 20px;
+    }
+
+    /* ícone e texto lado a lado, em vez de empilhados */
+    .content-body aside .side-box > .row {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    .content-body aside .side-box > .row > div {
+        padding-left: 0;
+        padding-right: 0;
+    }
+
+    .content-body aside .side-box > .row > div:first-child {
+        width: 56px;
+        flex: 0 0 56px;
+        margin-right: 15px;
+    }
+
+    .content-body aside .side-box > .row > div:last-child {
+        flex: 1 1 0;
+        min-width: 0;
+    }
+
+    .content-body aside .side-box > .row > div:only-child {
+        width: 100%;
+        flex: 1 1 100%;
+        margin-right: 0;
+    }
+
+    /* quadrado, para o img (que preenche 100% da caixa) nao distorcer */
+    .content-body aside .side-box .icon {
+        width: 56px;
+        height: 56px;
+        margin: 0;
+    }
+
+    .content-body aside .side-box h2,
+    .content-body aside .side-box h4 {
+        font-size: 1.25em !important;
+        line-height: 130% !important;
+        margin-top: 0;
+        word-wrap: break-word;
+        overflow-wrap: break-word;
+    }
+
+    /* o espacamento passa a vir do .product-category-quick-accesses-container;
+       aqui basta desfazer o full bleed para o texto nao ficar espremido */
+    h2.quick-accesses {
+        width: auto;
+        left: auto;
+        right: auto;
+        margin-left: 0;
+        margin-right: 0;
+        margin-bottom: 10px;
+        padding: 0;
+    }
+
+    /* destaques "Saiba mais": o botão vermelho fica para fora da coluna */
+    .content-body aside #highlights .item {
+        margin-right: 0;
+    }
+
+    .content-body aside #highlights .item .mais {
+        right: 0;
+        bottom: 0;
+    }
+
+    .content-body aside #highlights .item .box {
+        width: calc(100% - 45px);
+    }
+}
+
+/* ==========================================================================
+   Título da página sobre o banner
+   Títulos longos não podem ser cortados na horizontal. A redução de fonte
+   por breakpoint fica em single-md.css / single-xs.css, junto das regras
+   equivalentes do h2.
+   ========================================================================== */
+
+.content-body .title .float h1,
+.content-body .title .float h2 {
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+}

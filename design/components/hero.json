@@ -1,0 +1,10 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "hero",
+  "title": "Hero carousel (source carousel.js / slick fade): one row per slide —",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ]
+}

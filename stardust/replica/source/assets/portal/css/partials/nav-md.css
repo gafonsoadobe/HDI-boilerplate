@@ -1,0 +1,14 @@
+nav #searchbox {
+	width: 94vw;
+	top: calc(10vw + 60px);
+	left: calc(50% - 47vw);
+}
+
+nav #containerbox {
+	margin-top: 100px
+}
+
+#Contato,
+#Contact {
+	width: 100% !important;
+}

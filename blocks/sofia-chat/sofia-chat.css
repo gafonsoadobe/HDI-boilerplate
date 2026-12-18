@@ -1,0 +1,154 @@
+/* Sofia dialog — source chatbot.css */
+.sofia-chat .modal-layer {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  background: rgb(0 0 0 / 70%);
+}
+
+.sofia-chat #watson {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 100%;
+  max-width: 451px;
+  margin: 15px auto 0;
+  background: #fff;
+  font-size: 13px;
+  transform: translate(-50%, -50%);
+}
+
+.sofia-chat .watson img {
+  max-width: 100%;
+}
+
+.sofia-chat .watson .image-container {
+  position: relative;
+  display: block;
+  max-width: 451px;
+}
+
+.sofia-chat .watson .image-container .logo-hdi {
+  position: absolute;
+}
+
+.sofia-chat #btn-close-sofia {
+  position: absolute;
+  top: 0;
+  right: 0;
+  z-index: 1;
+  width: 43px;
+  height: 43px;
+  border: 0;
+  background: #ccc;
+  cursor: pointer;
+}
+
+.sofia-chat #btn-close-sofia::before,
+.sofia-chat #btn-close-sofia::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 18px;
+  height: 2px;
+  background: #fff;
+}
+
+.sofia-chat #btn-close-sofia::before {
+  transform: translate(-50%, -50%) rotate(45deg);
+}
+
+.sofia-chat #btn-close-sofia::after {
+  transform: translate(-50%, -50%) rotate(-45deg);
+}
+
+.sofia-chat .watson .mensagens {
+  position: relative;
+  height: 200px;
+  margin-top: 10px;
+  overflow-y: scroll;
+}
+
+.sofia-chat #chat {
+  margin: 10px 20px 40px 0;
+}
+
+.sofia-chat .watson .texto {
+  position: relative;
+  display: inline-block;
+  min-height: 60px;
+  padding: 10px 20px;
+  border-radius: 2px;
+  font-family: var(--font-sans);
+  font-size: 14px;
+}
+
+.sofia-chat .watson .texto p {
+  margin: 0;
+}
+
+.sofia-chat .watson .texto.chatbot {
+  margin-left: 3%;
+  background: #169b4c;
+  color: #fff;
+}
+
+.sofia-chat .watson .mensagem-container {
+  position: relative;
+  height: 123px;
+  margin-top: 25px;
+  padding: 20px 15px 5px 20px;
+  background: #cbcccb;
+}
+
+.sofia-chat .watson .mensagem-container form textarea {
+  float: left;
+  width: 80%;
+  height: 70px;
+  padding: 12px 20px 0;
+  border: 0;
+  outline: none;
+  resize: none;
+  color: #777776;
+  font-family: var(--font-sans-bold);
+  font-size: 18px;
+}
+
+.sofia-chat .watson .mensagem-container form button {
+  display: block;
+  float: right;
+  width: 15%;
+  height: 70px;
+  border: 0;
+  background: #2fac60;
+  cursor: pointer;
+}
+
+.sofia-chat .watson .chat-status {
+  clear: both;
+  margin: 0;
+  padding-top: 6px;
+  color: #333;
+  font-size: 12px;
+}
+
+.sofia-chat .watson .chat-status p {
+  margin: 0;
+}
+
+@media (width >= 450px) {
+  .sofia-chat .watson .mensagem-container form textarea {
+    width: 88%;
+  }
+
+  .sofia-chat .watson .mensagem-container form button {
+    width: 10%;
+  }
+}
+
+@media (width >= 600px) {
+  .sofia-chat .watson .mensagens {
+    height: 25vh;
+  }
+}

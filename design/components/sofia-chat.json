@@ -1,0 +1,10 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "sofia-chat",
+  "title": "Sofia virtual assistant dialog (source chatbot.js / chatbot.css), opened by the toolbox",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ]
+}
